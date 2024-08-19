@@ -1,0 +1,175 @@
+[2024-08-01 15:23:12] [info] p3Chain.go:18 main.main [Dper] Dper Client running in PID: 7029  PPID: 7027 
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:169 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter listen on 0.0.0.0:30300
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45504)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 2 [120 18 113 2 221 163 57 216 77 69 214 97 98 101 5 53 113 248 191 143 188 56 31 236 80 183 0 151 234 224 221 202 169 200 66 152 203 55 69 221 214 52 165 68 9 48 184 60 181 153 204 176 72 126 3 117 43 192 128 39 206 175 81 159]}) from Dper(127.0.0.1:45504)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45518)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 3 [254 187 2 34 206 140 232 39 49 238 206 173 168 145 14 28 210 233 250 233 75 138 252 112 126 95 231 204 118 150 66 166 130 224 120 101 184 36 228 111 199 129 245 99 65 236 200 87 43 39 170 93 87 195 32 213 116 112 6 18 251 229 185 19]}) from Dper(127.0.0.1:45518)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45522)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 3 [146 1 189 9 149 156 30 193 171 183 130 227 40 251 10 154 230 50 4 126 242 197 235 175 63 8 156 35 128 100 69 29 72 20 136 249 254 16 216 184 146 217 130 208 28 193 219 242 101 222 147 168 246 22 86 16 95 118 45 136 16 252 110 25]}) from Dper(127.0.0.1:45522)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45530)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 3 [49 180 213 172 151 118 10 249 198 227 228 72 77 64 187 253 192 32 58 142 39 33 180 93 146 96 50 168 141 26 6 109 146 42 71 225 178 120 77 76 66 239 1 209 5 62 42 103 231 227 74 159 46 89 208 61 50 71 12 31 98 235 121 58]}) from Dper(127.0.0.1:45530)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45544)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 3 [134 79 116 46 84 56 214 253 194 179 82 104 34 108 209 171 52 2 236 96 85 38 61 109 137 250 152 114 148 252 108 248 159 29 165 153 209 50 7 60 197 29 75 87 73 107 78 119 112 244 217 39 246 255 254 161 249 147 243 169 236 8 219 115]}) from Dper(127.0.0.1:45544)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:45554)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 3 [134 79 116 46 84 56 214 253 194 179 82 104 34 108 209 171 52 2 236 96 85 38 61 109 137 250 152 114 148 252 108 248 159 29 165 153 209 50 7 60 197 29 75 87 73 107 78 119 112 244 217 39 246 255 254 161 249 147 243 169 236 8 219 115]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 3 [254 187 2 34 206 140 232 39 49 238 206 173 168 145 14 28 210 233 250 233 75 138 252 112 126 95 231 204 118 150 66 166 130 224 120 101 184 36 228 111 199 129 245 99 65 236 200 87 43 39 170 93 87 195 32 213 116 112 6 18 251 229 185 19]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 3 [146 1 189 9 149 156 30 193 171 183 130 227 40 251 10 154 230 50 4 126 242 197 235 175 63 8 156 35 128 100 69 29 72 20 136 249 254 16 216 184 146 217 130 208 28 193 219 242 101 222 147 168 246 22 86 16 95 118 45 136 16 252 110 25]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 2 [120 18 113 2 221 163 57 216 77 69 214 97 98 101 5 53 113 248 191 143 188 56 31 236 80 183 0 151 234 224 221 202 169 200 66 152 203 55 69 221 214 52 165 68 9 48 184 60 181 153 204 176 72 126 3 117 43 192 128 39 206 175 81 159]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 3 [49 180 213 172 151 118 10 249 198 227 228 72 77 64 187 253 192 32 58 142 39 33 180 93 146 96 50 168 141 26 6 109 146 42 71 225 178 120 77 76 66 239 1 209 5 62 42 103 231 227 74 159 46 89 208 61 50 71 12 31 98 235 121 58]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 2 [9 170 203 162 133 254 77 90 171 221 127 166 187 144 197 21 169 82 178 239 123 19 170 148 63 237 253 40 230 52 207 106 59 250 186 232 191 151 79 14 19 6 135 19 131 1 126 144 29 192 29 64 213 117 141 164 121 109 193 151 35 48 160 60]}) from Dper(127.0.0.1:45554)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 2 [9 170 203 162 133 254 77 90 171 221 127 166 187 144 197 21 169 82 178 239 123 19 170 148 63 237 253 40 230 52 207 106 59 250 186 232 191 151 79 14 19 6 135 19 131 1 126 144 29 192 29 64 213 117 141 164 121 109 193 151 35 48 160 60]}) into viewNet
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:195 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(0.0.0.0:30300) has receive (6) stateSelf Msg
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45504)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45518)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45522)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45530)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45544)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:45554)
+
+[2024-08-01 15:23:13] [info] orderServiceServer.go:211 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(0.0.0.0:30300) has finish Network Init
+
+[2024-08-01 15:23:13] [info] server.go:322 p3Chain/p2p/server.(*Server).Start P2P: Prepare for Starting Server...
+
+[2024-08-01 15:23:14] [info] whisper.go:177 p3Chain/p2p/whisper.(*Whisper).Start P2P: Whisper started
+
+[2024-08-01 15:23:14] [info] server.go:567 p3Chain/p2p/server.(*Server).listenLoop Listening on:[::]:20130
+[2024-08-01 15:23:15] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 04706c1f33a838df [::1]:48964 failed checkpoint posthandshake: Connected to self
+[2024-08-01 15:23:15] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 04706c1f33a838df [::1]:20130 failed checkpoint posthandshake: Connected to self
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:3738313237313032646461333339643834643435643636313632363530353335373166386266386662633338316665633530623730303937656165306464636161396338343239386362333734356464643633346135343430393330623833636235393963636230343837653033373532626330383032376365616635313966) (srcIPAddr:[::1]:20130) (destIPAddr:[::1]:44164) 
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (3738313237313032646461333339643834643435643636313632363530353335373166386266386662633338316665633530623730303937656165306464636161396338343239386362333734356464643633346135343430393330623833636235393963636230343837653033373532626330383032376365616635313966) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)进行separator handshake!
+
+[2024-08-01 15:23:24] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2024-08-01 15:23:24] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 78127102dda339d8 [::1]:20132 failed checkpoint posthandshake: Already connected
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:3039616163626132383566653464356161626464376661366262393063353135613935326232656637623133616139343366656466643238653633346366366133626661626165386266393734663065313330363837313338333031376539303164633031643430643537353864613437393664633139373233333061303363) (srcIPAddr:[::1]:56570) (destIPAddr:[::1]:20131) 
+
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:6665626230323232636538636538323733316565636561646138393130653163643265396661653934623861666337303765356665376363373639363432613638326530373836356238323465343666633738316635363334316563633835373262323761613564353763333230643537343730303631326662653562393133) (srcIPAddr:[::1]:41442) (destIPAddr:[::1]:20136) 
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)进行separator handshake!
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913)进行separator handshake!
+
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:3331623464356163393737363061663963366533653434383464343062626664633032303361386532373231623435643932363033326138386431613036366439323261343765316232373834643463343265663031643130353365326136376537653334613966326535396430336433323437306331663632656237393361) (srcIPAddr:[::1]:53740) (destIPAddr:[::1]:20134) 
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (6665626230323232636538636538323733316565636561646138393130653163643265396661653934623861666337303765356665376363373639363432613638326530373836356238323465343666633738316635363334316563633835373262323761613564353763333230643537343730303631326662653562393133) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:3836346637343265353433386436666463326233353236383232366364316162333430326563363035353236336436643839666139383732393466633663663839663164613539396431333230373363633531643462353734393662346537373730663464393237663666666665613166393933663361396563303864623733) (srcIPAddr:[::1]:38460) (destIPAddr:[::1]:20133) 
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (3331623464356163393737363061663963366533653434383464343062626664633032303361386532373231623435643932363033326138386431613036366439323261343765316232373834643463343265663031643130353365326136376537653334613966326535396430336433323437306331663632656237393361) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73)进行separator handshake!
+
+[2024-08-01 15:23:24] [info] server.go:681 p3Chain/p2p/server.(*Server).runPeer Added Protocal peer (NodeID:3932303162643039393539633165633161626237383265333238666230613961653633323034376566326335656261663366303839633233383036343435316434383134383866396665313064386238393264393832643031636331646266323635646539336138663631363536313035663736326438383130666336653139) (srcIPAddr:[::1]:43070) (destIPAddr:[::1]:20135) 
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a)进行separator handshake!
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (3039616163626132383566653464356161626464376661366262393063353135613935326232656637623133616139343366656466643238653633346366366133626661626165386266393734663065313330363837313338333031376539303164633031643430643537353864613437393664633139373233333061303363) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (3836346637343265353433386436666463326233353236383232366364316162333430326563363035353236336436643839666139383732393466633663663839663164613539396431333230373363633531643462353734393662346537373730663464393237663666666665613166393933663361396563303864623733) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] whisper.go:215 p3Chain/p2p/whisper.(*Whisper).handlePeer 与节点 (3932303162643039393539633165633161626237383265333238666230613961653633323034376566326335656261663366303839633233383036343435316434383134383866396665313064386238393264393832643031636331646266323635646539336138663631363536313035663736326438383130666336653139) 进行 whisper handshake!
+
+[2024-08-01 15:23:24] [info] separator.go:116 p3Chain/core/separator.(*Separator).handlePeer 与节点(9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19)进行separator handshake!
+
+[2024-08-01 15:23:39] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 15:23:41] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 15:23:41] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 15:23:43] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 15:23:43] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 15:23:45] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 15:23:45] [info] peergroup.go:102 p3Chain/core/separator.(*PeerGroup).Start Separator Construct: Peer Group (upper) is started!
+
+[2024-08-01 15:23:45] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 15:23:45] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 15:23:45] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 15:23:45] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 15:23:45] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 04706c1f33a838df [::1]:37424 failed checkpoint posthandshake: Connected to self
+[2024-08-01 15:23:45] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 04706c1f33a838df [::1]:20130 failed checkpoint posthandshake: Connected to self
+[2024-08-01 15:23:45] [info] orderServer.go:586 p3Chain/core/blockOrdering.(*BlockOrderServer).simpleInit [Block Ordering] simple init begins
+
+[2024-08-01 15:23:45] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 15:23:45] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 15:23:47] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 15:23:50] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 15:23:50] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 15:23:50] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 15:23:50] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 15:23:50] [error] orderServer.go:593 p3Chain/core/blockOrdering.(*BlockOrderServer).simpleInit [Block Ordering] fail in simpleInit, no enough state messages collected!
+
+[2024-08-01 15:23:50] [info] orderServer.go:586 p3Chain/core/blockOrdering.(*BlockOrderServer).simpleInit [Block Ordering] simple init begins
+
+[2024-08-01 15:23:50] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 15:23:50] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 15:23:52] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 15:23:55] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 15:23:55] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 15:23:55] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 15:23:55] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 15:23:55] [error] orderServer.go:593 p3Chain/core/blockOrdering.(*BlockOrderServer).simpleInit [Block Ordering] fail in simpleInit, no enough state messages collected!
+
+[2024-08-01 15:23:55] [info] orderServer.go:586 p3Chain/core/blockOrdering.(*BlockOrderServer).simpleInit [Block Ordering] simple init begins
+
+[2024-08-01 15:23:55] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 15:23:55] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 15:23:57] [info] orderServer.go:377 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_STAT Msg
+
+[2024-08-01 15:23:57] [info] orderServer.go:380 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_STAT Msg的处理
+
+[2024-08-01 15:23:57] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 15:23:58] [info] orderServer.go:377 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_STAT Msg
+
+[2024-08-01 15:23:58] [info] orderServer.go:380 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_STAT Msg的处理
+

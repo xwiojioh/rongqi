@@ -1,0 +1,1167 @@
+[2024-08-01 16:23:00] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:03] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:03] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:03] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:03] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:03] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:03] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b, old version: 0x3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b
+
+[2024-08-01 16:23:05] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:08] [info] orderAgent.go:190 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg, next Block Version(3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b) and Block Height(9)
+
+[2024-08-01 16:23:08] [info] orderAgent.go:320 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 等待完成交易执行......
+
+[2024-08-01 16:23:08] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2024-08-01 16:23:08] [info] orderAgent.go:322 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 完成交易执行，交易回执(数量:1)生成成功!
+
+[2024-08-01 16:23:08] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:08] [info] orderAgent.go:192 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg的处理
+[2024-08-01 16:23:08] [info] orderAgent.go:200 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg, Msg.height:10  local.Height:9 
+
+[2024-08-01 16:23:08] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:08] [info] orderAgent.go:436 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 准备提交区块到数据库, current Block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2 
+
+[2024-08-01 16:23:08] [info] blockChain.go:308 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock开始启动, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:321 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] 测试1: CommitBlock可以拿到databaseMutex的写锁
+
+[2024-08-01 16:23:08] [info] blockChain.go:324 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock进行新区块的插入, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:331 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成新区块的插入, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:333 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备执行区块内的交易, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:340 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块内交易的执行, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:354 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新交易过滤器, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:358 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对交易过滤器的更新, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:08] [info] blockChain.go:368 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新区块链状态量, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2 , block Height:10 
+
+[2024-08-01 16:23:08] [info] blockChain.go:377 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块链状态量的更新, block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2 , block Height:10 
+
+[2024-08-01 16:23:08] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c commit Block into LevelDB
+
+[2024-08-01 16:23:08] [info] orderAgent.go:443 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 完成区块提交, current Block Hash:c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2 
+
+[2024-08-01 16:23:08] [info] orderAgent.go:202 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg的处理
+
+[2024-08-01 16:23:08] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:08] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:08] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:08] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:08] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:08] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:08] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:08] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:08] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:08] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2024-08-01 16:23:08] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:08] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:08] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0xc411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+[2024-08-01 16:23:08] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:08] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:08] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xc411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2, old version: 0x3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b
+
+[2024-08-01 16:23:09] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Request block start number (0), count (30)
+
+[2024-08-01 16:23:09] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (10) and currentHeight (9)
+
+[2024-08-01 16:23:09] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:09] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Request block start number (0), count (30)
+
+[2024-08-01 16:23:09] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (10) and currentHeight (9)
+
+[2024-08-01 16:23:09] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:09] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:09] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:10] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:13] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:13] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:13] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:13] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:13] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:13] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:13] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:13] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xc411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2, old version: 0xc411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:14] [info] orderAgent.go:190 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg, next Block Version(c411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2) and Block Height(10)
+
+[2024-08-01 16:23:14] [info] orderAgent.go:320 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 等待完成交易执行......
+
+[2024-08-01 16:23:14] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2024-08-01 16:23:14] [info] orderAgent.go:322 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 完成交易执行，交易回执(数量:1)生成成功!
+
+[2024-08-01 16:23:14] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:14] [info] orderAgent.go:192 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg的处理
+[2024-08-01 16:23:14] [info] orderAgent.go:200 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg, Msg.height:11  local.Height:10 
+
+[2024-08-01 16:23:14] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:14] [info] orderAgent.go:436 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 准备提交区块到数据库, current Block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75 
+
+[2024-08-01 16:23:14] [info] blockChain.go:308 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock开始启动, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:321 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] 测试1: CommitBlock可以拿到databaseMutex的写锁
+
+[2024-08-01 16:23:14] [info] blockChain.go:324 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock进行新区块的插入, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:331 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成新区块的插入, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:333 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备执行区块内的交易, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:340 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块内交易的执行, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:354 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新交易过滤器, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:358 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对交易过滤器的更新, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75
+
+[2024-08-01 16:23:14] [info] blockChain.go:368 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新区块链状态量, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75 , block Height:11 
+
+[2024-08-01 16:23:14] [info] blockChain.go:377 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块链状态量的更新, block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75 , block Height:11 
+
+[2024-08-01 16:23:14] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c commit Block into LevelDB
+
+[2024-08-01 16:23:14] [info] orderAgent.go:443 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 完成区块提交, current Block Hash:6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75 
+
+[2024-08-01 16:23:14] [info] orderAgent.go:202 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg的处理
+
+[2024-08-01 16:23:15] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:16] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Request block start number (0), count (30)
+
+[2024-08-01 16:23:16] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (11) and currentHeight (10)
+
+[2024-08-01 16:23:16] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:16] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Request block start number (0), count (30)
+
+[2024-08-01 16:23:16] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (11) and currentHeight (10)
+
+[2024-08-01 16:23:16] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:16] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:16] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:17] [info] orderAgent.go:190 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg, next Block Version(6c03448cb8153aef47edd2abe53b3f6deb1eb6c34b5f1889d30c114f7f4d7e75) and Block Height(11)
+
+[2024-08-01 16:23:17] [info] orderAgent.go:320 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 等待完成交易执行......
+
+[2024-08-01 16:23:17] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2024-08-01 16:23:17] [info] orderAgent.go:322 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 完成交易执行，交易回执(数量:1)生成成功!
+
+[2024-08-01 16:23:17] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:17] [info] orderAgent.go:192 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg的处理
+[2024-08-01 16:23:17] [info] orderAgent.go:200 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg, Msg.height:12  local.Height:11 
+
+[2024-08-01 16:23:17] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:17] [info] orderAgent.go:436 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 准备提交区块到数据库, current Block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb 
+
+[2024-08-01 16:23:17] [info] blockChain.go:308 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock开始启动, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:321 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] 测试1: CommitBlock可以拿到databaseMutex的写锁
+
+[2024-08-01 16:23:17] [info] blockChain.go:324 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock进行新区块的插入, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:331 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成新区块的插入, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:333 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备执行区块内的交易, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:340 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块内交易的执行, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:354 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新交易过滤器, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:358 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对交易过滤器的更新, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:17] [info] blockChain.go:368 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新区块链状态量, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb , block Height:12 
+
+[2024-08-01 16:23:17] [info] blockChain.go:377 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块链状态量的更新, block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb , block Height:12 
+
+[2024-08-01 16:23:17] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c commit Block into LevelDB
+
+[2024-08-01 16:23:17] [info] orderAgent.go:443 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 完成区块提交, current Block Hash:276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb 
+
+[2024-08-01 16:23:17] [info] orderAgent.go:202 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg的处理
+
+[2024-08-01 16:23:18] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:18] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:18] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:18] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:18] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+[2024-08-01 16:23:18] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:18] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:18] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb, old version: 0xc411d5321bf38a1774a2b03ecce86ae76cddcf496ef724668a7dc3ca5dc08de2
+
+[2024-08-01 16:23:18] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Request block start number (0), count (30)
+
+[2024-08-01 16:23:18] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (12) and currentHeight (11)
+
+[2024-08-01 16:23:18] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:18] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Request block start number (0), count (30)
+
+[2024-08-01 16:23:18] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (12) and currentHeight (11)
+
+[2024-08-01 16:23:18] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:18] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:18] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:19] [info] orderAgent.go:190 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg, next Block Version(276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb) and Block Height(12)
+
+[2024-08-01 16:23:19] [info] orderAgent.go:320 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 等待完成交易执行......
+
+[2024-08-01 16:23:19] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2024-08-01 16:23:19] [info] orderAgent.go:322 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 完成交易执行，交易回执(数量:1)生成成功!
+
+[2024-08-01 16:23:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:19] [info] orderAgent.go:192 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg的处理
+[2024-08-01 16:23:19] [info] orderAgent.go:200 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg, Msg.height:13  local.Height:12 
+
+[2024-08-01 16:23:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:19] [info] orderAgent.go:436 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 准备提交区块到数据库, current Block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa 
+
+[2024-08-01 16:23:19] [info] blockChain.go:308 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock开始启动, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:321 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] 测试1: CommitBlock可以拿到databaseMutex的写锁
+
+[2024-08-01 16:23:19] [info] blockChain.go:324 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock进行新区块的插入, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:331 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成新区块的插入, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:333 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备执行区块内的交易, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:340 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块内交易的执行, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:354 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新交易过滤器, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:358 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对交易过滤器的更新, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:19] [info] blockChain.go:368 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新区块链状态量, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa , block Height:13 
+
+[2024-08-01 16:23:19] [info] blockChain.go:377 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块链状态量的更新, block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa , block Height:13 
+
+[2024-08-01 16:23:19] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c commit Block into LevelDB
+
+[2024-08-01 16:23:19] [info] orderAgent.go:443 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 完成区块提交, current Block Hash:bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa 
+
+[2024-08-01 16:23:19] [info] orderAgent.go:202 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg的处理
+
+[2024-08-01 16:23:20] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:20] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 09aacba285fe4d5a [::1]:59810 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:23:20] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 09aacba285fe4d5a [::1]:20131 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:23:21] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Request block start number (0), count (30)
+
+[2024-08-01 16:23:21] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (13) and currentHeight (12)
+
+[2024-08-01 16:23:21] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:21] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Request block start number (0), count (30)
+
+[2024-08-01 16:23:21] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (13) and currentHeight (12)
+
+[2024-08-01 16:23:21] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:21] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:21] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:23] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:23] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:23] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:23] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:23] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:23] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:23] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:23] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:23] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:23] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2024-08-01 16:23:23] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:23] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:23] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0xbb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+[2024-08-01 16:23:23] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:23] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:23] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xbb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa, old version: 0x276a32e9b6a7603a953bcf8af764f34bae4e28597d13ea8485928f2f6b9bfbcb
+
+[2024-08-01 16:23:23] [info] orderAgent.go:190 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg, next Block Version(bb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa) and Block Height(13)
+
+[2024-08-01 16:23:23] [info] orderAgent.go:320 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 等待完成交易执行......
+
+[2024-08-01 16:23:23] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2024-08-01 16:23:23] [info] orderAgent.go:322 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleNEXT [Block Ordering] Upper Consensus: 完成交易执行，交易回执(数量:1)生成成功!
+
+[2024-08-01 16:23:23] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:23] [info] orderAgent.go:192 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_NEXT Msg的处理
+[2024-08-01 16:23:24] [info] orderAgent.go:200 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel收到来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg, Msg.height:14  local.Height:13 
+
+[2024-08-01 16:23:24] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e, msgcode: 3
+
+[2024-08-01 16:23:24] [info] orderAgent.go:436 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 准备提交区块到数据库, current Block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a 
+
+[2024-08-01 16:23:24] [info] blockChain.go:308 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock开始启动, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:321 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] 测试1: CommitBlock可以拿到databaseMutex的写锁
+
+[2024-08-01 16:23:24] [info] blockChain.go:324 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock进行新区块的插入, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:331 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成新区块的插入, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:333 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备执行区块内的交易, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:340 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块内交易的执行, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:354 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新交易过滤器, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:358 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对交易过滤器的更新, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:24] [info] blockChain.go:368 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock准备更新区块链状态量, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a , block Height:14 
+
+[2024-08-01 16:23:24] [info] blockChain.go:377 p3Chain/core/eles.(*BlockChain).CommitBlock [Block Chain] CommitBlock完成对区块链状态量的更新, block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a , block Height:14 
+
+[2024-08-01 16:23:24] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c commit Block into LevelDB
+
+[2024-08-01 16:23:24] [info] orderAgent.go:443 p3Chain/core/blockOrdering.(*BlockOrderAgent).handleCMIT [Block Ordering] 完成区块提交, current Block Hash:10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a 
+
+[2024-08-01 16:23:24] [info] orderAgent.go:202 p3Chain/core/blockOrdering.(*BlockOrderAgent).ProcessMessage [Block Ordering] Upper Channel完成对来自节点(04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e)的 CODE_CMIT Msg的处理
+
+[2024-08-01 16:23:24] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Request block start number (0), count (30)
+
+[2024-08-01 16:23:24] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (14) and currentHeight (13)
+
+[2024-08-01 16:23:24] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:24] [info] synchronization.go:234 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlockHashesFromNumberMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Request block start number (0), count (30)
+
+[2024-08-01 16:23:24] [info] blockChain.go:515 p3Chain/core/eles.(*BlockChain).GetBlockByNumber [Block Chain] GetBlockByNumber 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (14) and currentHeight (13)
+
+[2024-08-01 16:23:24] [info] blockChain.go:476 p3Chain/core/eles.(*BlockChain).GetBlockHashesFromHash [Block Chain] GetBlockHashesFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:24] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:24] [info] synchronization.go:307 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: Receive GetBlocksMsg from remote peer (864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73), Total number (1) of blocks to be acquired by remote peer, Total number (1) of blocks returned
+
+[2024-08-01 16:23:25] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:28] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:28] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:28] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:28] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:28] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:28] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2024-08-01 16:23:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2024-08-01 16:23:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2024-08-01 16:23:28] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+[2024-08-01 16:23:28] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:28] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:28] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0xbb44dfcbc389adc4efcdd310a1267f20451fe0e0e4fc299498abaaab5af5b6fa
+
+[2024-08-01 16:23:30] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:33] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:33] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:33] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:33] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:33] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:33] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:33] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:33] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:35] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:38] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:38] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:38] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:38] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:38] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:38] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:38] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:38] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:40] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:43] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:43] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:43] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:43] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:43] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:43] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:43] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:43] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:45] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:48] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:48] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:48] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:48] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:48] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:48] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:48] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:48] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:50] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:52] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 09aacba285fe4d5a [::1]:58118 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:23:52] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 09aacba285fe4d5a [::1]:20131 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:23:53] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:53] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:53] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:53] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:53] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:53] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:53] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:53] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 16:23:55] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c建立静态链接, 节点IP:::1 , 端口号:20131
+
+[2024-08-01 16:23:58] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:23:58] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (net0)
+
+[2024-08-01 16:23:58] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) , NetID (upper)
+
+[2024-08-01 16:23:58] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c) 的静态连接 
+
+[2024-08-01 16:23:58] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c
+
+[2024-08-01 16:23:58] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 864f742e5438d6fdc2b35268226cd1ab3402ec6055263d6d89fa987294fc6cf89f1da599d132073cc51d4b57496b4e7770f4d927f6fffea1f993f3a9ec08db73, msgcode: 7
+
+[2024-08-01 16:23:58] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9201bd09959c1ec1abb782e328fb0a9ae632047ef2c5ebaf3f089c238064451d481488f9fe10d8b892d982d01cc1dbf265de93a8f61656105f762d8810fc6e19, msgcode: 7
+
+[2024-08-01 16:23:58] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+

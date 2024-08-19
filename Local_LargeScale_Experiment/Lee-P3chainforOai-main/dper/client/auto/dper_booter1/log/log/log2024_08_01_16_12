@@ -1,0 +1,262 @@
+[2024-08-01 16:12:00] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:00] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:00] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:00] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:02] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:05] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:05] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:05] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:05] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:07] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:10] [info] orderServer.go:360 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg
+
+[2024-08-01 16:12:10] [info] orderServer.go:362 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg的处理
+
+[2024-08-01 16:12:10] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:10] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:10] [info] orderServer.go:450 p3Chain/core/blockOrdering.(*BlockOrderServer).tryLaunchNewRound [Block Ordering] A new next message is generated and sent, version: 7ed9f5882796d86d3997e392be3cc3848f400a0ffcd9191db986ba31f13c7eaf, height: 5, BlockID: 0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a
+
+[2024-08-01 16:12:10] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:10] [warning] orderServer.go:506 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] Not enough signatures got in round version 7ed9f5882796d86d3997e392be3cc3848f400a0ffcd9191db986ba31f13c7eaf, height 5
+
+[2024-08-01 16:12:10] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:10] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)针对区块(0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a)的交易回执(cf9aea3d1ee7b0caa998ffaf1918972603e4964070aa356597ab1726e407a9cb)
+
+[2024-08-01 16:12:10] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:10] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:10] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)针对区块(0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a)的交易回执(cf9aea3d1ee7b0caa998ffaf1918972603e4964070aa356597ab1726e407a9cb)
+
+[2024-08-01 16:12:10] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:10] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:10] [info] orderServer.go:525 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] 成功发送Commit Msg, next Block Hash(0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a) Height(6)
+
+[2024-08-01 16:12:10] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg
+
+[2024-08-01 16:12:10] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:10] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg
+
+[2024-08-01 16:12:10] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:10] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:10] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:10] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:10] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:12] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:15] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:15] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:15] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:15] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:16] [info] orderServer.go:360 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg
+
+[2024-08-01 16:12:16] [info] orderServer.go:362 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg的处理
+
+[2024-08-01 16:12:16] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:16] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:16] [info] orderServer.go:450 p3Chain/core/blockOrdering.(*BlockOrderServer).tryLaunchNewRound [Block Ordering] A new next message is generated and sent, version: 0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a, height: 6, BlockID: 46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c
+
+[2024-08-01 16:12:16] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:16] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:16] [warning] orderServer.go:506 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] Not enough signatures got in round version 0268b4e146f9b3a887fde7474d7249520ce70f692b6ff3f80967a05a87ad048a, height 6
+
+[2024-08-01 16:12:16] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:16] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:16] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)针对区块(46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c)的交易回执(de5f087783c2a7735fe694914e9a1be1d2a39c416ae815dc804804a9bde272a7)
+
+[2024-08-01 16:12:16] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)针对区块(46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c)的交易回执(de5f087783c2a7735fe694914e9a1be1d2a39c416ae815dc804804a9bde272a7)
+
+[2024-08-01 16:12:16] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:16] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:16] [info] orderServer.go:525 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] 成功发送Commit Msg, next Block Hash(46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c) Height(7)
+
+[2024-08-01 16:12:16] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg
+
+[2024-08-01 16:12:16] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:16] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg
+
+[2024-08-01 16:12:16] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:17] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:19] [info] orderServer.go:360 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg
+
+[2024-08-01 16:12:19] [info] orderServer.go:362 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg的处理
+
+[2024-08-01 16:12:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:19] [info] orderServer.go:450 p3Chain/core/blockOrdering.(*BlockOrderServer).tryLaunchNewRound [Block Ordering] A new next message is generated and sent, version: 46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c, height: 7, BlockID: f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245
+
+[2024-08-01 16:12:19] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:19] [warning] orderServer.go:506 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] Not enough signatures got in round version 46607e5320e62176ed0c6f7f0d5e498cafbe1caa25f54b5abcac11df1e659b7c, height 7
+
+[2024-08-01 16:12:19] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:19] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)针对区块(f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245)的交易回执(fc1b3c07db276e6f0e84e37aa4f1a4151d14c6a01602a69416bbb3226b3315f8)
+
+[2024-08-01 16:12:19] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:19] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:19] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)针对区块(f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245)的交易回执(fc1b3c07db276e6f0e84e37aa4f1a4151d14c6a01602a69416bbb3226b3315f8)
+
+[2024-08-01 16:12:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:19] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:19] [info] orderServer.go:525 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] 成功发送Commit Msg, next Block Hash(f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245) Height(8)
+
+[2024-08-01 16:12:19] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg
+
+[2024-08-01 16:12:19] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:19] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg
+
+[2024-08-01 16:12:19] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:20] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:20] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:20] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:20] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:22] [info] orderServer.go:360 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg
+
+[2024-08-01 16:12:22] [info] orderServer.go:362 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_UPLD Msg的处理
+
+[2024-08-01 16:12:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:22] [info] orderServer.go:450 p3Chain/core/blockOrdering.(*BlockOrderServer).tryLaunchNewRound [Block Ordering] A new next message is generated and sent, version: f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245, height: 8, BlockID: 3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b
+
+[2024-08-01 16:12:22] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:22] [warning] orderServer.go:506 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] Not enough signatures got in round version f9ae8d6801db41eb1bab63919acdfe287cedbebfb7824bf5bb7abc1dcef64245, height 8
+
+[2024-08-01 16:12:22] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:22] [info] orderServer.go:366 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg
+
+[2024-08-01 16:12:22] [info] orderServer.go:368 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_SIGN Msg的处理
+
+[2024-08-01 16:12:22] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)针对区块(3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b)的交易回执(90cbfd4a24afacebf49c3a721d7bc22115c3e108496f629e4e3ce7344d9f2c43)
+
+[2024-08-01 16:12:22] [info] orderServer.go:674 p3Chain/core/blockOrdering.(*BlockOrderServer).handleSign [Block Ordering] 接收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)针对区块(3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b)的交易回执(90cbfd4a24afacebf49c3a721d7bc22115c3e108496f629e4e3ce7344d9f2c43)
+
+[2024-08-01 16:12:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f, msgcode: 3
+
+[2024-08-01 16:12:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c, msgcode: 3
+
+[2024-08-01 16:12:22] [info] orderServer.go:525 p3Chain/core/blockOrdering.(*BlockOrderServer).tryCommit [Block Ordering] 成功发送Commit Msg, next Block Hash(3d0cc2fa7312e32f67d34a175cbc5faac25169f29dffbb650feea129870fe05b) Height(9)
+
+[2024-08-01 16:12:22] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg
+
+[2024-08-01 16:12:22] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:22] [info] orderServer.go:372 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel收到来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg
+
+[2024-08-01 16:12:22] [info] orderServer.go:374 p3Chain/core/blockOrdering.(*BlockOrderServer).msgProcess [Block Ordering] Upper Channel完成对来自节点(09aacba285fe4d5aabdd7fa6bb90c515a952b2ef7b13aa943fedfd28e634cf6a3bfabae8bf974f0e1306871383017e901dc01d40d5758da4796dc1972330a03c)的 CODE_DONE Msg的处理
+
+[2024-08-01 16:12:22] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:25] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:25] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:25] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:25] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:27] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:27] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 04706c1f33a838df [::1]:45640 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:12:27] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 04706c1f33a838df [::1]:20130 failed checkpoint posthandshake: Connected to self
+[2024-08-01 16:12:30] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:30] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:30] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:30] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:32] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:35] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:35] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:35] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:35] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:37] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:40] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:40] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:40] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:40] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:42] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:45] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:45] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:45] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:45] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:47] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:50] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:50] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:50] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:50] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:52] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+
+[2024-08-01 16:12:55] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 16:12:55] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) , NetID (upper)
+
+[2024-08-01 16:12:55] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e) 的静态连接 
+
+[2024-08-01 16:12:55] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e
+
+[2024-08-01 16:12:57] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 04706c1f33a838df7620159d99a8aa4df7fb43ee4c8133ddfa1d17672b9f7e1b689a82956165ce6f807f52f03be42831f911d7096f935e9a4505aaea74fb8b1e建立静态链接, 节点IP::: , 端口号:20130
+

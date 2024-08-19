@@ -1,0 +1,208 @@
+[2024-08-01 18:28:02] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:02] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:02] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:02] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:02] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:02] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:02] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:02] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:04] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:07] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:07] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:07] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:07] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:07] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:07] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:07] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:07] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:09] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:12] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:12] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:12] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:12] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:12] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:12] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:12] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:12] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:14] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:17] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:17] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:17] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:17] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:17] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:17] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:17] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:17] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:19] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:22] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:22] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:22] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:22] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:22] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:22] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 78127102dda339d8 [::1]:41742 failed checkpoint posthandshake: Connected to self
+[2024-08-01 18:28:22] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 78127102dda339d8 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2024-08-01 18:28:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:22] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:22] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:24] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:27] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:27] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:27] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:27] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:27] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:27] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:27] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:27] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:29] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:32] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:32] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:32] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:32] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:32] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:32] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:32] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:32] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:34] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:37] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:37] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:37] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:37] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:37] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:37] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:37] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:37] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:38] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:42] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:42] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:42] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:42] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:42] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:42] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:42] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:42] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:44] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:47] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:47] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:47] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:47] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:47] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:47] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:47] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:47] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:48] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:52] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:52] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:52] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:52] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:52] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:52] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:52] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:52] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:54] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+
+[2024-08-01 18:28:54] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 78127102dda339d8 [::1]:57070 failed checkpoint posthandshake: Connected to self
+[2024-08-01 18:28:54] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 78127102dda339d8 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2024-08-01 18:28:57] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2024-08-01 18:28:57] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (net1)
+
+[2024-08-01 18:28:57] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) , NetID (upper)
+
+[2024-08-01 18:28:57] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f) 的静态连接 
+
+[2024-08-01 18:28:57] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f
+
+[2024-08-01 18:28:57] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 31b4d5ac97760af9c6e3e4484d40bbfdc0203a8e2721b45d926032a88d1a066d922a47e1b2784d4c42ef01d1053e2a67e7e34a9f2e59d03d32470c1f62eb793a, msgcode: 7
+
+[2024-08-01 18:28:57] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: febb0222ce8ce82731eeceada8910e1cd2e9fae94b8afc707e5fe7cc769642a682e07865b824e46fc781f56341ecc8572b27aa5d57c320d574700612fbe5b913, msgcode: 7
+
+[2024-08-01 18:28:57] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a, old version: 0x10d8724a49f89e8b75ee3afa28ee512e7344e9f37ce0da9064f886a0898c9f1a
+
+[2024-08-01 18:28:59] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 78127102dda339d84d45d6616265053571f8bf8fbc381fec50b70097eae0ddcaa9c84298cb3745ddd634a5440930b83cb599ccb0487e03752bc08027ceaf519f建立静态链接, 节点IP:::1 , 端口号:20132
+

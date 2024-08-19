@@ -1,0 +1,158 @@
+# TUTORIAL STEP BY STEP
+This tutorial is for helping you to construct a OAI-based Unique Decentrailzed Identifiers local large scale experiment
+- Of course, these code also can deploy for cloud based experiment.
+
+## Prerequisite
+### 1. VPN
+- If you need VPN to download or connet to docker hub, you need to adjust the configuration.
+```
+allow-lan: true
+
+bind-address: '*'  ##if you don't have this item, just increase it. 
+```
+- Terminal proxy configuration
+```
+export http_proxy=http://127.0.0.1:7890
+
+export https_proxy=http://127.0.0.1:7890
+
+export ALL_PROXY=socks5://127.0.0.1:7891
+
+```
+- Clash activate
+```
+# new terminal
+chmod +rwx -R clash/
+
+cd clash/
+
+./clash -d .
+```
+
+
+### 2. docker and others
+| Software                   | Version                                 |
+|:-------------------------- |:----------------------------------------|
+| docker engine              | 19.03.6, build 369ce74a3c               |
+| docker-compose             | 1.27.4, build 40524192                  |
+| Host operating system      | Ubuntu 18.04.4 LTS                      |
+| Container operating system | Ubuntu 18.04                            |
+| tshark                     | Minimum 3.4.4 (Git commit c33f6306cbb2) |
+| wireshark                  | Minimum 3.4.4 (Git commit c33f6306cbb2) |
+
+- docker engine installation
+```
+sudo apt-get update
+
+sudo apt-get install \
+    ca-certificates \
+    curl \
+    gnupg \
+    lsb-release
+
+# add key 
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg    
+
+curl -fsSL https://mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://mirrors.aliyun.com/docker-ce/linux/ubuntu \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+sudo apt-get update
+
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+sudo systemctl start docker
+
+sudo systemctl enable docker
+
+sudo docker --version
+
+# add user to docker group
+sudo usermod -aG docker $USER
+
+newgrp docker
+
+```
+- docker-compose installation
+```
+DOCKER_COMPOSE_VERSION=$(curl -s https://api.github.com/repos/docker/compose/releases/latest | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+
+sudo curl -L "https://github.com/docker/compose/releases/download/${DOCKER_COMPOSE_VERSION}/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+sudo chmod +x /usr/local/bin/docker-compose
+
+docker-compose --version
+
+sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+
+```
+- wireshark installation
+```
+sudo apt-get install wireshark
+
+sudo usermod -aG wireshark $USER
+
+wireshark --version
+```
+
+- tshark installation
+```
+sudo apt-get install tshark
+
+sudo usermod -aG tshark $USER
+
+tshark --version
+```
+
+
+
+### 3. docker proxy configuration
+```
+sudo mkdir -p /etc/systemd/system/docker.service.d
+
+sudo vim /etc/systemd/system/docker.service.d/http-proxy.conf
+```
+- Add proxy
+```
+[Service]
+Environment="HTTP_PROXY=http://your_proxy_address:port"
+Environment="HTTPS_PROXY=https://your_proxy_address:port"
+Environment="NO_PROXY=localhost,127.0.0.1"
+```
+
+
+## 1. Build core network function: oai-amf and oai-smf
+- UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
+- Line 435, change the network address to yours
+
+
+```
+cd ../Local_LargeScale_Experiment/oai-cn5g-fed/
+
+sudo docker build --target oai-amf --tag bc-amf:v1.5.5 \
+               --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
+               --build-arg BASE_IMAGE=ubuntu:focal \
+               component/oai-amf
+
+sudo docker build --target oai-smf --tag bc-smf:v1.5.5 \
+               --file component/oai-smf/docker/Dockerfile.smf.ubuntu \
+               --build-arg BASE_IMAGE=ubuntu:focal \
+               component/oai-smf
+
+```
+
+- For convenient, mirrors from aliyun is used in component/oai-amf/docker/Dockerfile.amf.ubuntu. You can change if neccessary. 
+
+## 2. Pull the rest of the network function and Activate the core network 
+- docker-compose-basic-nrf.yaml in docker-compose/docker-compose-basic-nrf.yaml
+- The element of environment, can change to your place, and record a correct timeline in network function docker. 
+
+
+```
+cd ../Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
+
+python3 core-network.py --type start-basic
+```
+- WARM: Must shut down all the VPN instrument.

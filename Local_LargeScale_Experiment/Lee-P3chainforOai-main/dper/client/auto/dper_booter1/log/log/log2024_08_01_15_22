@@ -1,0 +1,7 @@
+[2024-08-01 15:22:39] [info] p3Chain.go:18 main.main [Dper] Dper Client running in PID: 6986  PPID: 6405 
+
+[2024-08-01 15:22:39] [info] server.go:322 p3Chain/p2p/server.(*Server).Start P2P: Prepare for Starting Server...
+
+[2024-08-01 15:22:41] [info] whisper.go:177 p3Chain/p2p/whisper.(*Whisper).Start P2P: Whisper started
+
+[2024-08-01 15:22:41] [info] server.go:567 p3Chain/p2p/server.(*Server).listenLoop Listening on:[::]:20130
