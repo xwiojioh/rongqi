@@ -101,7 +101,7 @@ wireshark --version
 ```
 sudo apt-get install tshark
 
-sudo usermod -aG tshark $USER
+sudo usermod -aG wireshark $USER
 
 tshark --version
 ```
@@ -117,11 +117,29 @@ sudo vim /etc/systemd/system/docker.service.d/http-proxy.conf
 - Add proxy
 ```
 [Service]
-Environment="HTTP_PROXY=http://your_proxy_address:port"
-Environment="HTTPS_PROXY=https://your_proxy_address:port"
+Environment="HTTP_PROXY=http://127.0.0.1:7890"
+Environment="HTTPS_PROXY=http://127.0.0.1:7890"
 Environment="NO_PROXY=localhost,127.0.0.1"
 ```
 
+- reload docker
+```
+sudo systemctl daemon-reload
+
+sudo systemctl restart docker
+```
+
+### 4. git clone
+- pre-config
+```
+git config --global http.proxy http://127.0.0.1:7890
+git config --global https.proxy http://127.0.0.1:7890
+```
+- then git
+
+```
+git clone https://github.com/SuperGaric/Unique-Decentralized-Identifiers-Experiments.git
+```
 
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp

@@ -430,10 +430,11 @@ int UlNasTransport::Decode(uint8_t* buf, int len) {
               curl = curl_easy_init();
               if(curl) {
                 curl_easy_setopt(curl, CURLOPT_CUSTOMREQUEST, "POST");
-                // curl_easy_setopt(curl, CURLOPT_URL, "http://10.129.182.231:8004/dper/setdid");//给ue上户口
-                // curl_easy_setopt(curl, CURLOPT_URL, "http://192.168.1.2:8004/dper/setdid");//给ue上户口，demo的地址
-                curl_easy_setopt(curl, CURLOPT_URL, "http://10.129.182.231:8004/dper/setdid");//给ue上户口，测试的地址
-                // curl_easy_setopt(curl, CURLOPT_URL, "http://192.168.5.21:8004/dper/setdid");//给ue上户口，外勤的地址
+                // curl_easy_setopt(curl, CURLOPT_URL, "http://10.129.182.231:8004/dper/setdid");//ue udid registration
+                // curl_easy_setopt(curl, CURLOPT_URL, "http://192.168.1.2:8004/dper/setdid");//ue udid, demo address
+                // curl_easy_setopt(curl, CURLOPT_URL, "http://10.129.182.231:8004/dper/setdid");//ue udid, local experiment address
+                // curl_easy_setopt(curl, CURLOPT_URL, "http://192.168.5.21:8004/dper/setdid");//ue udid, zaojianan address
+                curl_easy_setopt(curl, CURLOPT_URL, "http://127.0.0.1:8004/dper/setdid");//ue udid, local experiment address
 
                 curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 1L);
                 curl_easy_setopt(curl, CURLOPT_DEFAULT_PROTOCOL, "https");
