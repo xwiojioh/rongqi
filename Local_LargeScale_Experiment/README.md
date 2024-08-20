@@ -150,13 +150,21 @@ wget https://go.dev/dl/go1.20.1.linux-amd64.tar.gz
 
 sudo tar -C /usr/local -xzf go1.20.1.linux-amd64.tar.gz
 
+```
+- config the go PATH
+```
+vim ~/.bashrc
+
+## add this sentence
 export PATH=$PATH:/usr/local/go/bin
 
-source ~/.profile
+## save the vim
+
+source ~/.bashrc
 
 go version
-
 ```
+
 
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
@@ -198,4 +206,22 @@ python3 core-network.py --type start-basic
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
 
 ./build.sh
+
+cd conf/
+
+go run initConfig.go
+
+cd ..
+
+cd auto/
+
+## stop use ./stopAll.sh
+./startAll.sh
+
+cd ..
+
+cd register/
+
+go run register_account.go
 ```
+- warning: conf/ auto/ register/ suggest to open in defferent terminal
