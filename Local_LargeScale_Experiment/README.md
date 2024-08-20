@@ -149,7 +149,7 @@ git clone https://github.com/SuperGaric/Unique-Decentralized-Identifiers-Experim
 ```
 cd ../Local_LargeScale_Experiment/oai-cn5g-fed/
 
-sudo docker build --target oai-amf --tag bc-amf:v1.5.5 \
+sudo docker build --target oai-amf --tag bc-amf:v1.5.7 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
                --build-arg BASE_IMAGE=ubuntu:focal \
                component/oai-amf

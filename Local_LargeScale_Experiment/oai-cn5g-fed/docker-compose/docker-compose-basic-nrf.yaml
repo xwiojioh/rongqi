@@ -97,9 +97,9 @@ services:
     oai-amf:
         container_name: "oai-amf"
         # image: oaisoftwarealliance/oai-amf:v2.0.1
-        image: bc-amf:v1.5.6 #bupt
+        # image: bc-amf:v1.5.6 #bupt
         # image: bc-amf:v1.5.5 #zaojiajie
-        # image: bc-amf:v1.5.7 #cloud
+        image: bc-amf:v1.5.7 #cloud
         expose:
             - 80/tcp
             - 8080/tcp
