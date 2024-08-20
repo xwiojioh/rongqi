@@ -165,6 +165,36 @@ source ~/.bashrc
 go version
 ```
 
+### 6. cmake configuration
+```
+sudo apt update
+
+sudo apt install cmake
+
+cmake --version
+
+sudo apt install ninja-build
+
+sudo apt install build-essential
+
+sudo apt install ccache
+
+sudo apt install libtool pkg-config
+
+git clone https://github.com/velichkov/asn1c.git
+
+cd asn1c
+git checkout aper-prefix
+
+autoreconf -iv
+./configure
+make
+sudo make install
+
+asn1c -v
+
+```
+
 
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
@@ -172,7 +202,7 @@ go version
 
 
 ```
-cd ../Local_LargeScale_Experiment/oai-cn5g-fed/
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed
 
 sudo docker build --target oai-amf --tag bc-amf:v1.5.5 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
@@ -225,3 +255,21 @@ cd register/
 go run register_account.go
 ```
 - warning: conf/ auto/ register/ suggest to open in defferent terminal
+
+## 3. build UE with U-DID system 
+- use UE_copy_build_withDID.py to build n UE
+- vim the UE_copy_build_withDID.py
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
+
+vim UE_copy_build_withDID.py
+
+...
+## change the count of UE
+count = 100 
+```
+- operate the UE_copy_build_withDID.py
+```
+python3 UE_copy_build_withDID.py
+```
+
