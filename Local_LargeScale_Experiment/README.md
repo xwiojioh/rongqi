@@ -141,6 +141,23 @@ git config --global https.proxy http://127.0.0.1:7890
 git clone https://github.com/SuperGaric/Unique-Decentralized-Identifiers-Experiments.git
 ```
 
+### 5. go instrument configuration
+```
+sudo apt update
+sudo apt upgrade
+
+wget https://go.dev/dl/go1.20.1.linux-amd64.tar.gz
+
+sudo tar -C /usr/local -xzf go1.20.1.linux-amd64.tar.gz
+
+export PATH=$PATH:/usr/local/go/bin
+
+source ~/.profile
+
+go version
+
+```
+
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
 - Line 435, change the network address to yours
@@ -174,3 +191,11 @@ cd ../Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
 python3 core-network.py --type start-basic
 ```
 - WARM: Must shut down all the VPN instrument.
+
+## 2. Activate the P3-Chain
+- go to the client/ folder
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
+
+./build.sh
+```
