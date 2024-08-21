@@ -192,7 +192,6 @@ make
 sudo make install
 
 asn1c -v
-
 ```
 
 
@@ -257,6 +256,50 @@ go run register_account.go
 - warning: conf/ auto/ register/ suggest to open in defferent terminal
 
 ## 3. build UE with U-DID system 
+- build UHD from source
+```
+sudo apt update
+
+sudo apt install -y autoconf automake build-essential ccache cmake cpufrequtils doxygen ethtool g++ git inetutils-tools libboost-all-dev libncurses5 libncurses5-dev libusb-1.0-0 libusb-1.0-0-dev libusb-dev python3-dev python3-mako python3-numpy python3-requests python3-scipy python3-setuptools python3-ruamel.yaml
+
+git clone https://github.com/EttusResearch/uhd.git ~/uhd
+
+cd ~/uhd
+
+git checkout v4.6.0.0
+
+cd host
+
+mkdir build
+
+cd build
+
+cmake ../
+
+make -j $(nproc)
+
+make test # This step is optional
+
+sudo make install
+
+sudo ldconfig
+
+sudo uhd_images_downloader
+```
+- build oai dependencies
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/01-modified-openairinterface5g_withDID/cmake_targets
+
+./build_oai -I
+
+# nrscope dependencies
+sudo apt install -y libforms-dev libforms-bin
+
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/openairinterface5g_withoutDID/cmake_targets
+
+./build_oai -I
+```
+
 - use UE_copy_build_withDID.py to build n UE
 - vim the UE_copy_build_withDID.py
 ```
