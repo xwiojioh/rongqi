@@ -141,13 +141,68 @@ git config --global https.proxy http://127.0.0.1:7890
 git clone https://github.com/SuperGaric/Unique-Decentralized-Identifiers-Experiments.git
 ```
 
+### 5. go instrument configuration
+```
+sudo apt update
+sudo apt upgrade
+
+wget https://go.dev/dl/go1.20.1.linux-amd64.tar.gz
+
+sudo tar -C /usr/local -xzf go1.20.1.linux-amd64.tar.gz
+
+```
+- config the go PATH
+```
+vim ~/.bashrc
+
+## add this sentence
+export PATH=$PATH:/usr/local/go/bin
+
+## save the vim
+
+source ~/.bashrc
+
+go version
+```
+
+### 6. cmake configuration
+```
+sudo apt update
+
+sudo apt install cmake
+
+cmake --version
+
+sudo apt install ninja-build
+
+sudo apt install build-essential
+
+sudo apt install ccache
+
+sudo apt install libtool pkg-config
+
+git clone https://github.com/velichkov/asn1c.git
+
+cd asn1c
+git checkout aper-prefix
+
+autoreconf -iv
+./configure
+make
+sudo make install
+
+asn1c -v
+
+```
+
+
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
 - Line 435, change the network address to yours
 
 
 ```
-cd ../Local_LargeScale_Experiment/oai-cn5g-fed/
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed
 
 sudo docker build --target oai-amf --tag bc-amf:v1.5.7 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
@@ -174,3 +229,47 @@ cd ../Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
 python3 core-network.py --type start-basic
 ```
 - WARM: Must shut down all the VPN instrument.
+
+## 2. Activate the P3-Chain
+- go to the client/ folder
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
+
+./build.sh
+
+cd conf/
+
+go run initConfig.go
+
+cd ..
+
+cd auto/
+
+## stop use ./stopAll.sh
+./startAll.sh
+
+cd ..
+
+cd register/
+
+go run register_account.go
+```
+- warning: conf/ auto/ register/ suggest to open in defferent terminal
+
+## 3. build UE with U-DID system 
+- use UE_copy_build_withDID.py to build n UE
+- vim the UE_copy_build_withDID.py
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
+
+vim UE_copy_build_withDID.py
+
+...
+## change the count of UE
+count = 100 
+```
+- operate the UE_copy_build_withDID.py
+```
+python3 UE_copy_build_withDID.py
+```
+
