@@ -314,5 +314,54 @@ count = 100
 - operate the UE_copy_build_withDID.py
 ```
 python3 UE_copy_build_withDID.py
+
+### if use SSH, can try nuhup
+### for example
+nohup python3 UE_copy_build_withDID.py
+
+tail -f nohup.logs
 ```
+
+## 4. build UE without U-DID system 
+- use UE_copy_build_withDID.py to build n UE without U-DID
+- vim the UE_copy_build_withoutDID.py
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
+
+vim UE_copy_build_withoutDID.py
+
+...
+## change the count of UE
+count = 100 
+```
+- operate the UE_copy_build_withoutDID.py
+```
+python3 UE_copy_build_withoutDID.py
+
+### if use SSH, can try nuhup
+### for example
+nohup python3 UE_copy_build_withoutDID.py
+
+tail -f nohup.logs
+```
+
+## 5. build U-DID initialization procedure
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local/
+
+vim Changeport.py
+
+### change the count
+num_versions = 5
+###
+
+python3 ChangePort.py
+
+or nohup python3 ChangePort.py
+tail -f nohup.logs
+```
+
+
+
+
 
