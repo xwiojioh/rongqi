@@ -223,7 +223,7 @@ sudo docker build --target oai-smf --tag bc-smf:v1.5.5 \
 
 
 ```
-cd ../Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
 
 python3 core-network.py --type start-basic
 ```
@@ -361,6 +361,20 @@ or nohup python3 ChangePort.py
 tail -f nohup.logs
 ```
 
+## 6. Activate U-DID initialization procedure
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local/
+
+###
+vim startdidserver.py
+count = 5 # change the count
+###
+
+nohup python3 startdidserver.py
+tail -f nohup.logs
+## if use cloud server, use startdidserver-cloud.py
+
+```
 
 
 
