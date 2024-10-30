@@ -229,7 +229,7 @@ python3 core-network.py --type start-basic
 ```
 - WARM: Must shut down all the VPN instrument.
 
-## 2. Activate the P3-Chain
+## 3. Activate the P3-Chain
 - go to the client/ folder
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
@@ -255,7 +255,7 @@ go run register_account.go
 ```
 - warning: conf/ auto/ register/ suggest to open in defferent terminal
 
-## 3. build UE with U-DID system 
+## 4. build UE with U-DID system 
 - build UHD from source
 ```
 sudo apt update
@@ -375,7 +375,25 @@ tail -f nohup.logs
 ## if use cloud server, use startdidserver-cloud.py
 
 ```
+## 7. Activate UE with U-DID system
+- This process will activate UE with U-DID system and activate the monitor system of UE, to extract the CPU and MEM cost of UE with U-DID.
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
 
+python3 multiple_UE_start_withDID.py
+
+```
+- The monitor time is set by 60s, thus, the first time monitoring is not accurate.
+- After waiting for the initial waiting time to arrive.
+```
+(new terminal)
+docker logs --since 10min oai-smf
+### to checkout if the UE finish the PDU session establishment.
+```
+- If all the UE finished PDU seesion establishment, you can shut down the UE terminal and grep the time cost.
+```
+python3 timegrep_withDID.py
+``` 
 
 
 
