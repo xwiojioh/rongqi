@@ -366,13 +366,12 @@ tail -f nohup.logs
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local/
 
 ###
-vim startdidserver.py
+vim startdidserver_withoutbash.py
 count = 5 # change the count
 ###
 
-nohup python3 startdidserver.py
+nohup python3 startdidserver_withoubash.py
 tail -f nohup.logs
-## if use cloud server, use startdidserver-cloud.py
 
 ```
 ## 7. Activate UE with U-DID system
@@ -380,7 +379,10 @@ tail -f nohup.logs
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
 
-python3 multiple_UE_start_withDID.py
+pip install psutil, pandas
+## If your server did not have these module
+
+python3 multiple_UE_start_withDID_withoubash.py
 
 ```
 - The monitor time is set by 60s, thus, the first time monitoring is not accurate.
@@ -394,6 +396,11 @@ docker logs --since 10min oai-smf
 ```
 python3 timegrep_withDID.py
 ``` 
+- Now, you can obtain corresponding experiment data, MEM, CPU and latency. 
+- You neeed to move these file to the 'experimentdata/withDID' folder, with 'xue_withDID', for example '10ue_withDID'
 
+## 8. Experiment data arrangement
+- We can use scripts to extract the experiment data from folder 'withDID'.
+```
 
-
+```
