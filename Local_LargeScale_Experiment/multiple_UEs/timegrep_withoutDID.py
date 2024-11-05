@@ -5,7 +5,7 @@ import csv
 import subprocess
 
 # 基本路径设置
-base_path_ue = '/home/dmt/multiple_UEs/'
+base_path_ue = '/home/ubuntu/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs'
 # base_path_p3Chain = '/home/dmt/Lee-P3chainforOai-main/dper/client/auto/dper_dper4'
 
 #当前ue的数量

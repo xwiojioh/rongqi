@@ -379,7 +379,8 @@ tail -f nohup.logs
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
 
-pip install psutil, pandas
+pip install psutil
+pip install pandas
 ## If your server did not have these module
 
 python3 multiple_UE_start_withDID_withoubash.py
