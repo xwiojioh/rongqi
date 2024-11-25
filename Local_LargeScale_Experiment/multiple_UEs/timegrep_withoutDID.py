@@ -9,7 +9,7 @@ base_path_ue = '/home/ubuntu/Unique-Decentralized-Identifiers-Experiments/Local_
 # base_path_p3Chain = '/home/dmt/Lee-P3chainforOai-main/dper/client/auto/dper_dper4'
 
 #当前ue的数量
-count = 2
+count = 10
 
 # 正则表达式用于匹配时间
 time_pattern_ue = r'UE启动时间:: (\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6})'

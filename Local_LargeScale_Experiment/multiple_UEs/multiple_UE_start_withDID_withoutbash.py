@@ -394,7 +394,7 @@ def get_dynamic_duration(file_path):
 
 
 def main():
-    count = 5
+    count = 10
     
     base_directory = os.path.expanduser('~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs')  
     initial_imsi = 208950000000031
