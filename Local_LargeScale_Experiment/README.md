@@ -383,7 +383,7 @@ pip install psutil
 pip install pandas
 ## If your server did not have these module
 
-python3 multiple_UE_start_withDID_withoubash.py
+python3 multiple_UE_start_withDID_withoutbash.py
 
 ```
 - The monitor time is set by 60s, thus, the first time monitoring is not accurate.
@@ -405,3 +405,6 @@ python3 timegrep_withDID.py
 ```
 
 ```
+
+
+github上面multiple ue的启动脚本数字，还有启动的文件路径是有问题的，要改（已改？）
