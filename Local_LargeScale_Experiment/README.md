@@ -198,10 +198,22 @@ asn1c -v
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
 - Line 435, change the network address to yours
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed/component/oai-amf/src/nas/msgs/
+vim UlNasTransport.cpp
+
+curl_easy_setopt(curl, CURLOPT_URL, "http://172.17.0.1:8004/dper/setdid");
+
+```
+
 
 
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed
+
+docker pull mikefarah/yq:latest
+docker pull ubuntu:focal
+
 
 sudo docker build --target oai-amf --tag bc-amf:v1.5.7 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \

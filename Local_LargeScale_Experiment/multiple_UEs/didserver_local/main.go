@@ -354,7 +354,7 @@ func main() {
 
 	})
 	// 最早这里是8080
-	if err := r.Run(":8084"); err != nil {
+	if err := r.Run(":8080"); err != nil {
 		panic(err)
 	}
 }
