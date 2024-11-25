@@ -407,4 +407,4 @@ python3 timegrep_withDID.py
 ```
 
 
-github上面multiple ue的启动脚本数字，还有启动的文件路径是有问题的，要改（已改？）
+github上面multiple ue的启动脚本数字，还有启动的文件路径是有问题的，要改（已改？，没改呢，路径的错误是gnb启动的文件夹错了，云上没有哪个onlytry的文件夹，导致gnb启动失败了，改了这个就行）

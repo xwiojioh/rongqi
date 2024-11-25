@@ -399,7 +399,7 @@ def main():
     base_directory = os.path.expanduser('~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs')  
     initial_imsi = 208950000000031
     # projects = [f"openairinterface5g_copy_{i}" for i in range(1, count + 1)]
-    gnb_project = "01-modified-openairinterface5g-onlyapp-try" 
+    gnb_project = "01-modified-openairinterface5g_withDID" 
     ue_projects = [f"nr-uesoftmodem-{i}" for i in range(1 , count+1) ]
 
     duration_path = os.path.join(base_directory, 'timelogsaggreaget.csv')
