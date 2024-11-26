@@ -27,24 +27,43 @@ with open(output_file, mode='w', newline='') as file:
     writer.writerow(['activat time','oai success time'])
 
 
-# 遍历所有相关的目录
-for i in range(1, count + 1):
-    dir_path = os.path.join(base_path_ue, f'openairinterface5g_copy_{i}','cmake_targets','ran_build','build')
-    print(dir_path)
-    log_file_path = os.path.join(dir_path, 'timelogs.txt')
+# # 遍历所有相关的目录
+# for i in range(1, count + 1):
+#     dir_path = os.path.join(base_path_ue, f'openairinterface5g_copy_{i}','cmake_targets','ran_build','build')
+#     print(dir_path)
+#     log_file_path = os.path.join(dir_path, 'timelogs.txt')
     
-    # 检查文件是否存在
-    if os.path.exists(log_file_path):
-        with open(log_file_path, 'r') as file:
-            # for line in file:
-                first_line = file.readline()
-                # match = re.search(time_pattern, line)
-                match = re.search(time_pattern_ue, first_line)
-                if match:
-                    # 提取时间并转换为 datetime 对象
-                    time = datetime.strptime(match.group(1), '%Y-%m-%d %H:%M:%S.%f')
-                    print(time)
-                    times.append(time)
+#     # 检查文件是否存在
+#     if os.path.exists(log_file_path):
+#         with open(log_file_path, 'r') as file:
+#             # for line in file:
+#                 first_line = file.readline()
+#                 # match = re.search(time_pattern, line)
+#                 match = re.search(time_pattern_ue, first_line)
+#                 if match:
+#                     # 提取时间并转换为 datetime 对象
+#                     time = datetime.strptime(match.group(1), '%Y-%m-%d %H:%M:%S.%f')
+#                     print(time)
+#                     times.append(time)
+
+# 改成单个执行文件后，用这个方法
+
+dir_path = os.path.join(base_path_ue, 'compiled_binaries_withDID')
+print(dir_path)
+log_file_path = os.path.join(dir_path, 'timelogs.txt')
+
+# 检查文件是否存在
+if os.path.exists(log_file_path):
+    with open(log_file_path, 'r') as file:
+        # for line in file:
+            first_line = file.readline()
+            # match = re.search(time_pattern, line)
+            match = re.search(time_pattern_ue, first_line)
+            if match:
+                # 提取时间并转换为 datetime 对象
+                time = datetime.strptime(match.group(1), '%Y-%m-%d %H:%M:%S.%f')
+                print(time)
+                times.append(time)
 
 
 time_pattern = r'pdu会话完成时间: (\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6})'

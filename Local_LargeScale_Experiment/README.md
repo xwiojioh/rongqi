@@ -382,8 +382,8 @@ vim startdidserver_withoutbash.py
 count = 5 # change the count
 ###
 
-nohup python3 startdidserver_withoubash.py
-tail -f nohup.logs
+python3 startdidserver_withoutbash.py
+
 
 ```
 ## 7. Activate UE with U-DID system
