@@ -242,6 +242,73 @@ python3 core-network.py --type start-basic
 - WARM: Must shut down all the VPN instrument.
 
 ## 3. Activate the P3-Chain
+- If you want to change the partitions and blockchain node counts:
+```
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/conf/
+
+vim config.ini
+
+"
+[Network]
+BooterCount = 1
+DperCount = 8
+ObserverCount = 0
+GroupCount = 2
+LeaderCount = 1
+FollowerCount = 3
+"
+
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/register/
+
+"
+	IP1 := ip
+  IP2 := ip
+  IP3 := ip
+  IP4 := ip
+  IP5 := ip
+  IP6 := ip
+  IP7 := ip
+  IP8 := ip
+  
+  getURLs := []string{
+                "http://" + IP1 + ":8001/dper/accountsList",
+                "http://" + IP2 + ":8002/dper/accountsList",
+                "http://" + IP3 + ":8003/dper/accountsList",
+                "http://" + IP4 + ":8004/dper/accountsList",
+                "http://" + IP5 + ":8005/dper/accountsList",
+                "http://" + IP6 + ":8006/dper/accountsList",
+                "http://" + IP7 + ":8007/dper/accountsList",
+                "http://" + IP8 + ":8008/dper/accountsList",
+  }
+registerURLs := []string{
+                "http://" + IP1 + ":8001/dper/useAccount",
+                "http://" + IP2 + ":8002/dper/useAccount",
+                "http://" + IP3 + ":8003/dper/useAccount",
+                "http://" + IP4 + ":8004/dper/useAccount",
+                "http://" + IP5 + ":8005/dper/useAccount",
+                "http://" + IP6 + ":8006/dper/useAccount",
+                "http://" + IP7 + ":8007/dper/useAccount",
+                "http://" + IP8 + ":8008/dper/useAccount",
+  }
+        txCheckURLs := []string{
+                "http://" + IP1 + ":8001/dper/txCheck",
+                "http://" + IP2 + ":8002/dper/txCheck",
+                "http://" + IP3 + ":8003/dper/txCheck",
+                "http://" + IP4 + ":8004/dper/txCheck",
+                "http://" + IP5 + ":8005/dper/txCheck",
+                "http://" + IP6 + ":8006/dper/txCheck",
+                "http://" + IP7 + ":8007/dper/txcheck",
+                "http://" + IP8 + ":8008/dper/txcheck",
+  }
+"
+
+
+
+
+
+```
+
+
 - go to the client/ folder
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
@@ -249,7 +316,7 @@ cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Le
 ./build.sh
 
 cd conf/
-
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
 go run initConfig.go
 
 cd ..
@@ -419,4 +486,9 @@ python3 timegrep_withDID.py
 ```
 
 
-github上面multiple ue的启动脚本数字，还有启动的文件路径是有问题的，要改（已改？，没改呢，路径的错误是gnb启动的文件夹错了，云上没有哪个onlytry的文件夹，导致gnb启动失败了，改了这个就行）
+
+
+保留问题：
+数据整理问题，我在/home/dmt/multiple_UEs/experimentdata/withDID/large_experiment下建了nue_withDID_n的文件夹，每个都是一个nue_withDID的测试数据，到时候要先平均，再grep再画图，但是我想到了一个方法，是先grep，这样每个文件夹都会出一个图的数据，然后再对grep好的进行平均，这样要轻松很多。
+
+

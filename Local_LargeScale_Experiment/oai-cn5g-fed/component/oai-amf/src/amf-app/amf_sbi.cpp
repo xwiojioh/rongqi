@@ -519,7 +519,7 @@ void amf_sbi::handle_pdu_session_initial_request(
       "SM";
   pdu_session_establishment_request["n1MessageContainer"]["n1MessageContent"]
                                    ["contentId"] = N1_SM_CONTENT_ID;
-  pdu_session_establishment_request["DID"] = "DID:NF:474634cd-511f-405a-992c-e0c3c39c3c36";
+  // pdu_session_establishment_request["DID"] = "DID:NF:474634cd-511f-405a-992c-e0c3c39c3c36";
   std::string json_part = pdu_session_establishment_request.dump();
 
   Logger::amf_sbi().debug("Message body %s", json_part.c_str());

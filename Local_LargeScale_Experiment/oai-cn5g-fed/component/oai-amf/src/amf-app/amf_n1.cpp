@@ -72,15 +72,7 @@ using namespace amf_application;
 using namespace oai::config;
 using namespace boost::placeholders;
 using namespace oai::model::common;
-using namespace oai::amf::model;
-
-extern itti_mw* itti_inst;
-extern amf_n1* amf_n1_inst;
-extern amf_sbi* amf_sbi_inst;
-extern amf_config amf_cfg;
-extern amf_app* amf_app_inst;
-extern amf_n2* amf_n2_inst;
-extern statistics stacs;
+using namespace oai::amfcd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
 
 // Static variables
 uint8_t amf_n1::no_random_delta                        = 0;

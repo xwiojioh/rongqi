@@ -93,10 +93,10 @@ func init() {
 
 	Promoter_LowerChannelUpdateScanCycle = 100 * time.Millisecond
 	Promoter_UpperChannelUpdateScanCycle = 100 * time.Millisecond
-	Promoter_MaxPBFTRoundLaunchInterval = 500 * time.Millisecond
+	Promoter_MaxPBFTRoundLaunchInterval = 100 * time.Millisecond
 	Promoter_NewPBFTRoundScanCycle = 100 * time.Millisecond
 
-	Synchronization_BlockSynchronizationCheckCycle = 300 * time.Millisecond
+	Synchronization_BlockSynchronizationCheckCycle = 100 * time.Millisecond
 
 	BlockOrder_ServerPromoteCycle = 100 * time.Millisecond
 	BlockOrder_MessageProcessCycle = 100 * time.Millisecond
