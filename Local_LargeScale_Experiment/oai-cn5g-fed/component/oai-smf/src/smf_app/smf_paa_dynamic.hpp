@@ -98,6 +98,10 @@ class ipv4_pool {
  public:
   ipv4_pool() : num(0), alloc() { start.s_addr = 0; };
 
+  uint32_t get_start_host_order() const {
+    return be32toh(start.s_addr);
+  }
+
   ipv4_pool(const struct in_addr first, const uint32_t range) : alloc() {
     start.s_addr = first.s_addr;
     num          = range;
@@ -109,6 +113,11 @@ class ipv4_pool {
     if (range & 0x0000001F) {
       alloc[i] = std::numeric_limits<uint32_t>::max() << (range & 0x0000001F);
     }
+    Logger::smf_app().info("IPv4 pool alloc[0]: 0x%X", alloc[0]);
+    if (range32 > 1) {
+        Logger::smf_app().info("IPv4 pool alloc[1]: 0x%X", alloc[1]);
+    }
+
   };
 
   ipv4_pool(const ipv4_pool& p) : num(p.num), alloc(p.alloc) {
@@ -226,6 +235,13 @@ class paa_dynamic {
         Logger::smf_app().warn(
             "Could not get PAA PDU_SESSION_TYPE_E_IPV4 for DNN %s",
             dnn_label.c_str());
+        if (!dnn_pool.ipv4_pool_ids.empty()) {
+          uint32_t pool_id = dnn_pool.ipv4_pool_ids.front();
+          ipv4_pool& pool = ipv4_pools[pool_id];
+          Logger::smf_app().debug("pool %u start.s_addr (host order): %u", pool_id, pool.get_start_host_order());
+        }
+        
+        Logger::smf_app().error("IPv4 allocation failed for DNN: %s", dnn_label.c_str());    
         return false;
       } else if (
           paa.pdu_session_type.pdu_session_type == PDU_SESSION_TYPE_E_IPV4V6) {

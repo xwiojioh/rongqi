@@ -415,7 +415,7 @@ To report an issue regarding any-component of CN5G,
 
 
 ```
-sudo docker build --target oai-amf --tag bc-amf:v1.5.5 \
+sudo docker build --target oai-amf --tag bc-amf:v1.5.7 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
                --build-arg BASE_IMAGE=ubuntu:focal \
                component/oai-amf
@@ -432,7 +432,7 @@ sudo docker build --target oai-smf --tag bc-smf:v1.5.5 \
 
 sudo docker build --build-arg http_proxy=http://127.0.0.1:7890 \
                --build-arg https_proxy=http://127.0.0.1:7890 \
-               --target oai-amf --tag bc-amf:v1.5.5 \
+               --target oai-amf --tag bc-amf:v1.5.7 \
                --file component/oai-amf/docker/Dockerfile.amf.ubuntu \
                --build-arg BASE_IMAGE=ubuntu:focal \
                component/oai-amf

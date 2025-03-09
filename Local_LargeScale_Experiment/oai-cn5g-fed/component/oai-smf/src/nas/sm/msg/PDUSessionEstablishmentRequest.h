@@ -36,6 +36,7 @@
 #include "AlwaysonPDUSessionRequested.h"
 #include "SMPDUDNRequestContainer.h"
 #include "ExtendedProtocolConfigurationOptions.h"
+// #include "DID.h"
 
 /* Minimum length macro. Formed by minimum length of each mandatory field */
 #define PDU_SESSION_ESTABLISHMENT_REQUEST_MINIMUM_LENGTH                       \
@@ -55,6 +56,8 @@
    SMPDUDN_REQUEST_CONTAINER_MAXIMUM_LENGTH_TLV +                              \
    EXTENDED_PROTOCOL_CONFIGURATION_OPTIONS_MAXIMUM_LENGTH_TLVE + 0)
 
+
+// #define PDU_SESSION_ESTABLISHMENT_REQUEST_DID 0x44  // define DID in PDU_SESSION_ESTABLISHMENT_REQUEST
 #define PDU_SESSION_ESTABLISHMENT_REQUEST_PDU_SESSION_TYPE_IEI 0x90
 #define PDU_SESSION_ESTABLISHMENT_REQUEST_SSC_MODE_IEI 0xA0
 #define PDU_SESSION_ESTABLISHMENT_REQUEST__5GSM_CAPABILITY_IEI 0x28
@@ -75,6 +78,7 @@
 #define PDU_SESSION_ESTABLISHMENT_REQUEST_SMPDUDN_REQUEST_CONTAINER_INFORMATION_PRESENT \
   (1 << 5)
 #define PDU_SESSION_ESTABLISHMENT_REQUEST_EPCO_PRESENT (1 << 6)
+// #define PDU_SESSION_ESTABLISHMENT_REQUEST_did_PRESENT (1 << 7)
 
 typedef struct pdu_session_establishment_request_msg_tag {
   ExtendedProtocolDiscriminator extendedprotocoldiscriminator;
@@ -90,7 +94,9 @@ typedef struct pdu_session_establishment_request_msg_tag {
   AlwaysonPDUSessionRequested alwaysonpdusessionrequested;
   SMPDUDNRequestContainer smpdudnrequestcontainer;
   ExtendedProtocolConfigurationOptions extendedprotocolconfigurationoptions;
-} pdu_session_establishment_request_msg;
+  // DID did;
+
+} pdu_session_establishment_request_msg; //pdu会话结构
 
 int decode_pdu_session_establishment_request(
     pdu_session_establishment_request_msg* pdusessionestablishmentrequest,

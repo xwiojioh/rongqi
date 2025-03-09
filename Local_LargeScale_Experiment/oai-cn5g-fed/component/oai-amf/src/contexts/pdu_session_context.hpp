@@ -57,4 +57,6 @@ class pdu_session_context {
       up_cnx_state;  // N3 tunnel status (ACTIVATED, DEACTIVATED, ACTIVATING)
 };
 
+// std::string did;
+
 #endif

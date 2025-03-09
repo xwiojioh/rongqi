@@ -29,6 +29,14 @@
 
 #include "smf_n1.hpp"
 
+//timelogs dependencies
+#include <cstdlib>
+#include <iostream>
+#include <fstream>
+#include <chrono>
+#include <ctime>
+#include <iomanip>
+
 #include <arpa/inet.h>
 #include <stdexcept>
 #include "string.hpp"
@@ -177,6 +185,37 @@ bool smf_n1::create_n1_pdu_session_establishment_accept(
                               .pdu_address_information);
     Logger::smf_n1().debug(
         "UE IPv4 Address %s", conv::toString(paa.ipv4_address).c_str());
+            
+    Logger::smf_app().debug(
+    "执行");
+
+    // print out the pdu session success time
+    std::ofstream reset_file("timelogs.txt",std::ios::out | std::ios::trunc);
+    if (!reset_file.is_open()) {
+      perror("failed to open file to reset");
+      exit(1);
+    }
+
+    reset_file.close();
+
+    //open the logs and append the time data
+    std::ofstream file("timelogs.txt", std::ios::out | std::ios::app);
+    if (!file.is_open()){
+      perror("failed to open file");
+      exit(1);
+    }
+
+    auto now = std::chrono::system_clock::now();
+    std::time_t now_c = std::chrono::system_clock::to_time_t(now);
+    auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(now.time_since_epoch())%1000000;
+
+    //formulate the time
+    file << "pdu会话完成时间" << ": "
+          << std::put_time(std::localtime(&now_c),"%Y-%m-%d %H:%M:%S") << "."
+          << std::setfill('0') << std::setw(6) << microseconds.count() << '\n';
+
+    file.close();
+    //
   } else if (
       paa.pdu_session_type.pdu_session_type == PDU_SESSION_TYPE_E_IPV4V6) {
     sm_msg->pdu_session_establishment_accept.pduaddress
@@ -187,6 +226,38 @@ bool smf_n1::create_n1_pdu_session_establishment_accept(
             .pdu_address_information);
     Logger::smf_n1().debug(
         "UE IPv4 Address %s", conv::toString(paa.ipv4_address).c_str());
+
+    Logger::smf_app().debug(
+    "执行");
+
+    // print out the pdu session success time
+    std::ofstream reset_file("timelogs.txt",std::ios::out | std::ios::trunc);
+    if (!reset_file.is_open()) {
+      perror("failed to open file to reset");
+      exit(1);
+    }
+
+    reset_file.close();
+
+    //open the logs and append the time data
+    std::ofstream file("timelogs.txt", std::ios::out | std::ios::app);
+    if (!file.is_open()){
+      perror("failed to open file");
+      exit(1);
+    }
+
+    auto now = std::chrono::system_clock::now();
+    std::time_t now_c = std::chrono::system_clock::to_time_t(now);
+    auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(now.time_since_epoch())%1000000;
+
+    //formulate the time
+    file << "pdu会话完成时间" << ": "
+          << std::put_time(std::localtime(&now_c),"%Y-%m-%d %H:%M:%S") << "."
+          << std::setfill('0') << std::setw(6) << microseconds.count() << '\n';
+
+    file.close();
+    //
+
     char str_addr6[INET6_ADDRSTRLEN];
     if (inet_ntop(AF_INET6, &paa.ipv6_address, str_addr6, sizeof(str_addr6))) {
       Logger::smf_n1().debug("UE IPv6 Address: %s", str_addr6);

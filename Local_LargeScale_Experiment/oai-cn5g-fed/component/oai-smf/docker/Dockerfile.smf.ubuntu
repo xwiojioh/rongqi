@@ -45,9 +45,13 @@ RUN sed -i 's|http://archive.ubuntu.com/ubuntu/|http://mirrors.aliyun.com/ubuntu
 
 # Some GIT configuration commands quite useful
 RUN git config --global https.postBuffer 123289600 && \
+    # git config --global http.sslverify false 
     git config --global http.sslverify false && \
+    
     git config --global http.proxy http://172.17.0.1:7890 && \
     git config --global https.proxy http://172.17.0.1:7890
+    # git config --global http.proxy http://127.0.0.1:7890 && \
+    # git config --global https.proxy http://127.0.0.1:7890
 
 # Copying source code
 WORKDIR /openair-smf

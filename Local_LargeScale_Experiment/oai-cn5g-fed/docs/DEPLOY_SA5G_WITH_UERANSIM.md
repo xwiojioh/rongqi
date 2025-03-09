@@ -72,6 +72,15 @@ UERANSIM currently does not support integraty and ciphering algorithm NIA0, NEA0
             - CIPH_ALGO_LIST=["NEA1" , "NEA2"]
 ```
 
+```
+mkdir -p /tmp/oai/vpp-upf-gnbsim
+
+chmod 777 /tmp/oai/vpp-upf-gnbsim
+
+python3 ./core-network.py --type start-basic-vpp --scenario 1
+```
+
+
 Then we follow deployment procedure as usual.
 ```bash
 oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml up -d
@@ -113,6 +122,11 @@ You have the choice:
 $ git clone -b docker_support https://github.com/orion-belt/UERANSIM.git
 $ cd UERANSIM
 $  docker build --target ueransim --tag ueransim:latest -f docker/Dockerfile.ubuntu.18.04 .
+
+local? :
+$  docker build --target ueransim --tag ueransim:DID -f docker/Dockerfile.ubuntu.18.04 .
+
+$  docker build --target ueransim --tag ueransim:withoutDID -f docker/Dockerfile.ubuntu.18.04 .
 ```
 
 OR

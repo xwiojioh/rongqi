@@ -297,6 +297,13 @@ class amf_sbi {
       const std::string& remote_uri, std::string& json_data,
       std::string& n1sm_msg, std::string& n2sm_msg, const uint8_t& http_version,
       uint32_t& response_code, const uint32_t& promise_id = 0);
+
+  //SetDID curl_http_client modified
+  void curl_http_client_DID(
+        const std::string& remote_uri, const std::string& method,
+        const std::string& msg_body, nlohmann::json& response_json,
+        uint32_t& response_code, const uint8_t& http_version);
+
 };
 
 }  // namespace amf_application

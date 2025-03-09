@@ -84,7 +84,7 @@ smf_config::smf_config(
   add_nf("nrf", nrf);
 
   // DNN default values
-  dnn_config dnn("default", "IPV4", "12.1.1.0/24", "");
+  dnn_config dnn("default", "IPV4", "12.1.1.0/24", ""); //由于某种原因，他仍然保持在default的情况，而没有读取我的所修改的内容
   m_dnns.push_back(dnn);
 
   // Local subscription default values

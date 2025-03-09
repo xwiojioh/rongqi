@@ -97,9 +97,8 @@ services:
     oai-amf:
         container_name: "oai-amf"
         # image: oaisoftwarealliance/oai-amf:v2.0.1
-        # image: bc-amf:v1.5.6 #bupt
-        # image: bc-amf:v1.5.5 #zaojiajie
-        image: bc-amf:v1.5.7 #cloud
+        image: bc-amf:v1.5.7 #bupt
+        # image: bc-amf:v1.5.5 #nanli
         expose:
             - 80/tcp
             - 8080/tcp
@@ -120,8 +119,8 @@ services:
                 ipv4_address: 192.168.70.132
     oai-smf:
         container_name: "oai-smf"
-        #image: oaisoftwarealliance/oai-smf:v2.0.1
-        image: bc-smf:v1.5.5
+        image: oaisoftwarealliance/oai-smf:v2.0.1
+        # image: bc-smf:v1.5.5
         expose:
             - 80/tcp
             - 8080/tcp

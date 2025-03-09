@@ -141,11 +141,11 @@ amf:
         - sst: 222
           sd: 00007B # in hex
   supported_integrity_algorithms:
-    - "NIA0"
+    # - "NIA0"
     - "NIA1"
     - "NIA2"
   supported_encryption_algorithms:
-    - "NEA0"
+    # - "NEA0"
     - "NEA1"
     - "NEA2"
 
@@ -197,16 +197,30 @@ smf:
 dnns:
   - dnn: "oai"
     pdu_session_type: "IPV4"
-    ipv4_pool: "12.1.1.151 - 12.1.1.253"
+    ipv4_pool: "12.1.1.193 - 12.1.1.254"
   - dnn: "oai.ipv4"
     pdu_session_type: "IPV4"
-    ipv4_pool: "12.1.1.51 - 12.1.1.150"
+    ipv4_pool: "12.1.1.129 - 12.1.1.190"
   - dnn: "default"
     pdu_session_type: "IPV4"
-    ipv4_pool: "12.1.1.2 - 12.1.1.50"
+    ipv4_pool: "12.1.1.1 - 12.1.1.126"
   - dnn: "ims"
     pdu_session_type: "IPV4V6"
     ipv4_pool: "14.1.1.2 - 14.1.1.253"
+  # - dnn: "oai"
+  #   pdu_session_type: "IPV4"
+  #   ipv4_pool: "12.1.1.151 - 12.1.1.253"
+  # - dnn: "oai.ipv4"
+  #   pdu_session_type: "IPV4"
+  #   ipv4_pool: "12.1.1.51 - 12.1.1.150"
+  # - dnn: "default"
+  #   pdu_session_type: "IPV4"
+  #   ipv4_pool: "12.1.1.2 - 12.1.1.50"
+  # - dnn: "ims"
+  #   pdu_session_type: "IPV4V6"
+  #   ipv4_pool: "14.1.1.2 - 14.1.1.253"
+
+
 
 pcf:
   local_policy:

@@ -36,7 +36,7 @@
 #include <iostream>
 #include <memory>
 #include <stdexcept>
-
+//timelogs dependencies
 #include <fstream>
 #include <chrono>
 #include <ctime>
@@ -107,6 +107,13 @@ int smf_app::apply_config() {
          PDU_SESSION_TYPE_E_IPV4V6)) {
       int range = be32toh(it->second.ue_pool_range_high.s_addr) -
                   be32toh(it->second.ue_pool_range_low.s_addr);
+
+      Logger::smf_app().info("DNN:%s, IPv4 Pool Range: %s - %s, Calculated range: %d",
+      it->second.dnn.c_str(),
+      inet_ntoa(it->second.ue_pool_range_high),
+      inet_ntoa(it->second.ue_pool_range_low),
+      range);
+      
       paa_dynamic::get_instance().add_pool(
           it->second.dnn, pool_id, it->second.ue_pool_range_low, range);
       // TODO: check with dnn_label
@@ -612,35 +619,35 @@ void smf_app::handle_itti_msg(
             m.response_code,
             pdu_session_status_e2str.at(static_cast<int>(status)).c_str());
             
-            Logger::smf_app().debug(
-            "执行到这步了呀");
+            // Logger::smf_app().debug(
+            // "执行到这步了呀");
 
-            // print out the pdu session success time
-            std::ofstream reset_file("timelogs.txt",std::ios::out | std::ios::trunc);
-            if (!reset_file.is_open()) {
-              perror("failed to open file to reset");
-              exit(1);
-            }
+            // // print out the pdu session success time
+            // std::ofstream reset_file("timelogs.txt",std::ios::out | std::ios::trunc);
+            // if (!reset_file.is_open()) {
+            //   perror("failed to open file to reset");
+            //   exit(1);
+            // }
 
-            reset_file.close();
+            // reset_file.close();
 
-            //open the logs and append the time data
-            std::ofstream file("timelogs.txt", std::ios::out | std::ios::app);
-            if (!file.is_open()){
-              perror("failed to open file");
-              exit(1);
-            }
+            // //open the logs and append the time data
+            // std::ofstream file("timelogs.txt", std::ios::out | std::ios::app);
+            // if (!file.is_open()){
+            //   perror("failed to open file");
+            //   exit(1);
+            // }
 
-            auto now = std::chrono::system_clock::now();
-            std::time_t now_c = std::chrono::system_clock::to_time_t(now);
-            auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(now.time_since_epoch())%1000000;
+            // auto now = std::chrono::system_clock::now();
+            // std::time_t now_c = std::chrono::system_clock::to_time_t(now);
+            // auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(now.time_since_epoch())%1000000;
 
-            //formulate the time
-            file << "pdu会话完成时间" << ": "
-                 << std::put_time(std::localtime(&now_c),"%Y-%m-%d %H:%M:%S") << "."
-                 << std::setfill('0') << std::setw(6) << microseconds.count() << '\n';
+            // //formulate the time
+            // file << "pdu会话完成时间" << ": "
+            //      << std::put_time(std::localtime(&now_c),"%Y-%m-%d %H:%M:%S") << "."
+            //      << std::setfill('0') << std::setw(6) << microseconds.count() << '\n';
 
-            file.close();
+            // file.close();
 
 
 

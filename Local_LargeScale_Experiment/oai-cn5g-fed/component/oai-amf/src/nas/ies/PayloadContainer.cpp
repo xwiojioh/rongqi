@@ -24,6 +24,8 @@
 #include "3gpp_24.501.hpp"
 #include "common_defs.h"
 #include "logger.hpp"
+// #include "bstrlib.h"
+#include <iomanip>
 
 using namespace nas;
 
@@ -128,6 +130,17 @@ bool PayloadContainer::GetValue(bstring& cnt) const {
   }
   return false;
 }
+//------------------------------------------------------------------------------
+//DID content extract
+
+bool PayloadContainer::GetValueDID(bstring& cnt) const {
+  if (did_payloadcontainer.has_value()) {
+    cnt = did_payloadcontainer.value();
+    return true;
+  }
+  return false;
+}
+
 
 //------------------------------------------------------------------------------
 int PayloadContainer::Encode(uint8_t* buf, int len, uint8_t type) {
@@ -195,10 +208,29 @@ int PayloadContainer::Encode(uint8_t* buf, int len, uint8_t type) {
   return encoded_size;
 }
 
+
+//-----------------------------------------------------------------------------
+void print_bstring(const bstring& nas) {
+    uint8_t* data = (uint8_t*)bdata(nas);  // Get the raw byte data
+    size_t length = blength(nas);          // Get the length of the data
+
+    // Print each byte in hexadecimal format
+    std::cout << "bstring content: ";
+    for (size_t i = 0; i < length; ++i) {
+        std::cout << std::hex << std::setw(2) << std::setfill('0') << (int)data[i] << " ";
+    }
+    std::cout << std::dec << std::endl;  // Switch back to decimal output for subsequent numbers
+}
+
 //------------------------------------------------------------------------------
 int PayloadContainer::Decode(uint8_t* buf, int len, bool is_iei, uint8_t type) {
   Logger::nas_mm().debug("Decoding %s", GetIeName().c_str());
   int decoded_size = 0;
+
+
+  //  for (int i=0; i < len; i++) {
+  //   Logger::nas_mm().debug("buf1[%d] = 0x%x", i, buf[i]);
+  // }
 
   // IEI and Length
   uint16_t ie_len         = 0;
@@ -213,8 +245,85 @@ int PayloadContainer::Decode(uint8_t* buf, int len, bool is_iei, uint8_t type) {
     content_tmp         = blk2bstr(buf + decoded_size, ie_len);
     content             = std::optional<bstring>(content_tmp);
     decoded_size += ie_len;
+    
+  // std::cout << "decoded_size(if): " << decoded_size << std::endl;
+  
+  // for (int i= decoded_size; i < len; i++) {
+  //   Logger::nas_mm().debug("if buf2[%d] = 0x%x", i, buf[i]);
+  // }
+
+
+  // if (content) {
+  //   std::cout << "Decoded content: ";
+  //   print_bstring(content.value());
+
+  // }else{
+  //   std::cout << "content is empty"<<std::endl;
+  // }
+
+  // if (content_tmp && blength(content_tmp) > 0) {
+  //   // std::cout << "Decoded content_temp: ";
+  //   print_bstring(content_tmp);
+
+  // }else{
+  //   std::cout << "content_tmp is empty"<<std::endl;
+  // }
+
+  uint8_t* data = (uint8_t*)bdata(content.value());
+  int len = blength(content.value());  
+
+  //DID content extraction
+  int index = -1;
+  for (int i = 0; i < len; i++) {
+    if (data[i] == 0x44) {
+      index = i;
+      break;
+    }
+  }
+
+  if (index != -1) {
+    Logger::nas_mm().debug( "Found 0x44 at index: %d ",index);
+
+    if (index  <= len){
+      did_payloadcontainer = blk2bstr(data + index , len);
+      Logger::nas_mm().debug( "Extracted did byte encoded data: ");
+      print_bstring(did_payloadcontainer.value());
+
+      //release the DID content in payloadcontainer
+      bstring new_content = blk2bstr(data, index - 1);
+
+      if (content.has_value()){
+        bdestroy(content.value());
+      }
+
+      content = std::optional<bstring>(new_content);
+
+      Logger::nas_mm().debug("Remaining content after removing DID:");
+      print_bstring(content.value());
+
+
+    }else {
+      Logger::nas_mm().debug( "Not enough data after 0x44 to extract 9+64 bits. ");
+    }
+  }else{
+    Logger::nas_mm().debug( "0x44 not found in content. ");
+  }
+
+    
+    
+    
     return decoded_size;
   }
+
+  // if (content) {
+  //   print_bstring(content.value());
+  // } else {
+  //   Logger::nas_mm().debug("Content is empty, cannot print bstring");
+  // }
+  
+  Logger::nas_mm().debug("decoded_size: %d", decoded_size);
+  std::cout << "decoded_size: " << decoded_size << std::endl;
+
 
   // Multiple payloads
   uint8_t num_entries  = {};
@@ -242,6 +351,8 @@ int PayloadContainer::Decode(uint8_t* buf, int len, bool is_iei, uint8_t type) {
           &value.ie_value, value.ie_len, (buf + decoded_size),
           len - decoded_size);
       decoded_size += value.ie_len;
+    
+
       payloadcontainerentry.optionalIE.insert(
           payloadcontainerentry.optionalIE.end(), value);
       num_optional--;

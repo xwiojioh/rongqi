@@ -143,6 +143,20 @@ int decode_pdu_session_establishment_request(
               PDU_SESSION_ESTABLISHMENT_REQUEST_EPCO_PRESENT;
         }
         break;
+
+      // case PDU_SESSION_ESTABLISHMENT_REQUEST_DID:
+      // if ((decoded_result = decode_did(
+      //           &pdu_session_establishment_request
+      //               ->did,
+      //           PDU_SESSION_ESTABLISHMENT_REQUEST_DID, buffer + decoded,
+      //           len - decoded)) < 0)
+      //   return decoded_result;
+      // else {
+      //   decoded += decoded_result;
+      //   pdu_session_establishment_request->presence |=
+      //       PDU_SESSION_ESTABLISHMENT_REQUEST_did_PRESENT;
+      // }
+      // break;
     }
   }
 

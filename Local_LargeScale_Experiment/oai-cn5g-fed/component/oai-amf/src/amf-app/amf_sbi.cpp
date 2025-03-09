@@ -69,7 +69,7 @@ void octet_stream_2_hex_stream(uint8_t* buf, int len, std::string& out) {
   }
   tmp[2 * len] = '\0';
   out          = tmp;
-  Logger::amf_sbi().debug("Buffer: %s", out.c_str());
+  Logger::amf_sbi().debug("Buffer: %s", out.c_str());   //这里输出了pdu会话的编码，其中包含了7C，即did的编码
 }
 
 //------------------------------------------------------------------------------
@@ -422,7 +422,7 @@ void amf_sbi::handle_itti_message(itti_nsmf_pdusession_create_sm_context& smf) {
       uint8_t* sm_msg = (uint8_t*) bdata(smf.sm_msg);
       uint8_t pti     = sm_msg[2];
       Logger::amf_sbi().debug(
-          "Decoded PTI for PDUSessionEstablishmentRequest(0x%x)", pti);
+          "Decoded PTI for PDUSessionEstablishmentRequest(0x%x)", pti); //这里解析了pdu会话建立请求里的一个值
       psc->is_n2sm_avaliable = false;
       handle_pdu_session_initial_request(
           supi, psc, smf_uri_root, smf_api_version, smf.sm_msg, dnn);
@@ -481,9 +481,17 @@ void amf_sbi::handle_pdu_session_initial_request(
     const std::string& supi, std::shared_ptr<pdu_session_context>& psc,
     const std::string& smf_uri_root, const std::string& smf_api_version,
     bstring sm_msg, const std::string& dnn) {
+
+    // extract did message
+    
+
   Logger::amf_sbi().debug(
       "Handle PDU Session Establishment Request (SUPI %s, PDU Session ID %d)",
       supi.c_str(), psc->pdu_session_id);
+
+
+
+
 
   // Provide http2 port if enabled
   std::string amf_port = std::to_string(amf_cfg.sbi.port);
@@ -534,6 +542,25 @@ void amf_sbi::handle_pdu_session_initial_request(
   curl_http_client(
       remote_uri, json_part, n1sm_msg, "", supi, psc->pdu_session_id,
       http_version);
+
+
+  // parse DID from the buffer
+  // std::string n1sm_msg = {} ;
+  // octet_stream_2_hex_stream((uint8_t*) bdata(sm_msg), blength(sm_msg), n1sm_msg);
+
+  // Logger::amf_sbi().debug("n1sm message: %s", n1sm_msg.c_str());
+  std::cout<< "n1sm message: " <<n1sm_msg.c_str() << std::endl;
+
+  size_t did_start_pos = n1sm_msg.find("DID:IMSI:");
+  if (did_start_pos != std::string::npos) {
+    std::string did = n1sm_msg.substr(did_start_pos);
+
+    // Logger::amf_sbi().debug("Extracted DID: %s", did.c_str());
+    std::cout<< "Extracted DID: " <<did.c_str() << std::endl;
+  }else {
+    // Logger::amf_sbi().debug("DID not found in the encoded message");
+    std::cout<< "DID not found in the encoded message "  << std::endl;
+  }
 }
 
 //------------------------------------------------------------------------------
@@ -1726,6 +1753,129 @@ void amf_sbi::curl_http_client(
   curl_global_cleanup();
   utils::free_wrapper((void**) &body_data);
 }
+//-----------------------------------------------------------------------------------------------------
+//curl_http_client for DID
+void amf_sbi::curl_http_client_DID(
+  const std::string& remote_uri, const std::string& method,
+  const std::string& msg_body, nlohmann::json& response_json,
+  uint32_t& response_code, const uint8_t& http_version) {
+Logger::amf_sbi().info("Send HTTP message to %s", remote_uri.c_str());
+Logger::amf_sbi().info("HTTP message Body: %s", msg_body.c_str());
+
+uint32_t str_len = msg_body.length();
+// char* body_data  = (char*) malloc(str_len + 1);
+// memset(body_data, 0, str_len + 1);
+// memcpy((void*) body_data, (void*) msg_body.c_str(), str_len);
+
+curl_global_init(CURL_GLOBAL_ALL);
+CURL* curl = curl_easy_init();
+
+if (curl) {
+  CURLcode res               = {};
+  struct curl_slist* headers = nullptr;
+
+  std::string content_type = "Content-Type: application/x-www-form-urlencoded";
+  std::string form_body = "DID=" + msg_body;
+
+  headers                  = curl_slist_append(headers, content_type.c_str());
+  curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
+  curl_easy_setopt(curl, CURLOPT_URL, remote_uri.c_str());
+
+  if (method.compare("POST") == 0)
+    curl_easy_setopt(curl, CURLOPT_HTTPPOST, 1);
+  else if (method.compare("PATCH") == 0)
+    curl_easy_setopt(curl, CURLOPT_CUSTOMREQUEST, "PATCH");
+  else if (method.compare("PUT") == 0)
+    curl_easy_setopt(curl, CURLOPT_CUSTOMREQUEST, "PUT");
+  else if (method.compare("DELETE") == 0)
+    curl_easy_setopt(curl, CURLOPT_CUSTOMREQUEST, "DELETE");
+  else  // GET
+    curl_easy_setopt(curl, CURLOPT_HTTPGET, 1);
+
+  curl_easy_setopt(curl, CURLOPT_TIMEOUT_MS, CURL_TIMEOUT_MS);
+  curl_easy_setopt(curl, CURLOPT_TCP_KEEPALIVE, 1);
+  curl_easy_setopt(curl, CURLOPT_INTERFACE, amf_cfg.sbi.if_name.c_str());
+
+  if (http_version == 2) {
+    if (Logger::should_log(spdlog::level::debug))
+      curl_easy_setopt(curl, CURLOPT_VERBOSE, 1L);
+    // we use a self-signed test server, skip verification during debugging
+    curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 0L);
+    curl_easy_setopt(curl, CURLOPT_SSL_VERIFYHOST, 0L);
+    curl_easy_setopt(
+        curl, CURLOPT_HTTP_VERSION, CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE);
+  }
+
+  // Response information.
+  long httpCode = {0};
+  std::unique_ptr<std::string> httpData(new std::string());
+  std::unique_ptr<std::string> httpHeaderData(new std::string());
+
+  // Hook up data handling function.
+  curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, &callback);
+  curl_easy_setopt(curl, CURLOPT_WRITEDATA, httpData.get());
+  curl_easy_setopt(curl, CURLOPT_HEADERDATA, httpHeaderData.get());
+  if ((method.compare("POST") == 0) or (method.compare("PATCH") == 0) or
+      (method.compare("PUT") == 0)) {
+    curl_easy_setopt(curl, CURLOPT_POSTFIELDSIZE, msg_body.length());
+    curl_easy_setopt(curl, CURLOPT_POSTFIELDS, form_body.c_str());
+  }
+
+  res = curl_easy_perform(curl);
+  curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &httpCode);
+
+  // get the response
+  std::string response = *httpData.get();
+  std::string resMsg   = {};
+  bool is_response_ok  = true;
+  Logger::amf_sbi().info("Get response with HTTP code (%ld)", httpCode);
+
+  response_code = httpCode;
+
+  if (static_cast<http_response_codes_e>(httpCode) ==
+      http_response_codes_e::HTTP_RESPONSE_CODE_0) {
+    Logger::amf_sbi().info(
+        "Cannot get response when calling %s", remote_uri.c_str());
+    // free curl before returning
+    curl_slist_free_all(headers);
+    curl_easy_cleanup(curl);
+    return;
+  }
+
+  if ((static_cast<http_response_codes_e>(httpCode) !=
+       http_response_codes_e::HTTP_RESPONSE_CODE_200_OK) and
+      (static_cast<http_response_codes_e>(httpCode) !=
+       http_response_codes_e::HTTP_RESPONSE_CODE_201_CREATED) and
+      (static_cast<http_response_codes_e>(httpCode) !=
+       http_response_codes_e::HTTP_RESPONSE_CODE_204_NO_CONTENT)) {
+    is_response_ok = false;
+
+    if (response.size() < 1) {
+      Logger::amf_sbi().info("There's no content in the response");
+      response_json = {};
+      return;
+    }
+  }
+
+  try {
+    response_json = nlohmann::json::parse(response);
+  } catch (nlohmann::json::exception& e) {
+    Logger::amf_sbi().info("Could not get JSON content from the response");
+    response_json = {};
+  }
+
+  Logger::amf_sbi().info(
+      "Get response with Json content: %s", response_json.dump().c_str());
+
+  curl_slist_free_all(headers);
+  curl_easy_cleanup(curl);
+}
+
+curl_global_cleanup();
+
+
+}
+
 
 //-----------------------------------------------------------------------------------------------------
 void amf_sbi::curl_http_client(

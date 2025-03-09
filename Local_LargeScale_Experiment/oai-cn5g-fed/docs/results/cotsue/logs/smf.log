@@ -192,12 +192,12 @@
 [2021-04-20T11:56:48.621998] [smf] [smf_app] [debug] Content Type: application/json
 [2021-04-20T11:56:48.622073] [smf] [smf_app] [debug] Body: {"anType":"3GPP_ACCESS","dnn":"IMS","gpsi":"msisdn-200000000001","n1MessageContainer":{"n1MessageClass":"SM","n1MessageContent":{"contentId":"n1SmMsg"}},"pduSessionId":1,"pei":"imei-200000000000001","requestType":"INITIAL_REQUEST","sNssai":{"sd":"0","sst":1},"servingNetwork":{"mcc":"460","mnc":"11"},"servingNfId":"servingNfId","smContextStatusUri":"smContextStatusUri","supi":"imsi-460119876543210"}
 [2021-04-20T11:56:48.622139] [smf] [smf_app] [debug] Content Type: application/vnd.3gpp.5gnas
-[2021-04-20T11:56:48.622179] [smf] [smf_app] [debug] Body: .'Á
+[2021-04-20T11:56:48.622179] [smf] [smf_app] [debug] Body: .'ï¿½
 [2021-04-20T11:56:48.622238] [smf] [sbi_srv] [debug] Number of MIME parts 2
 [2021-04-20T11:56:48.622694] [smf] [sbi_srv] [info ] PDU Session Create SM Context Request.
 [2021-04-20T11:56:48.622757] [smf] [sbi_srv] [debug] Create a pdu_session_create_sm_context_request message and store the necessary information
 [2021-04-20T11:56:48.622823] [smf] [smf_app] [debug] Convert SmContextMessage (OpenAPI) to PDUSession_CreateSMContext
-[2021-04-20T11:56:48.622947] [smf] [smf_app] [debug] N1 SM message: .'Á
+[2021-04-20T11:56:48.622947] [smf] [smf_app] [debug] N1 SM message: .'ï¿½
 [2021-04-20T11:56:48.623017] [smf] [smf_app] [debug] SUPI imsi-460119876543210, SUPI Prefix imsi, IMSI 460119876543210
 [2021-04-20T11:56:48.623069] [smf] [smf_app] [debug] DNN IMS
 [2021-04-20T11:56:48.623117] [smf] [smf_app] [debug] S-NSSAI SST 1, SD 0
@@ -348,7 +348,7 @@ Content-Type: application/json
 Content-Type: application/vnd.3gpp.5gnas
 Content-Id: n1SmMsg
 
-.'Â
+.'ï¿½
 [2021-04-20T11:56:48.632921] [smf] [smf_sbi] [warn ] Could not get the cause from the response
 [2021-04-20T11:56:48.633005] [smf] [smf_sbi] [debug] Response from AMF, Http Code: 200, cause "504 Gateway Timeout"
 [2021-04-20T11:56:48.633133] [smf] [smf_app] [info ] Process N1N2MessageTransfer Response
@@ -463,12 +463,12 @@ Default QoS Flow:
 [2021-04-20T11:56:53.301804] [smf] [smf_app] [debug] Content Type: application/json
 [2021-04-20T11:56:53.302003] [smf] [smf_app] [debug] Body: {"anType":"3GPP_ACCESS","dnn":"ctnet","gpsi":"msisdn-200000000001","n1MessageContainer":{"n1MessageClass":"SM","n1MessageContent":{"contentId":"n1SmMsg"}},"pduSessionId":2,"pei":"imei-200000000000001","requestType":"INITIAL_REQUEST","sNssai":{"sd":"0","sst":1},"servingNetwork":{"mcc":"460","mnc":"11"},"servingNfId":"servingNfId","smContextStatusUri":"smContextStatusUri","supi":"imsi-460119876543210"}
 [2021-04-20T11:56:53.302203] [smf] [smf_app] [debug] Content Type: application/vnd.3gpp.5gnas
-[2021-04-20T11:56:53.302327] [smf] [smf_app] [debug] Body: .(Á
+[2021-04-20T11:56:53.302327] [smf] [smf_app] [debug] Body: .(ï¿½
 [2021-04-20T11:56:53.302551] [smf] [sbi_srv] [debug] Number of MIME parts 2
 [2021-04-20T11:56:53.303849] [smf] [sbi_srv] [info ] PDU Session Create SM Context Request.
 [2021-04-20T11:56:53.304046] [smf] [sbi_srv] [debug] Create a pdu_session_create_sm_context_request message and store the necessary information
 [2021-04-20T11:56:53.304260] [smf] [smf_app] [debug] Convert SmContextMessage (OpenAPI) to PDUSession_CreateSMContext
-[2021-04-20T11:56:53.304692] [smf] [smf_app] [debug] N1 SM message: .(Á
+[2021-04-20T11:56:53.304692] [smf] [smf_app] [debug] N1 SM message: .(ï¿½
 [2021-04-20T11:56:53.304901] [smf] [smf_app] [debug] SUPI imsi-460119876543210, SUPI Prefix imsi, IMSI 460119876543210
 [2021-04-20T11:56:53.305073] [smf] [smf_app] [debug] DNN ctnet
 [2021-04-20T11:56:53.305152] [smf] [smf_app] [debug] S-NSSAI SST 1, SD 0
@@ -618,7 +618,7 @@ Content-Type: application/json
 Content-Type: application/vnd.3gpp.5gnas
 Content-Id: n1SmMsg
 
-.(Â
+.(ï¿½
 [2021-04-20T11:56:53.311391] [smf] [smf_sbi] [warn ] Could not get the cause from the response
 [2021-04-20T11:56:53.311463] [smf] [smf_sbi] [debug] Response from AMF, Http Code: 200, cause "504 Gateway Timeout"
 [2021-04-20T11:56:53.311558] [smf] [smf_app] [info ] Process N1N2MessageTransfer Response

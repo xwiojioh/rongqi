@@ -25,6 +25,9 @@
 
 #include <bitset>
 
+#include <sstream>
+#include <iomanip>
+
 #include "3gpp_24.501.h"
 #include "AmfEventReport.h"
 #include "AmfEventType.h"
@@ -66,13 +69,26 @@
 #include "utils.hpp"
 
 #include "bstrlib.h"
+#include <unordered_set> 
 
 using namespace nas;
 using namespace amf_application;
 using namespace oai::config;
 using namespace boost::placeholders;
 using namespace oai::model::common;
-using namespace oai::amfcd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/
+using namespace oai::amf::model;
+
+extern itti_mw* itti_inst;
+extern amf_n1* amf_n1_inst;
+extern amf_sbi* amf_sbi_inst;
+extern amf_config amf_cfg;
+extern amf_app* amf_app_inst;
+extern amf_n2* amf_n2_inst;
+extern statistics stacs;
+
+// //DID function prevent multiple transmissions
+// std::unordered_set<uint8_t> processed_pdu_sessions;
+// std::mutex mtx; 
 
 // Static variables
 uint8_t amf_n1::no_random_delta                        = 0;
@@ -490,7 +506,7 @@ void amf_n1::handle_itti_message(itti_uplink_nas_data_ind& nas_data_ind) {
         bool isMatched      = false;
         uint8_t* buf        = (uint8_t*) bdata(received_nas_msg);
         int buf_len         = blength(received_nas_msg);
-        uint32_t mac32_recv = ntohl((((uint32_t*) (buf + 2))[0]));
+        uint32_t mac32_recv = ntohl((((uint32_t*) (buf + 2))[0]));    //这里也很可疑
         Logger::amf_n1().debug(
             "Received mac32 (0x%x) from the message", mac32_recv);
         if (mac32 == mac32_recv) {
@@ -525,6 +541,15 @@ void amf_n1::handle_itti_message(itti_uplink_nas_data_ind& nas_data_ind) {
   output_wrapper::print_buffer(
       "amf_n1", "Decoded Plain Message", (uint8_t*) bdata(decoded_plain_msg),
       blength(decoded_plain_msg));
+  
+  
+  // //extract DID (abort)
+  // size_t start_pos = 22;
+  // size_t length = 72;
+
+  // std::string did(reinterpret_cast<char*>(bdata(received_nas_msg))+start_pos, length);
+  // Logger::amf_n1().debug("Extracted DID with utf8: %s", did.c_str());
+  // // did_utf8 = *((uint8_t*) bdata(received_nas_msg) + 22);
 
   if (nas_data_ind.is_nas_signalling_estab_req) {
     Logger::amf_n1().debug("Received NAS Signalling Establishment request...");
@@ -3603,6 +3628,37 @@ void amf_n1::ue_initiate_de_registration_handle(
   event_sub.ue_connectivity_state(supi, CM_IDLE, 1);
 }
 
+// void print_bstring(const bstring& nas) {
+//     uint8_t* data = (uint8_t*)bdata(nas);  // Get the raw byte data
+//     size_t length = blength(nas);          // Get the length of the data
+
+//     // Print each byte in hexadecimal format
+//     std::cout << "bstring nas: ";
+//     for (size_t i = 0; i < length; ++i) {
+//         std::cout << std::hex << std::setw(2) << std::setfill('0') << (int)data[i] << " ";
+//     }
+//     std::cout << std::dec << std::endl;  // Switch back to decimal output for subsequent numbers
+// }
+//------------------------------------------------------------------------------
+//DID content extraction
+std::string bstringToString(const bstring& bstr) {
+  
+  const char* c_str = bstr2cstr(bstr, '\0');
+  std::string result(c_str);  
+  return result;
+}
+
+std::string hexToString(const std::string& hex) {
+  std::string result;
+  for (size_t i = 0; i < hex.length(); i += 2) {
+      std::string byteString = hex.substr(i, 2);
+      char byte = (char)(int)strtol(byteString.c_str(), nullptr, 16);
+      result.push_back(byte);
+  }
+  return result;
+}
+
+
 //------------------------------------------------------------------------------
 void amf_n1::ul_nas_transport_handle(
     const uint32_t ran_ue_ngap_id, const long amf_ue_ngap_id, bstring nas,
@@ -3611,6 +3667,9 @@ void amf_n1::ul_nas_transport_handle(
   Logger::amf_n1().debug("Handling UL NAS Transport");
   auto ul_nas = std::make_unique<UlNasTransport>();
   ul_nas->Decode((uint8_t*) bdata(nas), blength(nas));
+
+  // print_bstring(nas);
+
   uint8_t payload_type   = ul_nas->GetPayloadContainerType();
   uint8_t pdu_session_id = 0;
   ul_nas->GetPduSessionId(pdu_session_id);
@@ -3622,6 +3681,7 @@ void amf_n1::ul_nas_transport_handle(
   }
 
   bstring sm_msg = nullptr;
+  bstring did_msg = nullptr;
 
   if (((request_type & 0x07) == PDU_SESSION_INITIAL_REQUEST) or
       ((request_type & 0x07) == EXISTING_PDU_SESSION)) {
@@ -3719,6 +3779,8 @@ void amf_n1::ul_nas_transport_handle(
       case N1_SM_INFORMATION: {
         // Get payload container
         ul_nas->GetPayloadContainer(sm_msg);
+        //Get DID buffer
+        
 
         std::shared_ptr<itti_nsmf_pdusession_create_sm_context> itti_msg =
             std::make_shared<itti_nsmf_pdusession_create_sm_context>(
@@ -3740,6 +3802,45 @@ void amf_n1::ul_nas_transport_handle(
               "Could not send ITTI message %s to task TASK_AMF_SBI",
               itti_msg->get_msg_name());
         }
+
+
+    // std::lock_guard<std::mutex> lock(mtx);
+    // if (processed_pdu_sessions.find(pdu_session_id) == processed_pdu_sessions.end()){
+      if(ul_nas->GetPayloadContainerDID(did_msg)){
+        std::string did_str = bstringToString(did_msg);
+        if (!did_str.empty()) {
+
+            // Logger::amf_n1().debug("raw did (bstring): %s", bstr2cstr(did_msg, '\0'));
+            Logger::amf_n1().debug("converted did string; %s", did_str.c_str());
+
+            
+            std::string remoteUri = "http://172.17.0.1:8004/dper/setdid";
+            // std::string remoteUri = "http://127.0.0.1:8001/dper/setdid";
+            // std::string remoteUri = "http://172.17.0.1:8004/dper/setdid";
+
+
+            std::string msgBody = did_str;
+            nlohmann::json response;
+            uint32_t response_code;
+            int http_version = 1;
+            
+        
+            amf_sbi_inst->curl_http_client_DID(
+              remoteUri, "POST", msgBody.c_str(), response, response_code, http_version);
+
+            }
+            // Logger::amf_n1().debug("U-DID has been extracted for pdu_ID:[%hhu] ",pdu_session_id);
+            // Logger::amf_n1().debug("U-DID has been extracted:  %s", did);
+
+            // std::cout << "U-DID has been extracted :" << did << std::endl;
+
+    // }
+      
+      }else{
+        Logger::amf_n1().debug("No DID found in UL_NAS_TRANSPORT message");
+        did_msg = nullptr;
+      }
+
 
       } break;
       default: {

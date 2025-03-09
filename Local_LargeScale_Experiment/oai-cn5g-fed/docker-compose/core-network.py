@@ -120,7 +120,7 @@ def deploy(file_name, extra_interface=False):
         cmd = f'docker-compose -f {file_name} up -d'
         print("直接执行这句话了res = run_cmd(cmd, False)")
         res = run_cmd(cmd, False)
-        print(f"执行成功，res: {res}")
+        print(f"执行成功，res: {res}") 
     else:
         # First just deploy mysql container, all docker networks will be up.
         cmd = f'docker-compose -f {file_name} up -d mysql'
@@ -424,12 +424,9 @@ if __name__ == '__main__':
     elif args.type == 'start-basic':
         # Basic function with NRF
         if args.scenario == '1':
-            print("选择了scenario 1")
             deploy(BASIC_W_NRF)
-            print("选择了scenario 1，并完整执行下来了")
-        # Basic function without NRF
+            # Basic function without NRF
         elif args.scenario == '2':
-            print("选择了scenario 2")
             logging.error('Basic deployments without NRF are no longer supported')
             sys.exit(-1)
     elif args.type == 'start-basic-vpp':

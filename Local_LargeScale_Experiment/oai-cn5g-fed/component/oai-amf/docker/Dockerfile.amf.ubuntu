@@ -58,6 +58,8 @@ RUN git config --global https.postBuffer 123289600 && \
     git config --global http.sslverify false && \
     git config --global http.proxy http://172.17.0.1:7890 && \
     git config --global https.proxy http://172.17.0.1:7890
+    # git config --global http.proxy http://127.0.0.1:7890 && \
+    # git config --global https.proxy http://127.0.0.1:7890
     # git config --global http.proxy ${HTTP_PROXY} && \
     # git config --global https.proxy ${HTTPS_PROXY}
 

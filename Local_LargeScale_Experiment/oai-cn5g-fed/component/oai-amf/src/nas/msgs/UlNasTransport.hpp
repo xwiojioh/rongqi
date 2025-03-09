@@ -42,6 +42,8 @@ class UlNasTransport : public NasMmPlainHeader {
   void SetPayloadContainer(const std::vector<PayloadContainerEntry>& content);
   void GetPayloadContainer(std::vector<PayloadContainerEntry>& content) const;
   void GetPayloadContainer(bstring& content) const;
+  //DID
+  bool GetPayloadContainerDID(bstring& content) const;
 
   void SetPduSessionId(uint8_t value);
   bool GetPduSessionId(uint8_t& value) const;

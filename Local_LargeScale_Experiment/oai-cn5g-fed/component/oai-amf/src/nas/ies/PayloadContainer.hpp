@@ -52,10 +52,14 @@ class PayloadContainer : Type6NasIe {
 
   void SetValue(const std::vector<PayloadContainerEntry>& content);
   bool GetValue(std::vector<PayloadContainerEntry>& content) const;
+  //DID
+  bool GetValueDID(bstring& cnt) const;
 
  private:
   std::optional<bstring> content;
   std::optional<std::vector<PayloadContainerEntry>> CONTENT;
+  std::optional<bstring> did_payloadcontainer;
+
 };
 
 }  // namespace nas
