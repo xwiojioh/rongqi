@@ -39,11 +39,20 @@ RUN make -C UERANSIM
 #---------------------------------------------------------------------
 FROM ubuntu:bionic as ueransim
 
+RUN apt-get update && apt-get install -y tzdata
+# 设置时区
+ENV TZ=Asia/Shanghai
+RUN ln -sf /usr/share/zoneinfo/$TZ /etc/localtime && \
+    echo $TZ > /etc/timezone  # 同步写入 timezone 文件
+
+
 RUN apt update && apt install -y iproute2 iputils-ping net-tools\
     iperf3 libsctp-dev lksctp-tools libcurl4-openssl-dev
 # RUN dpkg-query -L libcurl4-openssl-dev && ldconfig
 # RUN dpkg-query -L libcurl4-openssl-dev | tee /tmp/curl_libs.log && \
 #     cat /tmp/curl_libs.log && ldconfig
+
+
 
 
 WORKDIR /ueransim/etc

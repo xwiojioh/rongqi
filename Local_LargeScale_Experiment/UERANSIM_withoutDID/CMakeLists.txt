@@ -5,6 +5,8 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_C_STANDARD 11)
 
 include_directories(src)
+include_directories(src/experiment)
+add_library(log_time STATIC src/experiment/log_time.c)
 
 #################### SUB DIRECTORIES ####################
 

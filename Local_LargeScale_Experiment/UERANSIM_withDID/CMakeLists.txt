@@ -8,7 +8,8 @@ set(CMAKE_C_STANDARD 11)
 
 
 include_directories(src)
-include_directories(${CMAKE_SOURCE_DIR}/src/httplib) 
+
+# include_directories(${CMAKE_SOURCE_DIR}/src/httplib) 
 # include_directories(src ${CURL_INCLUDE_DIRS})
 
 #################### SUB DIRECTORIES ####################
@@ -23,6 +24,7 @@ add_subdirectory(src/asn/ngap)
 add_subdirectory(src/lib)
 add_subdirectory(src/gnb)
 add_subdirectory(src/ue)
+# add_subdirectory(src/experiment)
 
 
 #################### curl #############################
@@ -76,6 +78,7 @@ target_link_libraries(nr-ue
         idn2
         rtmp
         psl
+        # log_time
         # ${CURL_LIBRARIES}
         # CURL::libcurl  # 这里放到最后
     )

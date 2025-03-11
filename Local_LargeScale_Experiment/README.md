@@ -253,9 +253,6 @@ mkdir -p /tmp/oai/vpp-upf-gnbsim
 chmod 777 /tmp/oai/vpp-upf-gnbsim
 
 python3 ./core-network.py --type start-basic-vpp --scenario 1
-
-cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/UERANSIM
-
 ```
 
 

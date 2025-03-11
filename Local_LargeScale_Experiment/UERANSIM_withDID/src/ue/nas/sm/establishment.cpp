@@ -19,6 +19,11 @@
 // #include <curl/curl.h>
 #include "httplib.h"
 
+#include <fstream>
+#include <chrono>
+#include <iomanip>
+#include <ctime>
+
 namespace nr::ue
 {
 
@@ -244,9 +249,47 @@ void NasSm::sendEstablishmentRequest(const SessionConfig &config)
 
     int didserver = initial_didserver + ue_num;
     printf("This UE's didserver port:%d\n", didserver);
-
+    
+    // obtain the time
+    auto now = std::chrono::system_clock::now();
+    auto time = std::chrono::system_clock::to_time_t(now);
+    auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(
+        now.time_since_epoch()
+    ) % 1000000;
+    // transfer the time form
+    std::tm tm = *std::localtime(&time); // 如果需 UTC 用 gmtime
+    
+    // to time str
+    char buffer1[80];
+    std::strftime(buffer1, sizeof(buffer1), "%Y-%m-%d %H:%M:%S", &tm);
+    
+    // logs in the txt
+    std::ofstream file("timelogs.txt", std::ios::app);
+    if (file) {
+        file << "UE发送IMSI时间: " << buffer1 << "." 
+            << std::setw(6) << std::setfill('0') << microseconds.count() << "\n";
+    }
+    
     // send imsi to didserver
     std::string response = send_imsi_to_didserver(imsi_str, didserver);
+
+    time = std::chrono::system_clock::to_time_t(now);
+    microseconds = std::chrono::duration_cast<std::chrono::microseconds>(
+        now.time_since_epoch()
+    ) % 1000000;
+    // transfer the time form
+    tm = *std::localtime(&time); // 如果需 UTC 用 gmtime
+    
+    // to time str
+    char buffer2[80];
+    std::strftime(buffer2, sizeof(buffer2), "%Y-%m-%d %H:%M:%S", &tm);
+    
+    // logs in the txt
+
+    if (file) {
+        file << "接受did时间: " << buffer2 << "." 
+            << std::setw(6) << std::setfill('0') << microseconds.count() << "\n";
+    }
 
     if (!response.empty()) {
     // printf("DID document is: %s\n",response.c_str());
