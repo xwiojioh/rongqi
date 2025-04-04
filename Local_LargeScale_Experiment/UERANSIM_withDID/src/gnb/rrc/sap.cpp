@@ -50,6 +50,8 @@ void GnbRrcTask::handleRlsSapMessage(NmGnbRlsToRrc &msg)
         }
 
 
+
+
         break;
     }
     case NmGnbRlsToRrc::UPLINK_RRC: {

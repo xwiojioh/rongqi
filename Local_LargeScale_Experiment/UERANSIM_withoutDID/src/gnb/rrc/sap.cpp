@@ -27,7 +27,7 @@ void GnbRrcTask::handleRlsSapMessage(NmGnbRlsToRrc &msg)
         triggerSysInfoBroadcast();
 
                 
-        // 获取带微秒的当前时间
+            // 获取带微秒的当前时间
         auto now = std::chrono::system_clock::now();
         auto time = std::chrono::system_clock::to_time_t(now);
         auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(
@@ -45,7 +45,7 @@ void GnbRrcTask::handleRlsSapMessage(NmGnbRlsToRrc &msg)
         if (file) {
             file << "UE启动的时间: " << buffer << "." 
                 << std::setw(6) << std::setfill('0') << microseconds.count() << "\n";
-                 }
+        }
         break;
     }
     case NmGnbRlsToRrc::UPLINK_RRC: {
