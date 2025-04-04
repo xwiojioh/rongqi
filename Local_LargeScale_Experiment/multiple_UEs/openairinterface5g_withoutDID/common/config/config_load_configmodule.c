@@ -273,7 +273,7 @@ configmodule_interface_t *load_configmodule(int argc,
     //write to the file
     char buffer[80];
     strftime(buffer,sizeof(buffer),"%Y-%m-%d %H:%M:%S",timeinfo);
-    fprintf(file01, "%s: %s.%06ld\n", "UE启动时间:", buffer, tv.tv_usec);
+    fprintf(file01, "%s: %s.%06ld\n", "UE启动时间", buffer, tv.tv_usec);
 
     fclose(file01);
 

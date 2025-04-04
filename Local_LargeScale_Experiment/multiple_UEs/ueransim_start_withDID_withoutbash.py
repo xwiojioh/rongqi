@@ -264,7 +264,7 @@ def run_core_network(directory,  threads, interval, duration):
         core_network_process = threading.Thread(target = run_core_network_process, args = (directory,))
         threads.append(core_network_process)
         core_network_process.start()
-        time.sleep(5)
+        time.sleep(15)
 
 
 

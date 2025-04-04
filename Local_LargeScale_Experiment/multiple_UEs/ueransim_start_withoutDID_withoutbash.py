@@ -264,7 +264,7 @@ def run_core_network(directory,  threads, interval, duration):
         core_network_process = threading.Thread(target = run_core_network_process, args = (directory,))
         threads.append(core_network_process)
         core_network_process.start()
-        time.sleep(5)
+        time.sleep(18)
 
 
 
@@ -350,8 +350,8 @@ def run_ueransim(directory,  threads, interval, duration):
 
 def get_dynamic_duration(file_path):
     try:
-        df = pd.read_csv(file_path, parse_dates = ['activat time', 'oai success time', 'blockchain success time'])
-        duration01 = (df['blockchain success time'].iloc[0] - df['activat time'].iloc[0]).total_seconds()
+        df = pd.read_csv(file_path, parse_dates = ['activat time', 'oai success time'])
+        duration01 = (df['oai success time'].iloc[0] - df['activat time'].iloc[0]).total_seconds()
 
         return duration01
     except Exception as e:
@@ -360,7 +360,7 @@ def get_dynamic_duration(file_path):
 
 
 def main():
-    count = 100  # 选择ueransim中启动的UE数量，但是切记一定要去docker-compose-ueransim-vpp.yaml里面进行对应地修改
+    # count = 100  # 选择ueransim中启动的UE数量，但是切记一定要去docker-compose-ueransim-vpp.yaml里面进行对应地修改
     CORE_UERANSIM_base_directory = os.path.expanduser('/home/dmt/oai-cn5g-fed/docker-compose')
     Activation_Monitor_base_directory = os.path.expanduser('/home/dmt/multiple_UEs')
     

@@ -592,7 +592,7 @@ static int startClient(openair0_device *device) {
       connected=true;
     }
 
-    LOG_I(HW, "connect() to %s:%d failed, errno(%d)\n", t->ip, t->port, errno);
+    LOG_I(HW, "connect() to %s:%d failed, errno(%d)\n", t->ip, t->port, errno); //注意，已排除问题
     sleep(1);
   }
 
@@ -637,7 +637,8 @@ static int rfsimulator_write_internal(rfsimulator_state_t *t, openair0_timestamp
 
   if ( t->lastWroteTS != 0 && fabs((double)t->lastWroteTS-timestamp) > (double)CirSize)
     LOG_W(HW, "Discontinuous TX gap too large Tx:%lu, %lu\n", t->lastWroteTS, timestamp);
-
+  
+  //注意
   if (t->lastWroteTS > timestamp)
     LOG_W(HW, "Not supported to send Tx out of order %lu, %lu\n", t->lastWroteTS, timestamp);
 
@@ -649,6 +650,7 @@ static int rfsimulator_write_internal(rfsimulator_state_t *t, openair0_timestamp
           timestamp - t->lastWroteTS);
 
   t->lastWroteTS=timestamp+nsamps;
+
 
   if (!alreadyLocked)
     pthread_mutex_unlock(&Sockmutex);
@@ -662,8 +664,10 @@ static int rfsimulator_write_internal(rfsimulator_state_t *t, openair0_timestamp
   return nsamps;
 }
 
+//注意
 static int rfsimulator_write(openair0_device *device, openair0_timestamp timestamp, void **samplesVoid, int nsamps, int nbAnt, int flags) {
   timestamp -= device->openair0_cfg->command_line_sample_advance;
+  //注意
   return rfsimulator_write_internal(device->priv, timestamp, samplesVoid, nsamps, nbAnt, flags, false); // false = with lock
   // return rfsimulator_write_internal(device->priv, timestamp, samplesVoid, nsamps, nbAnt, flags, true);
 }
@@ -706,7 +710,8 @@ static bool flushInput(rfsimulator_state_t *t, int timeout, int nsamps_for_initi
 
       for ( int i=0; i < t->tx_num_channels; i++)
         samplesVoid[i]=(void *)&v;
-
+      
+      //注意
       rfsimulator_write_internal(t, t->lastWroteTS > 1 ? t->lastWroteTS - 1 : 0, samplesVoid, 1, t->tx_num_channels, 1, false);
     } else {
       if ( events[nbEv].events & (EPOLLHUP | EPOLLERR | EPOLLRDHUP) ) {
@@ -1004,7 +1009,7 @@ int device_init(openair0_device *device, openair0_config_t *openair0_cfg) {
   device->trx_stop_func        = rfsimulator_stop;
   device->trx_set_freq_func    = rfsimulator_set_freq;
   device->trx_set_gains_func   = rfsimulator_set_gains;
-  device->trx_write_func       = rfsimulator_write;
+  device->trx_write_func       = rfsimulator_write; //注意
   device->trx_read_func      = rfsimulator_read;
   /* let's pretend to be a b2x0 */
   device->type = RFSIMULATOR;

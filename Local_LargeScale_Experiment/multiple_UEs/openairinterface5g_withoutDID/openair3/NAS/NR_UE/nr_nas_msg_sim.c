@@ -53,6 +53,9 @@
 #include "openair3/SECU/nas_stream_eia2.h"
 #include "openair3/UTILS/conversions.h"
 
+#include <time.h>
+#include <sys/time.h>
+
 extern char *baseNetAddress;
 extern uint16_t NB_UE_INST;
 static nr_ue_nas_t nr_ue_nas = {0};
@@ -1121,6 +1124,38 @@ void *nas_nrue(void *args_p)
         generatePduSessionEstablishRequest(nas, &pduEstablishMsg, pduReq);
         if (pduEstablishMsg.length > 0) {
           send_nas_uplink_data_req(instance, &pduEstablishMsg);
+          
+
+          // ================== print UE send ulnasmessage =================
+          FILE *file01 = fopen("timelogs.txt", "a");
+          if (file01 == NULL ){
+              perror("Failed to open file");
+              exit(1);
+          }
+          
+          
+          struct timeval tv;
+          gettimeofday(&tv,NULL);
+      
+          //time now
+          time_t now = tv.tv_sec;
+      
+          // transfer the time to readable form
+          struct tm *timeinfo;
+          timeinfo = localtime(&now);
+      
+          //write to the file
+          char buffer[80];
+          strftime(buffer,sizeof(buffer),"%Y-%m-%d %H:%M:%S",timeinfo);
+          fprintf(file01, "%s: %s.%06ld\n", "UE发送PDU会话请求时间", buffer, tv.tv_usec);
+      
+          fclose(file01);
+      
+
+          //  =================================================================
+          
+          
+          
           LOG_I(NAS, "Send NAS_UPLINK_DATA_REQ message(PduSessionEstablishRequest)\n");
         }
         break;

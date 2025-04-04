@@ -1503,6 +1503,8 @@ static void set_phr_config(NR_MAC_CellGroupConfig_t *mac_CellGroupConfig)
   mac_CellGroupConfig->phr_Config->choice.setup->phr_Tx_PowerFactorChange = NR_PHR_Config__phr_Tx_PowerFactorChange_dB1;
 }
 
+
+//注意 //nrofUplinkSlots、nrofUplinkSymbols、dl_UL_TransmissionPeriodicity
 static void set_csi_meas_periodicity(const NR_ServingCellConfigCommon_t *scc, NR_CSI_ReportConfig_t *csirep, int uid, bool is_rsrp)
 {
   const NR_TDD_UL_DL_Pattern_t *tdd = scc->tdd_UL_DL_ConfigurationCommon ? &scc->tdd_UL_DL_ConfigurationCommon->pattern1 : NULL;
@@ -1513,8 +1515,27 @@ static void set_csi_meas_periodicity(const NR_ServingCellConfigCommon_t *scc, NR
   const int first_ul_slot_period = tdd ? get_first_ul_slot(tdd->nrofDownlinkSlots, tdd->nrofDownlinkSymbols, tdd->nrofUplinkSymbols) : 0;
   const int idx = (uid << 1) + is_rsrp;
   const int offset = first_ul_slot_period + idx % n_ul_slots_period + (idx / n_ul_slots_period) * n_slots_period;
-  //AssertFatal(offset < 320, "Not enough UL slots to accomodate all possible UEs. Need to rework the implementation\n");
-  AssertFatal(offset < 1000, "Not enough UL slots to accomodate all possible UEs. Need to rework the implementation\n");
+
+  //debug
+  printf("dl_UL_TransmissionPeriodicity: %ld\n", tdd->dl_UL_TransmissionPeriodicity);
+  printf("nrofDownlinkSlots: %ld\n", tdd->nrofDownlinkSlots);
+  printf("nrofDownlinkSymbols: %ld\n", tdd->nrofDownlinkSymbols);
+  printf("nrofUplinkSlots: %ld\n", tdd->nrofUplinkSlots);
+  printf("nrofUplinkSymbols: %ld\n", tdd->nrofUplinkSymbols);
+  printf("uid: %d, is_rsrp: %d\n", uid, is_rsrp);
+
+  printf("n_ul_slots_period: %d\n", n_ul_slots_period);
+  printf("n_slots_period: %d\n", n_slots_period);
+  printf("n_slots_frame: %d\n", n_slots_frame);
+
+  printf("idx: %d (uid: %d, is_rsrp: %d)\n", idx, uid, is_rsrp);
+  printf("first_ul_slot_period: %d\n", first_ul_slot_period);
+
+  printf("offset: %d\n", offset);
+
+
+
+  AssertFatal(offset < 320, "Not enough UL slots to accomodate all possible UEs. Need to rework the implementation\n"); //注意
 
   if (ideal_period < 5) {
     csirep->reportConfigType.choice.periodic->reportSlotConfig.present = NR_CSI_ReportPeriodicityAndOffset_PR_slots4;
@@ -2986,6 +3007,8 @@ void free_cellGroupConfig(NR_CellGroupConfig_t *cellGroupConfig)
   ASN_STRUCT_FREE(asn_DEF_NR_CellGroupConfig, cellGroupConfig);
 }
 
+
+//注意
 int encode_cellGroupConfig(NR_CellGroupConfig_t *cellGroupConfig, uint8_t *buffer, int max_buffer_size)
 {
   asn_enc_rval_t enc_rval = uper_encode_to_buffer(&asn_DEF_NR_CellGroupConfig, NULL, cellGroupConfig, buffer, max_buffer_size);

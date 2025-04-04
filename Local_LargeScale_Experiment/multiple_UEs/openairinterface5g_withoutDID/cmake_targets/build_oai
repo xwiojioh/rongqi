@@ -35,7 +35,7 @@ set_openair_env
 
 # Variables for UE data generation
 gen_nvram_path=$OPENAIR_DIR/cmake_targets/ran_build/build
-conf_nvram_path=$OPENAIR_DIR/openair3/NAS/TOOLS/ue_eurecom_test_sfr.conf
+conf_nvram_path=$OPENAIR_DIR/openair3/NAS/TOOLS/ue_eurecom_test_sfr.conf #注意
 
 HW=""
 VERBOSE_COMPILE=0

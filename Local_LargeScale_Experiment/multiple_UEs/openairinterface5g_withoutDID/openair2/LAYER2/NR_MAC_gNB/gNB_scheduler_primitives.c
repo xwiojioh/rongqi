@@ -3100,7 +3100,7 @@ void send_initial_ul_rrc_message(int rnti, const uint8_t *sdu, sdu_size_t sdu_le
   NR_SCHED_ENSURE_LOCKED(&mac->sched_lock);
 
   uint8_t du2cu[1024];
-  int encoded = encode_cellGroupConfig(UE->CellGroup, du2cu, sizeof(du2cu));
+  int encoded = encode_cellGroupConfig(UE->CellGroup, du2cu, sizeof(du2cu)); //注意
 
   DevAssert(mac->f1_config.setup_req != NULL);
   AssertFatal(mac->f1_config.setup_req->num_cells_available == 1, "can handle only one cell\n");
@@ -3130,7 +3130,7 @@ void prepare_initial_ul_rrc_message(gNB_MAC_INST *mac, NR_UE_info_t *UE)
   UE->CellGroup = cellGroupConfig;
 
   /* activate SRB0 */
-  nr_rlc_activate_srb0(UE->rnti, UE, send_initial_ul_rrc_message);
+  nr_rlc_activate_srb0(UE->rnti, UE, send_initial_ul_rrc_message); //注意
 
   /* the cellGroup sent to CU specifies there is SRB1, so create it */
   DevAssert(cellGroupConfig->rlc_BearerToAddModList->list.count == 1);
