@@ -1,6 +1,8 @@
 package router
 
 import (
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"fmt"
 	"io/ioutil"
@@ -24,6 +26,8 @@ import (
 	"time"
 
 	"github.com/astaxie/beego/validation"
+	// "github.com/ethereum/go-ethereum/crypto"
+
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 )
@@ -1372,6 +1376,156 @@ func StringToMap(str string) (map[string]string, error) {
 		resultMap[key] = value
 	}
 	return resultMap, nil
+}
+
+var publicKeyHex_Org = "04BE4F1BA1BD5C59E85C2BB6B3FAF99FD161DF9845B0C4E6363F110FB27DB65A76CBF5759CCC447327702FB9D32E827ED01DF7B9D7F6583C8F52BE2421E9A40F2B"
+
+type VerifiableCredential struct {
+	Context           []string `json:"@context"`
+	Type              []string `json:"type"`
+	Issuer            string   `json:"issuer"`       // 发行者DID
+	IssuanceDate      string   `json:"issuanceDate"` // 颁发日期
+	CredentialSubject struct {
+		ID      string `json:"id"`      // 用户DID
+		IMSI    string `json:"IMSI"`    // 用户IMSI
+		Carrier string `json:"carrier"` // 运营商
+	} `json:"credentialSubject"`
+	Proof struct {
+		Type               string `json:"type"`               // 签名算法类型
+		Created            string `json:"created"`            // 签名时间
+		ProofPurpose       string `json:"proofPurpose"`       // 签名用途
+		VerificationMethod string `json:"verificationMethod"` // 验证方法
+		SignatureValue     string `json:"signatureValue"`     // 数字签名
+	} `json:"proof"`
+}
+
+func SetDID_baseline_experiment(ds *api.DperService) func(*gin.Context) {
+	return func(c *gin.Context) {
+
+		currentTime_DIDreceive := time.Now()
+		fmt.Println("Current DIDreceive Time:", currentTime_DIDreceive)
+
+		appG := app.Gin{c}
+		contractName := "DID::SPECTRUM::TRADE"
+		functionName := "SetDID_baseline"
+		args1 := c.PostForm("DID")
+		args2 := ds.CurrentAccount()
+		// args3 := c.PostForm("VC")
+
+		vcJSON := c.PostForm("VC")
+		var vc VerifiableCredential
+		if err := json.Unmarshal([]byte(vcJSON), &vc); err != nil {
+			appG.Response(http.StatusBadRequest, e.ERROR, "VC解析失败")
+			return
+		}
+
+		signData, err := json.Marshal(vc.CredentialSubject)
+		if err != nil {
+			fmt.Errorf("JSON序列化失败：%v", err)
+		}
+
+		msg := sha256.Sum256(signData)
+		// msg := crypto.Sha3Hash([]byte(signData))
+		fmt.Println(msg)
+
+		sig := common.Hex2Bytes(vc.Proof.SignatureValue)
+		fmt.Println(sig)
+		// add := common.HexToAddress(publicKeyHex_Org)
+		// add, _ := hex.DecodeString(publicKeyHex_Org)
+		add := common.HexToAddress(publicKeyHex_Org)
+		fmt.Println(add)
+		// publicKey, _ := crypto.UnmarshalPubkey(publicKeyBytes)
+		// add := crypto.PubkeyToAddress(*publicKey)
+
+		ok, _ := crypto.SignatureValid(add, sig, msg)
+		fmt.Println(ok)
+
+		// if ok == true {
+		// ch, err := crypto.NewChameleonHash()
+		// if err != nil {
+		// 	log.Fatal(err)
+		// }
+		// privateBytes := crypto.FromECDSA(ch.PrivateKey)
+		// fmt.Printf("=== 私钥（Hex）===\n%s\n\n", hex.EncodeToString(privateBytes))
+
+		// publicBytes := crypto.FromECDSAPub(ch.PublicKey)
+		// fmt.Printf("=== 公钥（Hex）===\n%s\n\n", hex.EncodeToString(publicBytes))
+
+		// // 2. 原始消息和随机数
+
+		// message := []byte(args1)
+		// r, _ := rand.Int(rand.Reader, crypto.Secp256k1.N)
+		// hash := ch.ComputeHash(message, r)
+		// fmt.Println("Chameleon Hash:", hash)
+
+		//生成私钥
+		privateKey, err := crypto.GenerateKey()
+		privateKeyBytes := crypto.FromECDSA(privateKey)
+		privateKeyHex := hex.EncodeToString(privateKeyBytes)
+
+		//生成公钥
+		publicKeyBytes := crypto.FromECDSAPub(&privateKey.PublicKey)
+		publicKeyHex := hex.EncodeToString(publicKeyBytes)
+
+		// fmt.Printf("pk: %s\n", publicKeyBytes)
+		// fmt.Println(publicKeyBytes)
+
+		// publicKey := hex.EncodeToString(publicKeyBytes[:])
+
+		fmt.Printf("chameleon私钥：%s", privateKeyHex)
+		fmt.Printf("\nchameleon公钥：%s", publicKeyHex)
+
+		hash0 := sha256.Sum256([]byte(args1))
+
+		hash, _ := crypto.Sign(hash0[:], privateKey)
+		hashhex := hex.EncodeToString(hash)
+
+		args := args1 + " " + "address:" + args2 + "\nChameleonHash:" + hashhex // 修改这里，添加空格
+		commandStr := "invoke " + contractName + " " + functionName + " -args " + args
+		receipt, err := ds.SoftInvoke(commandStr)
+		if err != nil {
+			appG.Response(http.StatusOK, e.ERROR, err)
+			return
+		} else {
+			if reflect.DeepEqual(receipt, transactionCheck.CheckResult{}) {
+				appG.Response(http.StatusOK, e.SUCCESS, nil)
+			} else {
+				type ResponseReceipt struct {
+					TxID   string `json:"Transaction ID"`
+					Valid  bool   `json:"Valid"`
+					Result string `json:"Transaction Results"`
+					Delay  string `json:"Consensus Delay"`
+				}
+				var r ResponseReceipt = ResponseReceipt{
+					TxID:   fmt.Sprintf("%x", receipt.TransactionID),
+					Valid:  receipt.Valid,
+					Result: fmt.Sprintf("%s", receipt.Result),
+					Delay:  fmt.Sprintf("%d ms", receipt.Interval.Milliseconds()),
+				}
+				appG.Response(http.StatusOK, e.SUCCESS, r)
+				currentTime_DIDsucceed := time.Now()
+				fmt.Println("Current DIDsucceed Time:", currentTime_DIDsucceed)
+
+				// print time to timelogs.txt
+				file, err := os.OpenFile("timelogs.txt", os.O_TRUNC|os.O_CREATE|os.O_WRONLY, 0644)
+				if err != nil {
+					fmt.Println("Error opening file:", err)
+					return
+				}
+				defer file.Close()
+
+				_, err = file.WriteString(currentTime_DIDsucceed.Format("2006-01-02 15:04:05.000000000") + "\n")
+				if err != nil {
+					fmt.Println("Error writing to file:", err)
+					return
+				}
+			}
+		}
+		// } else {
+		// fmt.Println("VC验证错误")
+		// }
+
+	}
 }
 
 func SetDID(ds *api.DperService) func(*gin.Context) {

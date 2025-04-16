@@ -338,6 +338,29 @@ func SetDID(args [][]byte, ds cc.DperServicePipe) ([][]byte, error) {
 	return [][]byte{args[0], args[1]}, nil
 }
 
+func SetDID_baseline_experiment(args [][]byte, ds cc.DperServicePipe) ([][]byte, error) {
+	if len(args) != 2 {
+		return nil, fmt.Errorf("SetDID requires exactly 2 arguments, got %d", len(args))
+	}
+
+	str1 := string(args[0])
+
+	if len(str1) < 4 || str1[:4] != "DID:" {
+		return nil, fmt.Errorf("invalid argument format")
+	}
+
+	if err := ds.UpdateStatus(args[0], args[1]); err != nil {
+		// 处理 UpdateStatus 的错误
+		return nil, fmt.Errorf("failed to update status: %v", err)
+	}
+
+	// 注意：dataList 的使用可能需要考虑线程安全性
+	dataList = append(dataList, args[0], args[1])
+
+	// Returning args[0] and args[1]
+	return [][]byte{args[0], args[1]}, nil
+}
+
 func GetAddress(args [][]byte, ds cc.DperServicePipe) ([][]byte, error) {
 	if len(args) != 1 {
 		return nil, ERROR_FUNCTION_ARGS
@@ -360,12 +383,13 @@ func main() {
 	Dper_pipe := flag.String("dper_pipe", "", "")
 	flag.Parse()
 	funcMap := map[string]cc.ContractFuncPipe{
-		"SetDID":     SetDID,
-		"GetAddress": GetAddress,
-		"GetDIDList": GetDIDList,
-		"VCValid":    VCValid,
-		"GetVC":      GetVC,
-		"ResetVC":    ResetVC,
+		"SetDID_baseline": SetDID_baseline_experiment,
+		"SetDID":          SetDID,
+		"GetAddress":      GetAddress,
+		"GetDIDList":      GetDIDList,
+		"VCValid":         VCValid,
+		"GetVC":           GetVC,
+		"ResetVC":         ResetVC,
 	}
 	err := cc.InstallContractPipe(CONTRACT_NAME, funcMap, *Dper_pipe)
 	if err != nil {
