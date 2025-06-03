@@ -93,7 +93,7 @@ func InitRouter(bs *api.BlockService, ds *api.DperService, ns *api.NetWorkServic
 		dper.POST("/getaddress", GetAddress(ds))
 		dper.POST("/transvc", TransVC(ds))
 		dper.POST("/setdid", SetDID(ds))
-		dper.POST("/setdid_baseline", SetDID_baseline_experiment(ds))
+		// dper.POST("/setdid_baseline", SetDID_baseline_experiment(ds))
 		dper.POST("/sendvcrequest/:destinationHost/:destinationPort", SendVCrequest(ds))
 		dper.POST("/sendvc/:destinationHost/:destinationPort", SendVC(ds))
 		dper.POST("/sendrandom/:destinationHost/:destinationPort", SendRandom(ds))
@@ -104,6 +104,8 @@ func InitRouter(bs *api.BlockService, ds *api.DperService, ns *api.NetWorkServic
 
 		dper.POST("/AMFsend/:destinationHost/:destinationPort", AMFsend(ds))
 		dper.POST("/SMFreceive", SMFreceive(ds))
+
+		dper.POST("/setdidnew", SetDIDNEW(ds))
 	}
 
 	if ns != nil {

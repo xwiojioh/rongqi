@@ -11,22 +11,22 @@ var (
 
 // for consensus promoter
 var (
-	Promoter_UpperChannelUpdateScanCycle = 500 * time.Millisecond
-	Promoter_LowerChannelUpdateScanCycle = 500 * time.Millisecond
-	Promoter_MaxPBFTRoundLaunchInterval  = 1000 * time.Millisecond
-	Promoter_NewPBFTRoundScanCycle       = 200 * time.Millisecond
+	Promoter_UpperChannelUpdateScanCycle = 500 * time.Millisecond  // 100 -> 50
+	Promoter_LowerChannelUpdateScanCycle = 500 * time.Millisecond  // 100 -> 50
+	Promoter_MaxPBFTRoundLaunchInterval  = 1000 * time.Millisecond // 100
+	Promoter_NewPBFTRoundScanCycle       = 2000 * time.Millisecond // 100 -> 50
 	Promoter_MaxParallelRoundNum         = 20
 	Promoter_IntraWSUpdateScanCycle      = 5000 * time.Millisecond
 )
 
 // for block synchronization
 var (
-	Synchronization_BlockSynchronizationCheckCycle = 500 * time.Millisecond
+	Synchronization_BlockSynchronizationCheckCycle = 500 * time.Millisecond // 100
 )
 
 // for block ordering
 var (
-	BlockOrder_BlockUploadScanCycle = 200 * time.Millisecond
+	BlockOrder_BlockUploadScanCycle = 200 * time.Millisecond // 100 -> 50
 
 	BlockOrder_BlockExpireDuration = 30 * time.Second
 
@@ -39,8 +39,8 @@ var (
 	BlockOrder_SignMsgMaxWait = 3 * time.Second
 	BlockOrder_DoneMsgMaxWait = 2 * time.Second
 
-	BlockOrder_ServerPromoteCycle   = 300 * time.Millisecond
-	BlockOrder_MessageProcessCycle  = 300 * time.Millisecond
+	BlockOrder_ServerPromoteCycle   = 300 * time.Millisecond // 100
+	BlockOrder_MessageProcessCycle  = 300 * time.Millisecond // 100
 	BlockOrder_BlockExpireScanCycle = 3 * time.Second
 )
 
@@ -91,15 +91,15 @@ func init() {
 
 	// Promoter_NewPBFTRoundLaunchCycle = 100 * time.Millisecond
 
-	Promoter_LowerChannelUpdateScanCycle = 100 * time.Millisecond
-	Promoter_UpperChannelUpdateScanCycle = 100 * time.Millisecond
-	Promoter_MaxPBFTRoundLaunchInterval = 100 * time.Millisecond
-	Promoter_NewPBFTRoundScanCycle = 100 * time.Millisecond
+	Promoter_LowerChannelUpdateScanCycle = 500 * time.Millisecond
+	Promoter_UpperChannelUpdateScanCycle = 500 * time.Millisecond
+	Promoter_MaxPBFTRoundLaunchInterval = 2000 * time.Millisecond
+	Promoter_NewPBFTRoundScanCycle = 2000 * time.Millisecond
 
-	Synchronization_BlockSynchronizationCheckCycle = 100 * time.Millisecond
+	Synchronization_BlockSynchronizationCheckCycle = 500 * time.Millisecond
 
-	BlockOrder_ServerPromoteCycle = 100 * time.Millisecond
-	BlockOrder_MessageProcessCycle = 100 * time.Millisecond
+	BlockOrder_ServerPromoteCycle = 300 * time.Millisecond
+	BlockOrder_MessageProcessCycle = 300 * time.Millisecond
 
 	// ServiceProvider_ServeCheckCycle = 100 * time.Millisecond
 	// ServiceProvider_MessageCheckCycle = 100 * time.Millisecond

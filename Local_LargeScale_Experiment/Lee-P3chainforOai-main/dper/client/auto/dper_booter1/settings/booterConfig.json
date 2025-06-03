@@ -1,9 +1,9 @@
 {
-"BooterKeyAddress": "4170e9817a84937d172e350d834929cd548170b6",
+"BooterKeyAddress": "573fbda4d6cf1f07fb1e2facb7316bbea80f9cce",
 "BootstrapNodesFilePath": "./booters/booter.txt",
 "CentralConfigMode": true,
 "GroupCount": 2,
-"GroupFollower": 2,
+"GroupFollower": 3,
 "GroupLeader": 1,
 "InitBooterAddress": "0.0.0.0:30300",
 "IsDisturbBooterURL": false,
@@ -13,5 +13,5 @@
 "NATKind": "Any",
 "NewAddressMode": false,
 "ServerName": "booter",
-"TotalDperCount": 6
+"TotalDperCount": 8
 }

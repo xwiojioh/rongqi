@@ -1,11 +1,11 @@
 import os
 
 # configuration
-go_file_path = os.path.expanduser('~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local/main.go')
-output_dir = os.path.expanduser('~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local')
+go_file_path = os.path.expanduser('~/multiple_UEs/didserver_local/main.go')
+output_dir = os.path.expanduser('~/multiple_UEs/didserver_local')
 
-base_port = 8080
-num_versions = 15  # 需要生成的版本数量，这里修改为5，从8080到8084
+base_port = 8081
+num_versions = 100  # 需要生成的版本数量，这里修改为5，从8080到8084
 
 original_file_data = None
 

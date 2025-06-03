@@ -123,8 +123,8 @@ func main() {
 
 	var ip string
 	// ip = "192.168.5.21"
-	// ip = "10.129.182.231"
-	ip = "127.0.0.1" //cloud
+	// ip = "10.129.150.190"
+	ip = "127.0.0.1"
 
 	IP1 := ip
 	IP2 := ip
@@ -132,6 +132,9 @@ func main() {
 	IP4 := ip
 	IP5 := ip
 	IP6 := ip
+	IP7 := ip
+	IP8 := ip
+
 	getURLs := []string{
 		"http://" + IP1 + ":8001/dper/accountsList",
 		"http://" + IP2 + ":8002/dper/accountsList",
@@ -139,6 +142,8 @@ func main() {
 		"http://" + IP4 + ":8004/dper/accountsList",
 		"http://" + IP5 + ":8005/dper/accountsList",
 		"http://" + IP6 + ":8006/dper/accountsList",
+		"http://" + IP7 + ":8007/dper/accountsList",
+		"http://" + IP8 + ":8008/dper/accountsList",
 	}
 	registerURLs := []string{
 		"http://" + IP1 + ":8001/dper/useAccount",
@@ -147,15 +152,19 @@ func main() {
 		"http://" + IP4 + ":8004/dper/useAccount",
 		"http://" + IP5 + ":8005/dper/useAccount",
 		"http://" + IP6 + ":8006/dper/useAccount",
+		"http://" + IP7 + ":8007/dper/useAccount",
+		"http://" + IP8 + ":8008/dper/useAccount",
 	}
-	txCheckURLs := []string{
-		"http://" + IP1 + ":8001/dper/txCheck",
-		"http://" + IP2 + ":8002/dper/txCheck",
-		"http://" + IP3 + ":8003/dper/txCheck",
-		"http://" + IP4 + ":8004/dper/txCheck",
-		"http://" + IP5 + ":8005/dper/txCheck",
-		"http://" + IP6 + ":8006/dper/txCheck",
-	}
+	// txCheckURLs := []string{
+	// 	"http://" + IP1 + ":8001/dper/txCheck",
+	// 	"http://" + IP2 + ":8002/dper/txCheck",
+	// 	"http://" + IP3 + ":8003/dper/txCheck",
+	// 	"http://" + IP4 + ":8004/dper/txCheck",
+	// 	"http://" + IP5 + ":8005/dper/txCheck",
+	// 	"http://" + IP6 + ":8006/dper/txCheck",
+	// 	"http://" + IP7 + ":8007/dper/txCheck",
+	// 	"http://" + IP8 + ":8008/dper/txCheck",
+	// }
 	password := "" // 使用同一个密码，或根据需要修改
 
 	for i, getURL := range getURLs {
@@ -174,12 +183,14 @@ func main() {
 			fmt.Printf("Successfully registered account %s at %s\n", account, registerURLs[i])
 		}
 	}
-	for _, url := range txCheckURLs {
-		response, err := SendTxCheck(url)
-		if err != nil {
-			fmt.Printf("Error sending txCheck to %s: %v\n", url, err)
-			continue
-		}
-		fmt.Printf("Successfully sent txCheck to %s: %s\n", url, response)
-	}
+
+	// //开启交易检查的代码
+	// for _, url := range txCheckURLs {
+	// 	response, err := SendTxCheck(url)
+	// 	if err != nil {
+	// 		fmt.Printf("Error sending txCheck to %s: %v\n", url, err)
+	// 		continue
+	// 	}
+	// 	fmt.Printf("Successfully sent txCheck to %s: %s\n", url, response)
+	// }
 }

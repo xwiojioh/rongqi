@@ -5,4 +5,6 @@ osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Do
 osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Documents/GitHub/P3-Chain/dper/client/auto/dper_dper4 && ./stop.sh &"'
 osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Documents/GitHub/P3-Chain/dper/client/auto/dper_dper5 && ./stop.sh &"'
 osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Documents/GitHub/P3-Chain/dper/client/auto/dper_dper6 && ./stop.sh &"'
+osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Documents/GitHub/P3-Chain/dper/client/auto/dper_dper7 && ./stop.sh &"'
+osascript -e 'tell application "Terminal" to do script "cd /Users/dengmingtao/Documents/GitHub/P3-Chain/dper/client/auto/dper_dper8 && ./stop.sh &"'
 sleep 5

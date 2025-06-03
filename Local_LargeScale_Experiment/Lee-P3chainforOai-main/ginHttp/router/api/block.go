@@ -78,7 +78,6 @@ func GetBlockByHash(bs *api.BlockService) func(*gin.Context) {
 		valid := validation.Validation{}
 		valid.Required(hash, "hash").Message("区块Hash不能为空")
 		//valid.Length(hash, 32, "hash").Message("区块Hash必须为32位")
-
 		appG := app.Gin{c}
 		if valid.HasErrors() {
 			app.MarkErrors("GetBlockByHash", valid.Errors)

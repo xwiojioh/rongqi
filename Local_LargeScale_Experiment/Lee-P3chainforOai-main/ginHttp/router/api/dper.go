@@ -1699,3 +1699,59 @@ func SMFreceive(ds *api.DperService) func(*gin.Context) {
 	}
 
 }
+
+
+func SetDIDNEW(ds *api.DperService) func(*gin.Context) {
+return func(c *gin.Context) {
+
+currentTime_DIDreceive := time.Now()
+fmt.Println("Current DIDreceive Time:", currentTime_DIDreceive)
+
+appG := app.Gin{c}
+contractName := "DID::SPECTRUM::TRADE"
+functionName := "SetDID"
+args1 := c.PostForm("DID")
+args2 := c.PostForm("Address")
+args := args1 + " " + "address:" + args2 // 修改这里，添加空格
+commandStr := "invoke " + contractName + " " + functionName + " -args " + args
+receipt, err := ds.SoftInvoke(commandStr)
+if err != nil {
+appG.Response(http.StatusOK, e.ERROR, err)
+return
+} else {
+if reflect.DeepEqual(receipt, transactionCheck.CheckResult{}) {
+appG.Response(http.StatusOK, e.SUCCESS, nil)
+} else {
+type ResponseReceipt struct {
+TxID string `json:"Transaction ID"`
+Valid bool `json:"Valid"`
+Result string `json:"Transaction Results"`
+Delay string `json:"Consensus Delay"`
+}
+var r ResponseReceipt = ResponseReceipt{
+TxID: fmt.Sprintf("%x", receipt.TransactionID),
+Valid: receipt.Valid,
+Result: fmt.Sprintf("%s", receipt.Result),
+Delay: fmt.Sprintf("%d ms", receipt.Interval.Milliseconds()),
+}
+appG.Response(http.StatusOK, e.SUCCESS, r)
+currentTime_DIDsucceed := time.Now()
+fmt.Println("Current DIDsucceed Time:", currentTime_DIDsucceed)
+
+// print time to timelogs.txt
+file, err := os.OpenFile("timelogs.txt", os.O_TRUNC|os.O_CREATE|os.O_WRONLY, 0644)
+if err != nil {
+fmt.Println("Error opening file:", err)
+return
+}
+defer file.Close()
+
+_, err = file.WriteString(currentTime_DIDsucceed.Format("2006-01-02 15:04:05.000000000") + "\n")
+if err != nil {
+fmt.Println("Error writing to file:", err)
+return
+}
+}
+}
+}
+}

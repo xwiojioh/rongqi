@@ -44,6 +44,14 @@
 #include "ue_context.hpp"
 #include "utils.hpp"
 
+// pdu received time
+#include <cstdlib>
+#include <iostream>
+#include <fstream>
+#include <chrono>
+#include <ctime>
+#include <iomanip>
+
 using namespace oai::config;
 using namespace amf_application;
 extern itti_mw* itti_inst;
@@ -426,6 +434,36 @@ void amf_sbi::handle_itti_message(itti_nsmf_pdusession_create_sm_context& smf) {
       psc->is_n2sm_avaliable = false;
       handle_pdu_session_initial_request(
           supi, psc, smf_uri_root, smf_api_version, smf.sm_msg, dnn);
+
+      
+      //========= print out the pdu session received time ==================
+      std::ofstream reset_file("timelogs.txt",std::ios::out | std::ios::trunc);
+      if (!reset_file.is_open()) {
+        perror("failed to open file to reset");
+        exit(1);
+      }
+
+      reset_file.close();
+
+      //open the logs and append the time data
+      std::ofstream file("timelogs.txt", std::ios::out | std::ios::app);
+      if (!file.is_open()){
+        perror("failed to open file");
+        exit(1);
+      }
+
+      auto now = std::chrono::system_clock::now();
+      std::time_t now_c = std::chrono::system_clock::to_time_t(now);
+      auto microseconds = std::chrono::duration_cast<std::chrono::microseconds>(now.time_since_epoch())%1000000;
+
+      //formulate the time
+      file << "pdu会话建立信令接受时间" << ": "
+            << std::put_time(std::localtime(&now_c),"%Y-%m-%d %H:%M:%S") << "."
+            << std::setfill('0') << std::setw(6) << microseconds.count() << '\n';
+
+      file.close();
+      //========= print out the pdu session received time ==================
+
     } break;
     case EXISTING_PDU_SESSION: {
       // TODO:

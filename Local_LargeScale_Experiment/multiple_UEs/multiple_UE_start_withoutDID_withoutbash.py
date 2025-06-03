@@ -383,7 +383,7 @@ def get_dynamic_duration(file_path):
 
 def main():
     ## UE count
-    count = 5
+    count = 2
     
     base_directory = os.path.expanduser('~/multiple_UEs')  
     initial_imsi = 208950000000031
@@ -424,9 +424,9 @@ def main():
     
 
     ## activate gnb
-    gnb_project_path = os.path.join(base_directory, gnb_project, 'cmake_targets', 'ran_build', 'build')
+    # gnb_project_path = os.path.join(base_directory, gnb_project, 'cmake_targets', 'ran_build', 'build')
 
-    run_gnb(gnb_project_path, threads, interval, duration)
+    # run_gnb(gnb_project_path, threads, interval, duration)
 
     ## activate UE
     ue_project_path = os.path.join(base_directory, 'compiled_binaries_withoutDID')

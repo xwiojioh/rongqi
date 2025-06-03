@@ -19,4 +19,10 @@ cd ..
 cd ./dper_dper6
 bash -c "./stop.sh &"
 cd ..
+cd ./dper_dper7
+bash -c "./stop.sh &"
+cd ..
+cd ./dper_dper8
+bash -c "./stop.sh &"
+cd ..
 sleep 5

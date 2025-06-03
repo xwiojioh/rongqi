@@ -2,7 +2,7 @@
 #define OPENAIRINTERFACE5G_LIMITS_H_
 
 #        define MAX_MOBILES_PER_GNB 16
-#        define NUMBER_OF_eNB_MAX 1
+#        define NUMBER_OF_eNB_MAX 1 
 #        define NUMBER_OF_gNB_MAX 1
 #        define NUMBER_OF_RU_MAX 2
 #        define NUMBER_OF_NR_RU_MAX 2

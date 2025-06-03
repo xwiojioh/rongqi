@@ -7,7 +7,8 @@ services:
             - ./database/oai_db2.sql:/docker-entrypoint-initdb.d/oai_db.sql
             - ./healthscripts/mysql-healthcheck2.sh:/tmp/mysql-healthcheck.sh
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
             - MYSQL_DATABASE=oai_db
             - MYSQL_USER=test
             - MYSQL_PASSWORD=test
@@ -29,7 +30,8 @@ services:
         volumes:
             - ./conf/basic_vpp_nrf_config.yaml:/openair-udr/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         depends_on:
             - mysql
             - oai-nrf
@@ -45,7 +47,8 @@ services:
         volumes:
             - ./conf/basic_vpp_nrf_config.yaml:/openair-udm/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         depends_on:
             - oai-udr
         networks:
@@ -60,7 +63,8 @@ services:
         volumes:
             - ./conf/basic_vpp_nrf_config.yaml:/openair-ausf/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         depends_on:
             - oai-udm
         networks:
@@ -75,7 +79,8 @@ services:
         volumes:
             - ./conf/basic_vpp_nrf_config.yaml:/openair-nrf/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         networks:
             public_net:
                 ipv4_address: 192.168.70.130
@@ -91,7 +96,8 @@ services:
             - ./conf/basic_vpp_nrf_config.yaml:/openair-amf/etc/config.yaml
             # - /home/dmt/oai-cn5g-fed/component/oai-amf/etc/config.yaml:/openair-smf/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         depends_on:
             - mysql
             - vpp-upf
@@ -112,7 +118,8 @@ services:
             # - ./conf/basic_vpp_nrf_config.yaml:/openair-smf/etc/config.yaml
             - /home/dmt/oai-cn5g-fed/component/oai-smf/etc/config_fromhub.yaml:/openair-smf/etc/config.yaml
         environment:
-            - TZ=Europe/Paris
+            # - TZ=Europe/Paris
+            - TZ=Asia/Shanghai
         extra_hosts:
             - "vpp-upf.node.5gcn.mnc95.mcc208.3gppnetwork.org:192.168.70.201"
         depends_on:

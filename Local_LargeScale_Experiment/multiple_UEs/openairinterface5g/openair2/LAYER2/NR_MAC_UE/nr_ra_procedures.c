@@ -932,7 +932,7 @@ void prepare_msg4_feedback(NR_UE_MAC_INST_t *mac, int pid, int ack_nack)
                          .N_CCE = current_harq->N_CCE,
                          .ack_payload = ack_nack,
                          .n_harq = 1};
-  current_harq->active = false;
+  current_harq->active = false;    //高度戒备，这里要注意，估计就是这里有问题
   current_harq->ack_received = false;
   if (get_softmodem_params()->emulate_l1) {
     mac->nr_ue_emul_l1.harq[pid].active = true;
