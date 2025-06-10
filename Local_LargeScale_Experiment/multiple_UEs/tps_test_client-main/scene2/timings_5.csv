@@ -1,2 +1,0 @@
-Signature Time,Address Retrieval Time,Signature Processing Time,Message Sending Time_POST,Verification Success Response Time_POST,Total Process Time
-732.744µs,5.489678ms,279.59µs,1.985484ms,9.848µs,10.028486ms
