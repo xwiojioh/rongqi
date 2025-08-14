@@ -55,6 +55,7 @@
 
 #include <time.h>
 #include <sys/time.h>
+#include "log_time.h"
 
 extern char *baseNetAddress;
 extern uint16_t NB_UE_INST;
@@ -853,6 +854,7 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
   initialNasMsg->data = (Byte_t *)malloc(size * sizeof(Byte_t));
   int security_header_len = nas_protected_security_header_encode((char*)(initialNasMsg->data),&(nas_msg.header), size);
 
+  log_time("编码开始时间", "timelogs.txt");
   initialNasMsg->length = security_header_len + mm_msg_encode(mm_msg, (uint8_t*)(initialNasMsg->data+security_header_len), size-security_header_len);
 
   stream_cipher.context    = nas->security_container->integrity_context;
@@ -905,6 +907,7 @@ static void send_nas_uplink_data_req(instance_t instance, const as_nas_info_t *i
   ul_info_transfer_req_t *req = &NAS_UPLINK_DATA_REQ(msg);
   req->UEid = instance;
   req->nasMsg.data = (uint8_t *) initial_nas_msg->data;
+  log_time("编码结束时间", "timelogs.txt");
   req->nasMsg.length = initial_nas_msg->length;
   itti_send_msg_to_task(TASK_RRC_NRUE, instance, msg);
 }

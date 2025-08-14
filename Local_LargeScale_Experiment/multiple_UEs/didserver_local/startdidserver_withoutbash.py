@@ -33,7 +33,7 @@ def run_didserver(directory, port, thread):
 
 def main():
     threads = []
-    base_directory = os.path.expanduser('~/multiple_UEs/didserver_local')  
+    base_directory = os.path.expanduser('/home/dmt/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local')  
     initial_port = 8081
 
     count = 100 #chage the number to open the didserver count

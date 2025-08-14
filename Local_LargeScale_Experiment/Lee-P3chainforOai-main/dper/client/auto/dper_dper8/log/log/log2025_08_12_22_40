@@ -1,0 +1,480 @@
+[2025-08-12 22:40:02] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:02] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:02] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:02] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:04] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:04] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn d8522be5468a9dad [::1]:34276 failed checkpoint posthandshake: Connected to self
+[2025-08-12 22:40:04] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn d8522be5468a9dad [::1]:20138 failed checkpoint posthandshake: Connected to self
+[2025-08-12 22:40:07] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:07] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:07] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:07] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:09] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:12] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:12] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:12] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:12] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:14] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:17] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:17] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:17] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:17] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:19] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:22] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:22] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:22] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:22] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:25] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:27] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:27] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:27] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:27] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:28] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:29] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:31] [info] consensusPromoter.go:280 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive pre-prepare Message from Leader (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) within group (net1)
+
+[2025-08-12 22:40:31] [info] consensusPromoter.go:283 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Leader doesn't have corresponding roundHandler, Waiting for creation....
+
+[2025-08-12 22:40:31] [info] consensusPromoter.go:331 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: The new roundHandler (roundID:3c1a8812dbd4f5c284dc873531167338894220a575b41e17a54837b48081d85d) has been created and being running
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:31] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 506dc6bc49e7a412d297647ae42b1e704fbcbceec1d3a7b7cf3d0c3069ebe9836517120cb75f0c1969518cb7b941d543ec41f1c2aebe029b274a62d0293b2d15, msgcode: 2
+
+[2025-08-12 22:40:31] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 0079a018b4df98f4e533379d6aba592e8ac2ae889faec481581cf671f5948bd8670e1a52e0ecf52f2f6835032811c7ea3cd09687cd32fd5da98380f3b897cdb2, msgcode: 2
+
+[2025-08-12 22:40:31] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c, msgcode: 2
+
+[2025-08-12 22:40:31] [info] roundHandler.go:287 p3Chain/core/consensus.(*roundHandler).SendPrepareMsg [TPBFT Consensus] Lower Channel: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has broadcast prepareMsg within roundID (3c1a8812dbd4f5c284dc873531167338894220a575b41e17a54837b48081d85d)
+
+[2025-08-12 22:40:31] [info] roundHandler.go:161 p3Chain/core/consensus.(*roundHandler).Start [TPBFT Consensus] Lower Channel: roudHandler with round ID: 3c1a8812dbd4f5c284dc873531167338894220a575b41e17a54837b48081d85d starts to running!
+
+[2025-08-12 22:40:32] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:32] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:32] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:32] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:32] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (506dc6bc49e7a412d297647ae42b1e704fbcbceec1d3a7b7cf3d0c3069ebe9836517120cb75f0c1969518cb7b941d543ec41f1c2aebe029b274a62d0293b2d15) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:40:32] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (0079a018b4df98f4e533379d6aba592e8ac2ae889faec481581cf671f5948bd8670e1a52e0ecf52f2f6835032811c7ea3cd09687cd32fd5da98380f3b897cdb2) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:40:32] [info] roundHandler.go:200 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the prepare phase consensus, validOrder:[1 1 1 1 1 1 1 1]
+
+[2025-08-12 22:40:32] [info] tpbt_common.go:277 p3Chain/core/consensus.(*Ctpbft).TidyTransactions [TPBFT Consensus] Ctpbft: Leader (e3d462e179b51d6ce449aa10a52d28e7f43c4c36) Tidy candidateBlock successfully, blockID:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806, txSum:8
+
+[2025-08-12 22:40:32] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c, msgcode: 2
+
+[2025-08-12 22:40:32] [info] roundHandler.go:238 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the tidy phase consensus and has sent CommitMsg to the Leader (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)
+
+[2025-08-12 22:40:32] [info] roundHandler.go:170 p3Chain/core/consensus.(*roundHandler).Stop.func1 [TPBFT Consensus] Lower Channel: roudHandler with round ID: 3c1a8812dbd4f5c284dc873531167338894220a575b41e17a54837b48081d85d stop!
+
+[2025-08-12 22:40:34] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:35] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)...  ---  local node currentHeight (3), remote node currentHeight (4)
+
+[2025-08-12 22:40:35] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)... RemoteCurrentVersion (bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806) RemoteCurrentHeight (4)
+
+[2025-08-12 22:40:35] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) ...
+
+[2025-08-12 22:40:35] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:35] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c), the number of BlockHashes is (4)
+
+[2025-08-12 22:40:35] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:35] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (2), Number of blocks (1) waiting for synchronization
+
+[2025-08-12 22:40:35] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:35] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) from block (2) ...
+
+[2025-08-12 22:40:35] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:35] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:35] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806 , block Height:4 
+
+[2025-08-12 22:40:35] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806 , block Height:4 
+
+[2025-08-12 22:40:35] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (4), CurrentVersion (bd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806)
+
+[2025-08-12 22:40:35] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) has been completed!
+
+[2025-08-12 22:40:37] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:37] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:37] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:37] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:37] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn d8522be5468a9dad [::1]:38296 failed checkpoint posthandshake: Connected to self
+[2025-08-12 22:40:37] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn d8522be5468a9dad [::1]:20138 failed checkpoint posthandshake: Connected to self
+[2025-08-12 22:40:37] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:37] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:37] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:37] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:37] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-08-12 22:40:37] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:37] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:37] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0xbd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+[2025-08-12 22:40:37] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive IntraWSUpdate message from leader, and updates to version 0xbd87c335d9134090dc5bfd88810c389aaf108a888742ce5f4732ffdf8285f806
+
+[2025-08-12 22:40:39] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:42] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:42] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:42] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:42] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:45] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:47] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:47] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:47] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:47] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:48] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:49] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:49] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:50] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:280 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive pre-prepare Message from Leader (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) within group (net1)
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:283 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Leader doesn't have corresponding roundHandler, Waiting for creation....
+
+[2025-08-12 22:40:51] [info] consensusPromoter.go:331 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: The new roundHandler (roundID:d45daa221a906dbcb8f24485f3dbc72cc62d7fa1d652f688e32659b205ce3429) has been created and being running
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] blockChain.go:562 p3Chain/core/eles.(*BlockChain).StaleCheck [Block Chain] StaleCheck 被调用
+
+[2025-08-12 22:40:51] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c, msgcode: 2
+
+[2025-08-12 22:40:51] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 506dc6bc49e7a412d297647ae42b1e704fbcbceec1d3a7b7cf3d0c3069ebe9836517120cb75f0c1969518cb7b941d543ec41f1c2aebe029b274a62d0293b2d15, msgcode: 2
+
+[2025-08-12 22:40:51] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 0079a018b4df98f4e533379d6aba592e8ac2ae889faec481581cf671f5948bd8670e1a52e0ecf52f2f6835032811c7ea3cd09687cd32fd5da98380f3b897cdb2, msgcode: 2
+
+[2025-08-12 22:40:51] [info] roundHandler.go:287 p3Chain/core/consensus.(*roundHandler).SendPrepareMsg [TPBFT Consensus] Lower Channel: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has broadcast prepareMsg within roundID (d45daa221a906dbcb8f24485f3dbc72cc62d7fa1d652f688e32659b205ce3429)
+
+[2025-08-12 22:40:51] [info] roundHandler.go:161 p3Chain/core/consensus.(*roundHandler).Start [TPBFT Consensus] Lower Channel: roudHandler with round ID: d45daa221a906dbcb8f24485f3dbc72cc62d7fa1d652f688e32659b205ce3429 starts to running!
+
+[2025-08-12 22:40:52] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:52] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (0079a018b4df98f4e533379d6aba592e8ac2ae889faec481581cf671f5948bd8670e1a52e0ecf52f2f6835032811c7ea3cd09687cd32fd5da98380f3b897cdb2) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:40:52] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (506dc6bc49e7a412d297647ae42b1e704fbcbceec1d3a7b7cf3d0c3069ebe9836517120cb75f0c1969518cb7b941d543ec41f1c2aebe029b274a62d0293b2d15) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:40:52] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:52] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:52] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:52] [info] roundHandler.go:200 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the prepare phase consensus, validOrder:[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+
+[2025-08-12 22:40:52] [info] tpbt_common.go:277 p3Chain/core/consensus.(*Ctpbft).TidyTransactions [TPBFT Consensus] Ctpbft: Leader (e3d462e179b51d6ce449aa10a52d28e7f43c4c36) Tidy candidateBlock successfully, blockID:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357, txSum:32
+
+[2025-08-12 22:40:52] [info] peer.go:76 p3Chain/core/separator.(*peer).sendMsg Separator: Send msg to peer: 9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c, msgcode: 2
+
+[2025-08-12 22:40:52] [info] roundHandler.go:238 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the tidy phase consensus and has sent CommitMsg to the Leader (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)
+
+[2025-08-12 22:40:52] [info] roundHandler.go:170 p3Chain/core/consensus.(*roundHandler).Stop.func1 [TPBFT Consensus] Lower Channel: roudHandler with round ID: d45daa221a906dbcb8f24485f3dbc72cc62d7fa1d652f688e32659b205ce3429 stop!
+
+[2025-08-12 22:40:53] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-08-12 22:40:57] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)...  ---  local node currentHeight (4), remote node currentHeight (5)
+
+[2025-08-12 22:40:57] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)... RemoteCurrentVersion (11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357) RemoteCurrentHeight (5)
+
+[2025-08-12 22:40:57] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) ...
+
+[2025-08-12 22:40:57] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-12 22:40:57] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) , NetID (net1)
+
+[2025-08-12 22:40:57] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) 的静态连接 
+
+[2025-08-12 22:40:57] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22
+
+[2025-08-12 22:40:57] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:57] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c), the number of BlockHashes is (5)
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (3), Number of blocks (1) waiting for synchronization
+
+[2025-08-12 22:40:57] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:57] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) from block (3) ...
+
+[2025-08-12 22:40:57] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:57] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357 , block Height:5 
+
+[2025-08-12 22:40:57] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357 , block Height:5 
+
+[2025-08-12 22:40:57] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (5), CurrentVersion (11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357)
+
+[2025-08-12 22:40:57] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c) has been completed!
+
+[2025-08-12 22:40:57] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:57] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:57] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-08-12 22:40:57] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-08-12 22:40:57] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+[2025-08-12 22:40:57] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive IntraWSUpdate message from leader, and updates to version 0x11ef04050b5b8627f3f71e9635771d69c6339628419fa9c693087d61e4d6b357
+
+[2025-08-12 22:40:59] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22建立静态链接, 节点IP:::1 , 端口号:20138
+

@@ -1,0 +1,24 @@
+[2025-08-12 22:51:02] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:07] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:12] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:17] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:22] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:27] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x55565a7c18897f9f416d118f5391aa27476a7ecc83a9a6c73d8bf93d965ae426, old version: 0x9e196d934f76755ffc3277fb80b6b472e5675646038b90df507c4a5907e9dfa9
+
+[2025-08-12 22:51:32] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x1e2d026bbab1328d82017d9d8554d4a1feaf2d477a3cb331fc37a64e85ddd5b2, old version: 0x55565a7c18897f9f416d118f5391aa27476a7ecc83a9a6c73d8bf93d965ae426
+
+[2025-08-12 22:51:37] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x1e2d026bbab1328d82017d9d8554d4a1feaf2d477a3cb331fc37a64e85ddd5b2, old version: 0x1e2d026bbab1328d82017d9d8554d4a1feaf2d477a3cb331fc37a64e85ddd5b2
+
+[2025-08-12 22:51:42] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x138e5d340abaeab14c11f3f26443a1688ba8e34957f200e402a15c4eb8335fe7, old version: 0x1e2d026bbab1328d82017d9d8554d4a1feaf2d477a3cb331fc37a64e85ddd5b2
+
+[2025-08-12 22:51:47] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xedd89e49900207f7fbd32dfc950d42a1a5179cd1ea0df6ab012c45145ec7c33e, old version: 0x138e5d340abaeab14c11f3f26443a1688ba8e34957f200e402a15c4eb8335fe7
+
+[2025-08-12 22:51:52] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xedd89e49900207f7fbd32dfc950d42a1a5179cd1ea0df6ab012c45145ec7c33e, old version: 0xedd89e49900207f7fbd32dfc950d42a1a5179cd1ea0df6ab012c45145ec7c33e
+
+[2025-08-12 22:51:57] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0xedd89e49900207f7fbd32dfc950d42a1a5179cd1ea0df6ab012c45145ec7c33e, old version: 0xedd89e49900207f7fbd32dfc950d42a1a5179cd1ea0df6ab012c45145ec7c33e
+

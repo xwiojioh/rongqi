@@ -1,0 +1,18 @@
+[2025-08-12 22:54:00] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (506dc6bc49e7a412d297647ae42b1e704fbcbceec1d3a7b7cf3d0c3069ebe9836517120cb75f0c1969518cb7b941d543ec41f1c2aebe029b274a62d0293b2d15) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:54:00] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) receive validated PrepareMsg from Node (0079a018b4df98f4e533379d6aba592e8ac2ae889faec481581cf671f5948bd8670e1a52e0ecf52f2f6835032811c7ea3cd09687cd32fd5da98380f3b897cdb2) and has added it into roundHandler.prepareMsgPool
+
+[2025-08-12 22:54:00] [info] roundHandler.go:200 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the prepare phase consensus, validOrder:[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+
+[2025-08-12 22:54:00] [info] tpbt_common.go:277 p3Chain/core/consensus.(*Ctpbft).TidyTransactions [TPBFT Consensus] Ctpbft: Leader (e3d462e179b51d6ce449aa10a52d28e7f43c4c36) Tidy candidateBlock successfully, blockID:01a57dca7240a8c2f06e576c929c032d3d3ed6a73eed05dfc30987d703485bd7, txSum:52
+
+[2025-08-12 22:54:00] [info] roundHandler.go:238 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has completed the tidy phase consensus and has sent CommitMsg to the Leader (9b305f13104350124836f2ac39cf1fc8b9ae8074b7e0195c8a7ce797be4de83d274c468acb8a3b57e560d6f6283eb8933132ed07043cd72140622380daaa530c)
+
+[2025-08-12 22:54:00] [info] roundHandler.go:170 p3Chain/core/consensus.(*roundHandler).Stop.func1 [TPBFT Consensus] Lower Channel: roudHandler with round ID: ff4dd8a985ea21aa626d3b18deab9765db70d107b620fed595a236f48d362369 stop!
+
+[2025-08-12 22:54:12] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:54:13] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+
+[2025-08-12 22:54:13] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (d8522be5468a9dad82c3bcfd90acd1ff5fa6a6ffc73c1f6dd432059dfc6abb7e928ede86e45baebc821217255f8ba5a9c04e4693a111b6ce46fc4b0947147e22) has receive transaction (count:1) from other consensus node (03adc558bd085e4d87c9e2d1501592ed421847c0) 
+

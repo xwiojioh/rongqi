@@ -116,7 +116,8 @@ services:
             - 8805/udp
         volumes:
             # - ./conf/basic_vpp_nrf_config.yaml:/openair-smf/etc/config.yaml
-            - /home/dmt/oai-cn5g-fed/component/oai-smf/etc/config_fromhub.yaml:/openair-smf/etc/config.yaml
+            # - /home/dmt/oai-cn5g-fed/component/oai-smf/etc/config_fromhub.yaml:/openair-smf/etc/config.yaml
+            - /home/dmt/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed/component/oai-smf/etc/config_fromhub.yaml:/openair-smf/etc/config.yaml
         environment:
             # - TZ=Europe/Paris
             - TZ=Asia/Shanghai

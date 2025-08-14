@@ -794,6 +794,12 @@ void print_initial_nas_msg(const as_nas_info_t *msg) {
             printf("\n        ");
         }
     }
+    for (uint32_t i = 0; i < msg->length; ++i) {
+        printf("%c ", msg->data[i]);
+        if ((i + 1) % 16 == 0) {  // print 16 byte each row
+            printf("\n        ");
+        }
+    }
     printf("\n");
 }
 
@@ -960,7 +966,7 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
     // 关闭套接字
     close(sock);
 
-
+    // log_time("接受did时间", "timelogs.txt");
     // 定位 ID 字段的起始位置
     const char *id_start = strstr(response, "\"Id\":\"");
     if (id_start != NULL) {
@@ -977,6 +983,7 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
         mm_msg->uplink_nas_transport.DID1.did_hello[id_length] = '\0';  // 确保字符串以 null 终止
         size += strlen(mm_msg->uplink_nas_transport.DID1.did_hello);
     }
+
     }
 
     // printf("mm_msg->uplink_nas_transport.DID1.did: %s\n", mm_msg);
@@ -985,8 +992,10 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
   // encode the message
   initialNasMsg->data = (Byte_t *)malloc(size * sizeof(Byte_t));
   int security_header_len = nas_protected_security_header_encode((char*)(initialNasMsg->data),&(nas_msg.header), size);
-
+  
+  log_time("编码开始时间", "timelogs.txt");
   initialNasMsg->length = security_header_len + mm_msg_encode(mm_msg, (uint8_t*)(initialNasMsg->data+security_header_len), size-security_header_len);
+  
 
   stream_cipher.context    = nas->security_container->integrity_context;
   stream_cipher.count      = nas->security.mm_counter++;
@@ -1040,6 +1049,7 @@ static void send_nas_uplink_data_req(instance_t instance, const as_nas_info_t *i
   ul_info_transfer_req_t *req = &NAS_UPLINK_DATA_REQ(msg);
   req->UEid = instance;
   req->nasMsg.data = (uint8_t *) initial_nas_msg->data;
+  log_time("编码结束时间", "timelogs.txt");
   req->nasMsg.length = initial_nas_msg->length;
   itti_send_msg_to_task(TASK_RRC_NRUE, instance, msg);
 }
@@ -1278,7 +1288,7 @@ void *nas_nrue(void *args_p)
           // 打印当前时间
           char buffer[80];
           strftime(buffer, sizeof(buffer), "%Y-%m-%d %H:%M:%S", timeinfo1);
-          printf("UE启动时间: %s.%06ld\n", buffer, tv1.tv_usec);
+          printf("UE发送DID时间: %s.%06ld\n", buffer, tv1.tv_usec);
 
           //  =================================================================
 

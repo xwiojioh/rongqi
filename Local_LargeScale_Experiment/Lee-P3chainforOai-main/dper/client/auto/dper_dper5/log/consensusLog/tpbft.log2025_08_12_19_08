@@ -1,0 +1,4 @@
+[2025-08-12 19:08:54] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (b86ee87f1db34c7f9301364aa16da1ebaa05361932a07c1354e8c9efe6039c809e050737030831fa7497b15c6b497aadc9d0e25dde5a2a6ea491cb7be35e1737) has receive IntraWSUpdate message from leader, and updates to version 0xb3bfaa27e896bf98c03df7e71de419131a55ad9cdda92b9d5c928c8e953cfa6d
+
+[2025-08-12 19:08:59] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (b86ee87f1db34c7f9301364aa16da1ebaa05361932a07c1354e8c9efe6039c809e050737030831fa7497b15c6b497aadc9d0e25dde5a2a6ea491cb7be35e1737) has receive IntraWSUpdate message from leader, and updates to version 0xc614490c2ebe7899db6e44f485bd32a14a18d35026c3a8ebbbc3083dc0f7ccfd
+
