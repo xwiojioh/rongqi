@@ -1,0 +1,2 @@
+[2025-08-25 23:49:26] [info] consensusPromoter.go:541 p3Chain/core/consensus.(*ConsensusPromoter).PublishTransactions [TPBFT Consensus] Current Consensus Node (dd4a02d705ccef746db52ceb7e404ba78f895e6edfe1a492b456542ca6cf13e009cfd50128ce57e26361cbc40ac7546be7a4502b1111394799c71bf2eb9f6535) has published new transactions (count:1) and broadcast within lower group (net1)!
+

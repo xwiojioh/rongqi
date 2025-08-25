@@ -1,0 +1,16 @@
+[2025-08-24 11:46:00] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:05] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:10] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:15] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:20] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:24] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn dd4a02d705ccef74 [::1]:38922 failed checkpoint posthandshake: Connected to self
+[2025-08-24 11:46:24] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn dd4a02d705ccef74 [::1]:20134 failed checkpoint posthandshake: Connected to self
+[2025-08-24 11:46:25] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:30] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:35] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:40] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:45] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:50] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:55] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 11:46:55] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn dd4a02d705ccef74 [::1]:33834 failed checkpoint posthandshake: Connected to self
+[2025-08-24 11:46:55] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn dd4a02d705ccef74 [::1]:20134 failed checkpoint posthandshake: Connected to self

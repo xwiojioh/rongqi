@@ -1,2 +1,0 @@
-[2025-08-12 22:32:51] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn b86ee87f1db34c7f [::1]:38332 failed checkpoint posthandshake: Connected to self
-[2025-08-12 22:32:51] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn b86ee87f1db34c7f [::1]:20135 failed checkpoint posthandshake: Connected to self

@@ -7,11 +7,12 @@ import subprocess
 
 
 # 基本路径设置
-base_path_ue = '/home/dmt/multiple_UEs/'
-base_path_p3Chain = '/home/dmt/Lee-P3chainforOai-main/dper/client/auto/dper_dper4'
+base_path_ue = '/home/dmt/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs'
+base_path_p3Chain = '/home/dmt/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/auto/dper_dper4'
+
 
 #当前ue的数量
-count = 5
+count = 1
 
 # # 正则表达式用于匹配时间
 # time_pattern_ue1 = r'UE启动的时间: (\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6})'

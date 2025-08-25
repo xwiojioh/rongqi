@@ -1,0 +1,79 @@
+[2025-08-25 21:12:54] [info] p3Chain.go:18 main.main [Dper] Dper Client running in PID: 13568  PPID: 13564 
+
+[2025-08-25 21:12:54] [info] orderServiceServer.go:169 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter listen on 0.0.0.0:30300
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56390)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 2 [116 103 98 103 164 222 154 206 35 118 60 120 87 246 225 5 227 93 120 179 78 236 110 98 40 115 213 208 174 206 167 253 159 44 42 55 198 208 186 97 5 10 201 237 182 77 216 7 119 197 34 190 71 113 29 59 141 185 217 159 238 114 240 153]}) from Dper(127.0.0.1:56390)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56396)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 2 [164 201 178 183 197 214 13 47 109 91 7 0 48 103 76 235 50 150 87 85 12 166 153 188 22 102 103 61 14 56 205 58 26 37 89 255 82 132 155 171 184 133 110 226 202 13 12 226 32 58 161 177 232 94 59 11 121 37 74 80 236 43 203 250]}) from Dper(127.0.0.1:56396)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56404)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 3 [97 123 142 139 48 111 140 1 61 66 9 145 103 246 247 106 197 243 230 26 171 144 74 68 135 253 240 193 77 190 171 86 215 14 73 173 58 32 62 180 33 195 5 33 18 2 254 166 78 22 173 105 227 40 141 189 219 237 237 190 197 145 0 158]}) from Dper(127.0.0.1:56404)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56412)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 3 [221 74 2 215 5 204 239 116 109 181 44 235 126 64 75 167 143 137 94 110 223 225 164 146 180 86 84 44 166 207 19 224 9 207 213 1 40 206 87 226 99 97 203 196 10 199 84 107 231 164 80 43 17 17 57 71 153 199 27 242 235 159 101 53]}) from Dper(127.0.0.1:56412)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56422)
+
+[2025-08-25 21:12:55] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 3 [191 206 228 219 155 32 30 132 232 108 127 55 231 151 216 157 196 87 172 204 155 88 4 92 0 104 30 77 126 12 192 66 115 111 176 232 35 99 195 10 217 51 59 127 144 142 154 205 120 34 119 234 254 28 65 41 160 20 51 26 83 239 155 106]}) from Dper(127.0.0.1:56422)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56426)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 3 [126 177 60 181 132 153 52 101 66 221 174 27 173 145 117 183 207 62 227 109 147 99 131 15 76 79 95 199 37 80 234 161 149 172 93 2 84 218 76 146 52 27 147 10 40 11 29 33 210 184 138 116 13 28 182 30 145 23 170 123 113 122 160 115]}) from Dper(127.0.0.1:56426)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56438)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net0 3 [150 8 46 208 1 54 197 182 26 27 178 137 27 168 92 92 165 94 74 138 122 252 188 133 253 34 96 187 60 172 233 225 40 155 93 153 81 75 234 167 47 188 64 132 106 235 11 52 228 243 147 86 215 244 92 249 230 202 180 28 179 30 112 62]}) from Dper(127.0.0.1:56438)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:185 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has connect with Dper(127.0.0.1:56452)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 3 [150 8 46 208 1 54 197 182 26 27 178 137 27 168 92 92 165 94 74 138 122 252 188 133 253 34 96 187 60 172 233 225 40 155 93 153 81 75 234 167 47 188 64 132 106 235 11 52 228 243 147 86 215 244 92 249 230 202 180 28 179 30 112 62]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 3 [126 177 60 181 132 153 52 101 66 221 174 27 173 145 117 183 207 62 227 109 147 99 131 15 76 79 95 199 37 80 234 161 149 172 93 2 84 218 76 146 52 27 147 10 40 11 29 33 210 184 138 116 13 28 182 30 145 23 170 123 113 122 160 115]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 3 [191 206 228 219 155 32 30 132 232 108 127 55 231 151 216 157 196 87 172 204 155 88 4 92 0 104 30 77 126 12 192 66 115 111 176 232 35 99 195 10 217 51 59 127 144 142 154 205 120 34 119 234 254 28 65 41 160 20 51 26 83 239 155 106]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 2 [116 103 98 103 164 222 154 206 35 118 60 120 87 246 225 5 227 93 120 179 78 236 110 98 40 115 213 208 174 206 167 253 159 44 42 55 198 208 186 97 5 10 201 237 182 77 216 7 119 197 34 190 71 113 29 59 141 185 217 159 238 114 240 153]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net0 3 [97 123 142 139 48 111 140 1 61 66 9 145 103 246 247 106 197 243 230 26 171 144 74 68 135 253 240 193 77 190 171 86 215 14 73 173 58 32 62 180 33 195 5 33 18 2 254 166 78 22 173 105 227 40 141 189 219 237 237 190 197 145 0 158]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 3 [221 74 2 215 5 204 239 116 109 181 44 235 126 64 75 167 143 137 94 110 223 225 164 146 180 86 84 44 166 207 19 224 9 207 213 1 40 206 87 226 99 97 203 196 10 199 84 107 231 164 80 43 17 17 57 71 153 199 27 242 235 159 101 53]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:232 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has receive StateSelf Msg({net1 3 [245 38 232 131 207 169 225 183 159 250 173 17 133 39 154 240 93 178 90 57 197 47 194 141 155 149 176 220 183 156 130 230 171 189 111 174 104 195 167 237 190 160 244 119 140 180 33 179 102 238 77 95 164 161 173 235 52 9 187 107 79 63 170 38]}) from Dper(127.0.0.1:56452)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 3 [245 38 232 131 207 169 225 183 159 250 173 17 133 39 154 240 93 178 90 57 197 47 194 141 155 149 176 220 183 156 130 230 171 189 111 174 104 195 167 237 190 160 244 119 140 180 33 179 102 238 77 95 164 161 173 235 52 9 187 107 79 63 170 38]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:195 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(0.0.0.0:30300) has receive (8) stateSelf Msg
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:241 p3Chain/dper.handleConnection [Dper Init] Network Init, Booter(127.0.0.1:30300) has add Node({net1 2 [164 201 178 183 197 214 13 47 109 91 7 0 48 103 76 235 50 150 87 85 12 166 153 188 22 102 103 61 14 56 205 58 26 37 89 255 82 132 155 171 184 133 110 226 202 13 12 226 32 58 161 177 232 94 59 11 121 37 74 80 236 43 203 250]}) into viewNet
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56390)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56396)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56404)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56412)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56422)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56426)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56438)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:208 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(127.0.0.1:30300) has Send ViewNet to (127.0.0.1:56452)
+
+[2025-08-25 21:12:56] [info] orderServiceServer.go:211 p3Chain/dper.BooterNetWorkInit [Dper Init] Network Init, Booter(0.0.0.0:30300) has finish Network Init
+
+[2025-08-25 21:12:56] [info] server.go:322 p3Chain/p2p/server.(*Server).Start P2P: Prepare for Starting Server...
+
+[2025-08-25 21:12:56] [info] server.go:567 p3Chain/p2p/server.(*Server).listenLoop Listening on:[::]:20130
+[2025-08-25 21:12:56] [info] whisper.go:177 p3Chain/p2p/whisper.(*Whisper).Start P2P: Whisper started
+
+[2025-08-25 21:12:57] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn ba94cd081b9dc9d8 [::1]:44180 failed checkpoint posthandshake: Connected to self
+[2025-08-25 21:12:57] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn ba94cd081b9dc9d8 [::1]:20130 failed checkpoint posthandshake: Connected to self

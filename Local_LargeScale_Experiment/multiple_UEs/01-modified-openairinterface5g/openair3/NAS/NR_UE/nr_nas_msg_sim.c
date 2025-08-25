@@ -935,7 +935,7 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
 
 
     // 接收并显示服务器响应
-    char response[400];
+    char response[400-256+4000];
     memset(response, 0, sizeof(response));
     if (recv(sock, response, sizeof(response) - 1, 0) < 0) {
         perror("recv failed");

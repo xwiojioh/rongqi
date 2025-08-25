@@ -1,0 +1,6 @@
+[2025-08-25 21:59:50] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (a4c9b2b7c5d60d2f6d5b070030674ceb329657550ca699bc1666673d0e38cd3a1a2559ff52849babb8856ee2ca0d0ce2203aa1b1e85e3b0b79254a50ec2bcbfa) has receive transaction (count:1) from other consensus node (9f649ac8ff38de623e0439bcb158de7f3c788109) 
+
+[2025-08-25 21:59:53] [info] roundHandler.go:161 p3Chain/core/consensus.(*roundHandler).Start [TPBFT Consensus] Lower Channel: roudHandler with round ID: 4f0041bbd4cf13bb276d9ae5aa8b8fe366d4734983e6dd555f2bbf527eb6187c starts to running!
+
+[2025-08-25 21:59:58] [info] roundHandler.go:170 p3Chain/core/consensus.(*roundHandler).Stop.func1 [TPBFT Consensus] Lower Channel: roudHandler with round ID: 4f0041bbd4cf13bb276d9ae5aa8b8fe366d4734983e6dd555f2bbf527eb6187c stop!
+

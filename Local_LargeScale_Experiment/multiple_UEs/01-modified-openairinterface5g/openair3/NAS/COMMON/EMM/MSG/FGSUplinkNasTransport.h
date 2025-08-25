@@ -47,7 +47,7 @@
  * Direction: UE to network
  */
 typedef struct DID_tag{
-    char   did_hello[200];
+    char   did_hello[1000];
 }DID;
 typedef struct PayloadContainerType_tag{
     uint8_t  iei:4;

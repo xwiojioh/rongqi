@@ -1,0 +1,24 @@
+[2025-08-24 15:04:00] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:03] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn a4c9b2b7c5d60d2f [::1]:53622 failed checkpoint posthandshake: Connected to self
+[2025-08-24 15:04:03] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn a4c9b2b7c5d60d2f [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-08-24 15:04:05] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:10] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:15] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:20] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:25] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:30] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:30] [warning] blockChain.go:379 p3Chain/core/eles.(*BlockChain).CommitBlock Current NodeID:a4c9b2b7c5d60d2f6d5b070030674ceb329657550ca699bc1666673d0e38cd3a1a2559ff52849babb8856ee2ca0d0ce2203aa1b1e85e3b0b79254a50ec2bcbfa commit Block into LevelDB
+
+[2025-08-24 15:04:31] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (2) and currentHeight (1)
+
+[2025-08-24 15:04:32] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (2) and currentHeight (1)
+
+[2025-08-24 15:04:32] [warning] synchronization.go:240 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization: The number (30) of blocks requested by the remote node, and the actual number of blocks returned is (2) and currentHeight (1)
+
+[2025-08-24 15:04:35] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn a4c9b2b7c5d60d2f [::1]:58990 failed checkpoint posthandshake: Connected to self
+[2025-08-24 15:04:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn a4c9b2b7c5d60d2f [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-08-24 15:04:40] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:45] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:50] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-08-24 15:04:55] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
