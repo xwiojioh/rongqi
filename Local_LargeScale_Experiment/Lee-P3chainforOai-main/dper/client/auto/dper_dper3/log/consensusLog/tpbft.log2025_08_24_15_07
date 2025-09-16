@@ -1,6 +1,0 @@
-[2025-08-24 15:07:14] [warning] consensusPromoter.go:215 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus failed: Fail to update intra-shard world state, err:world state height is larger
-
-[2025-08-24 15:07:14] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (617b8e8b306f8c013d42099167f6f76ac5f3e61aab904a4487fdf0c14dbeab56d70e49ad3a203eb421c305211202fea64e16ad69e3288dbddbededbec591009e) has receive IntraWSUpdate message from leader, and updates to version 0x06391659576cc6c58ba44edf0055b38b9f6cdfbfd0a7bf1fb131990dc30f3232
-
-[2025-08-24 15:07:19] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (617b8e8b306f8c013d42099167f6f76ac5f3e61aab904a4487fdf0c14dbeab56d70e49ad3a203eb421c305211202fea64e16ad69e3288dbddbededbec591009e) has receive IntraWSUpdate message from leader, and updates to version 0x06391659576cc6c58ba44edf0055b38b9f6cdfbfd0a7bf1fb131990dc30f3232
-

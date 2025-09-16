@@ -1,2 +1,0 @@
-[2025-08-24 15:13:57] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (f526e883cfa9e1b79ffaad1185279af05db25a39c52fc28d9b95b0dcb79c82e6abbd6fae68c3a7edbea0f4778cb421b366ee4d5fa4a1adeb3409bb6b4f3faa26) has receive transaction (count:1) from other consensus node (9f649ac8ff38de623e0439bcb158de7f3c788109) 
-

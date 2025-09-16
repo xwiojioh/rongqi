@@ -13,7 +13,7 @@ count = 5
 
 # 正则表达式用于匹配时间
 time_pattern_ue = r'UE启动的时间: (\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6})'
-time_pattern_p3Chain = r'(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6})'
+time_pattern_p3Chain = r'(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{6,9})'
 
 
 # 存储时间的列表

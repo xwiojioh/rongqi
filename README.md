@@ -255,6 +255,33 @@ sudo make install
 asn1c -v
 ```
 
+## 9. Ping and Curl test
+
+```
+#ping towards spgwu/upf
+ping -I oaitun_ue1 12.1.1.1
+#ping towards google dns
+ping -I oaitun_ue1 8.8.8.8
+```
+
+
+
+```
+curl --interface oaitun_ue1 \
+--location 'http://172.17.0.1:8080/hello' \
+--header 'Content-Type: application/json' \
+--data '{
+"IMSI" : "208950000000031"
+}'
+
+## You have to check the '12.1.1.2' address in oai-smf logs
+curl --interface 12.1.1.2 \
+  --location 'http://172.17.0.1:8080/hello' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "IMSI" : "208950000000031"
+  }'
+```
 
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
@@ -390,6 +417,10 @@ python3 ueransim_start_withoutDID_withoutbash.py
 ```
 
 - And you can catch the overload of the system, and see the U-DID registrated in p3-Chain.
+
+
+
+
 
 
 # Multiple UE with U-DID through openairinterface5g ERA
@@ -630,13 +661,15 @@ sudo docker build --target oai-smf --tag bc-smf:v1.5.5 \
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/oai-cn5g-fed/docker-compose/
 
 python3 core-network.py --type start-basic
+#or use "docker-compose -f docker-compose-basic-nrf.yaml up -d"
 ```
+
 - WARM: Must shut down all the VPN instrument.
 
 ## 3. Activate the P3-Chain
 - If you want to change the partitions and blockchain node counts:
 ```
-cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/conf/auto/
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Lee-P3chainforOai-main/dper/client/auto/
 
 ## stop use ./stopAll.sh
 ./startAll.sh
@@ -644,7 +677,8 @@ cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Le
 cd ..
 
 cd register/
-python3 core-network.py --type start-basic
+go run register_account.go
+#If an error occurs, Change go. 1.23.0 to go 1.23 in the go.mod file.
 ```
 - warning: conf/ auto/ register/ suggest to open in defferent terminal
 
@@ -681,9 +715,11 @@ sudo uhd_images_downloader
 ```
 - build oai dependencies
 ```
-cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/01-modified-openairinterface5g_withDID/cmake_targets
+cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/01-modified-openairinterface5g/cmake_targets
 
 ./build_oai -I
+#If an error occurs, sudo nano /etc/apt/sources.list，then Take all of them http://mirrors.aliyun.com/ubuntu/ change to http://mirrors.aliyun.com/ubuntu/.
+#Meanwhile, annotate deb cdrom://Ubuntu  20.04.6 LTS _Focal Fossa_ - Release amd64 (20230316) focal main restricted.
 
 # nrscope dependencies
 sudo apt install -y libforms-dev libforms-bin
@@ -707,6 +743,8 @@ count = 100
 - operate the UE_copy_build_withDID.py
 ```
 python3 UE_copy_build_withDID.py
+#If an error occurs, change base-directory='/home/dmt/multi_uEs' to multi_uEs in the current path, such as /home/yzl/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
+#Then, change src_directory = os.path.join(base_directory, '01-modified-openairinterface5g-onlyapp-try' to src_directory = os.path.join(base_directory, '01-modified-openairinterface5g')
 
 ### if use SSH, can try nuhup
 ### for example
@@ -747,13 +785,14 @@ tail -f nohup.out
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local/
 
-vim Changeport.py
+vim ChangePort.py
 
 ### change the count
 num_versions = 5
 ###
 
 python3 ChangePort.py
+#If an error occurs, Modify the path of main.go in ChangePort.py.
 
 or nohup python3 ChangePort.py
 tail -f nohup.logs
@@ -769,7 +808,7 @@ count = 5 # change the count
 ###
 
 python3 startdidserver_withoutbash.py
-
+#If an error occurs, change the base_directory.
 
 ```
 ## 7. Activate UE with U-DID system
@@ -777,9 +816,10 @@ python3 startdidserver_withoutbash.py
 ```
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs
 
-pip install psutil
+pip install psutil 
 pip install pandas
 ## If your server did not have these module
+#If an error occurs, Use the command  "sudo apt install python3-pip"  to install the pip tool for Python 3 first
 
 python3 multiple_UE_start_withDID_withoutbash.py
 
@@ -815,7 +855,7 @@ sudo ./nr-uesoftmodem -r 106 --numerology 1 --band 78 -C 3619200000 --ue-fo-comp
 - After waiting for the initial waiting time to arrive.
 ```
 (new terminal)
-docker logs --since 10min oai-smf
+docker logs --since 10m oai-smf
 ### to checkout if the UE finish the PDU session establishment.
 ```
 - If all the UE finished PDU seesion establishment, you can shut down the UE terminal and grep the time cost.
@@ -830,5 +870,29 @@ python3 timegrep_withDID.py
 
 ```
 
+## 9. Ping and Curl test
+
+```bash
+docker exec oai-ext-dn
+ping -c 2 12.2.1.101
+
+```
+
+```bash
+docker exec -it ueransim /bin/bash
+
+iperf3 -c 192.168.73.135 -B 12.2.1.2
+## You have to check the '12.1.1.2' address in oai-smf logs
+curl --interface 12.1.1.2 \
+  --location 'http://172.17.0.1:8080/hello' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "IMSI" : "208950000000031"
+  }'
+
+curl --interface 12.1.1.2 \
+--location 'http://172.17.0.1:8004/dper/setdid' \
+--form 'DID="DID:IMSI:sp2985cc402b8ae63f4b95e2e9ff18636b1d61c43c80b4cce93582cb7ec54b2f89a5f11301d4e347a982f0a072949737f718db90308af40e418db2427c1acd08"'
+```
 
 

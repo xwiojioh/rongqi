@@ -1565,15 +1565,22 @@ func SetDID(ds *api.DperService) func(*gin.Context) {
 				currentTime_DIDsucceed := time.Now()
 				fmt.Println("Current DIDsucceed Time:", currentTime_DIDsucceed)
 
+				duration := currentTime_DIDsucceed.Sub(currentTime_DIDreceive)
+
 				// print time to timelogs.txt
-				file, err := os.OpenFile("timelogs.txt", os.O_TRUNC|os.O_CREATE|os.O_WRONLY, 0644)
+				file, err := os.OpenFile("timelogs.txt", os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0644)
 				if err != nil {
 					fmt.Println("Error opening file:", err)
 					return
 				}
 				defer file.Close()
 
-				_, err = file.WriteString(currentTime_DIDsucceed.Format("2006-01-02 15:04:05.000000000") + "\n")
+				// _, err = file.WriteString(currentTime_DIDsucceed.Format("2006-01-02 15:04:05.000000000") + "\n")
+				// if err != nil {
+				// 	fmt.Println("Error writing to file:", err)
+				// 	return
+				// }
+				_, err = file.WriteString(fmt.Sprintf("%d\n", duration.Milliseconds()))
 				if err != nil {
 					fmt.Println("Error writing to file:", err)
 					return

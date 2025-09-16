@@ -1,5 +1,5 @@
 {
-"BooterKeyAddress": "58871750c7b2b0ef9d3f759a4eddd1b82f52c53e",
+"BooterKeyAddress": "f83e09c49265db58a4b5e3112f0092378635b7ca",
 "BootstrapNodesFilePath": "./booters/booter.txt",
 "CentralConfigMode": true,
 "GroupCount": 2,

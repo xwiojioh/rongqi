@@ -1,0 +1,2 @@
+[2025-09-16 10:40:32] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 517f52dce844e16e [::1]:36890 failed checkpoint posthandshake: Connected to self
+[2025-09-16 10:40:32] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 517f52dce844e16e [::1]:20133 failed checkpoint posthandshake: Connected to self

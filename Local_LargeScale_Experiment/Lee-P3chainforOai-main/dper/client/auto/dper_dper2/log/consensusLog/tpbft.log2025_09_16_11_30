@@ -1,0 +1,54 @@
+[2025-09-16 11:30:03] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:08] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:13] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:18] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:23] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:28] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:33] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:38] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:43] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:48] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:53] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-09-16 11:30:53] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+
+[2025-09-16 11:30:56] [info] tpbt_common.go:618 p3Chain/core/consensus.(*Ctpbft).NewRound [TPBFT Consensus] Ctpbft: The Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) of group (net1) broadcast PrePrepareMsg successfully, New RoundHandler has been created (roundID:f66f901c99e09074932d6bb2e283a7adbeae6d6fb879155bb6c31bb17dc0612c), Start a new round of consensus!
+
+[2025-09-16 11:30:56] [info] roundHandler.go:161 p3Chain/core/consensus.(*roundHandler).Start [TPBFT Consensus] Lower Channel: roudHandler with round ID: f66f901c99e09074932d6bb2e283a7adbeae6d6fb879155bb6c31bb17dc0612c starts to running!
+
+[2025-09-16 11:30:57] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive validated PrepareMsg from Node (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) and has added it into roundHandler.prepareMsgPool
+
+[2025-09-16 11:30:57] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive validated PrepareMsg from Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) and has added it into roundHandler.prepareMsgPool
+
+[2025-09-16 11:30:57] [info] roundHandler.go:113 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive validated PrepareMsg from Node (a56b314d0b6bbab1e3c43e97469c6831ceb74cefcf94bfa0684f8cbe2bf57b51c58b57ec5822831bd7cd78624d5a21ad986af14ee29f8d4b4122038d02815626) and has added it into roundHandler.prepareMsgPool
+
+[2025-09-16 11:30:57] [info] roundHandler.go:200 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) has completed the prepare phase consensus, validOrder:[1]
+
+[2025-09-16 11:30:57] [info] tpbt_common.go:277 p3Chain/core/consensus.(*Ctpbft).TidyTransactions [TPBFT Consensus] Ctpbft: Leader (90f25e592d7eaa9fa9f43e3a7a23f31bee3d3156) Tidy candidateBlock successfully, blockID:5384fb24dfcca44fcdecc68047a27cd155cc850a6fc93b62ed63a5af87b5dccc, txSum:1
+
+[2025-09-16 11:30:57] [info] roundHandler.go:238 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Node (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) has completed the tidy phase consensus and has sent CommitMsg to the Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9)
+
+[2025-09-16 11:30:57] [info] roundHandler.go:134 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive CommitMsg from Node (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) and has added it into roundHandler.commitMsgPool
+
+[2025-09-16 11:30:57] [info] roundHandler.go:134 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive CommitMsg from Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) and has added it into roundHandler.commitMsgPool
+
+[2025-09-16 11:30:57] [info] tpbt_common.go:364 p3Chain/core/consensus.(*Ctpbft).SubmitBlock [TPBFT Consensus] Ctpbft: Block: 5384fb24dfcca44fcdecc68047a27cd155cc850a6fc93b62ed63a5af87b5dccc is submitted upto UpperChannel, Version: 8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, Nonce: 0, txSum: 1
+
+[2025-09-16 11:30:57] [info] roundHandler.go:170 p3Chain/core/consensus.(*roundHandler).Stop.func1 [TPBFT Consensus] Lower Channel: roudHandler with round ID: f66f901c99e09074932d6bb2e283a7adbeae6d6fb879155bb6c31bb17dc0612c stop!
+
+[2025-09-16 11:30:57] [info] roundHandler.go:260 p3Chain/core/consensus.(*roundHandler).Do [TPBFT Consensus] Lower Channel: Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) has completed the commit phase consensus, Complete LowerChannel consensus
+
+[2025-09-16 11:30:57] [info] roundHandler.go:134 p3Chain/core/consensus.(*roundHandler).processMsg [TPBFT Consensus] Lower Consensus: Leader (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9) receive CommitMsg from Node (a56b314d0b6bbab1e3c43e97469c6831ceb74cefcf94bfa0684f8cbe2bf57b51c58b57ec5822831bd7cd78624d5a21ad986af14ee29f8d4b4122038d02815626) and has added it into roundHandler.commitMsgPool
+
+[2025-09-16 11:30:58] [info] consensusPromoter.go:421 p3Chain/core/consensus.(*ConsensusPromoter).updateIntraWorldState [TPBFT Consensus] Consensus Promoter: leader launch an intra-shard world state update to version 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75, old version: 0x8f4267210418a11a5148f9528950fdd27376a6d3b361f7ed594a3cdfd66d5d75
+

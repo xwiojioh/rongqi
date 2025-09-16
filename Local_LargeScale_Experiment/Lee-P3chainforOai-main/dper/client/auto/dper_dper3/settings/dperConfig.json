@@ -4,7 +4,7 @@
 "BootstrapNodesFilePath": "./booters/booter.txt",
 "CentralConfigMode": true,
 "ContractEngine": "DEMO_PIPE_CONTRACT_NAME",
-"DperKeyAddress": "71fd280d28364bfdf1a7b16d98c62f796789d99d",
+"DperKeyAddress": "9bd0ee3183da5f3725d66427f4cde11c9e827652",
 "DperPrivateKey": "",
 "DperRole": "Follower",
 "GroupCount": 2,

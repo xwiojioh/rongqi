@@ -1,0 +1,7 @@
+[2025-09-16 10:39:56] [info] p3Chain.go:18 main.main [Dper] Dper Client running in PID: 18165  PPID: 17491 
+
+[2025-09-16 10:39:57] [info] server.go:322 p3Chain/p2p/server.(*Server).Start P2P: Prepare for Starting Server...
+
+[2025-09-16 10:39:58] [info] whisper.go:177 p3Chain/p2p/whisper.(*Whisper).Start P2P: Whisper started
+
+[2025-09-16 10:39:58] [info] server.go:567 p3Chain/p2p/server.(*Server).listenLoop Listening on:[::]:20130
