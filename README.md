@@ -7,39 +7,39 @@ This project implements an OAI (OpenAirInterface) based Unique Decentralized Ide
 
 ```
 U-DID-Infocom2026-990218/
-├── Local_LargeScale_Experiment/          # Main experiment environment
-│   ├── P3chainforOai-main/               # P3-Chain blockchain implementation
-│   │   ├── dper/                         # Distributed processing and RPC services
-│   │   │   ├── client/                   # Client binaries and executables
-│   │   │   ├── configer/                 # Configuration management
-│   │   │   ├── rpc/                      # RPC service implementation
-│   │   │   └── transactionCheck/         # Transaction validation and pooling
-│   │   └── README.md
-│   ├── UERANSIM_withDID/                 # UE and gNB simulator with DID support
-│   │   ├── config/                       # Configuration files for different setups
-│   │   ├── src/                          # Source code for UE and gNB simulation
-│   │   ├── tools/                        # ASN.1 definitions and tools
-│   │   └── validate_did_code.py          # DID validation script
-│   ├── UERANSIM_withoutDID/              # UE and gNB simulator without DID (baseline)
-│   │   ├── config/                       # Configuration files
-│   │   ├── src/                          # Source code for simulation
-│   │   └── tools/                        # ASN.1 definitions and tools
-│   ├── multiple_UEs/                     # Multiple UE experiment setup
-│   │   ├── openairinterface5g/           # OAI 5G implementation with DID
-│   │   ├── openairinterface5g_withoutDID/ # OAI 5G baseline implementation
-│   │   ├── didserver_local/              # Local DID server instances (ports 8080-8180)
-│   │   ├── compiled_binaries_withDID/    # Pre-compiled UE binaries with DID
-│   │   ├── compiled_binaries_withoutDID/ # Pre-compiled UE binaries without DID
-│   │   ├── tps_test_client-main/         # TPS testing and performance monitoring
-│   │   ├── multiple_UE_*.py              # Scripts for managing multiple UE instances
-│   │   ├── timegrep_*.py                 # Time measurement and log analysis scripts
-│   │   └── monitor_*.py                  # System monitoring scripts
-│   └── oai-cn5g-fed/                     # OAI 5G Core Network Federation
-│       ├── component/                    # Core network function components (AMF, SMF, etc.)
-│       ├── docker-compose/               # Docker deployment configurations
-│       ├── ci-scripts/                   # CI/CD and testing scripts
-│       └── docs/                         # Documentation for deployment scenarios
-└── README.md                             # This file
+������ Local_LargeScale_Experiment/          # Main experiment environment
+��   ������ P3chainforOai-main/               # P3-Chain blockchain implementation
+��   ��   ������ dper/                         # Distributed processing and RPC services
+��   ��   ��   ������ client/                   # Client binaries and executables
+��   ��   ��   ������ configer/                 # Configuration management
+��   ��   ��   ������ rpc/                      # RPC service implementation
+��   ��   ��   ������ transactionCheck/         # Transaction validation and pooling
+��   ��   ������ README.md
+��   ������ UERANSIM_withDID/                 # UE and gNB simulator with DID support
+��   ��   ������ config/                       # Configuration files for different setups
+��   ��   ������ src/                          # Source code for UE and gNB simulation
+��   ��   ������ tools/                        # ASN.1 definitions and tools
+��   ��   ������ validate_did_code.py          # DID validation script
+��   ������ UERANSIM_withoutDID/              # UE and gNB simulator without DID (baseline)
+��   ��   ������ config/                       # Configuration files
+��   ��   ������ src/                          # Source code for simulation
+��   ��   ������ tools/                        # ASN.1 definitions and tools
+��   ������ multiple_UEs/                     # Multiple UE experiment setup
+��   ��   ������ openairinterface5g/           # OAI 5G implementation with DID
+��   ��   ������ openairinterface5g_withoutDID/ # OAI 5G baseline implementation
+��   ��   ������ didserver_local/              # Local DID server instances (ports 8080-8180)
+��   ��   ������ compiled_binaries_withDID/    # Pre-compiled UE binaries with DID
+��   ��   ������ compiled_binaries_withoutDID/ # Pre-compiled UE binaries without DID
+��   ��   ������ tps_test_client-main/         # TPS testing and performance monitoring
+��   ��   ������ multiple_UE_*.py              # Scripts for managing multiple UE instances
+��   ��   ������ timegrep_*.py                 # Time measurement and log analysis scripts
+��   ��   ������ monitor_*.py                  # System monitoring scripts
+��   ������ oai-cn5g-fed/                     # OAI 5G Core Network Federation
+��       ������ component/                    # Core network function components (AMF, SMF, etc.)
+��       ������ docker-compose/               # Docker deployment configurations
+��       ������ ci-scripts/                   # CI/CD and testing scripts
+��       ������ docs/                         # Documentation for deployment scenarios
+������ README.md                             # This file
 ```
 
 ### Key Components
@@ -255,33 +255,7 @@ sudo make install
 asn1c -v
 ```
 
-## 9. Ping and Curl test
 
-```
-#ping towards spgwu/upf
-ping -I oaitun_ue1 12.1.1.1
-#ping towards google dns
-ping -I oaitun_ue1 8.8.8.8
-```
-
-
-
-```
-curl --interface oaitun_ue1 \
---location 'http://172.17.0.1:8080/hello' \
---header 'Content-Type: application/json' \
---data '{
-"IMSI" : "208950000000031"
-}'
-
-## You have to check the '12.1.1.2' address in oai-smf logs
-curl --interface 12.1.1.2 \
-  --location 'http://172.17.0.1:8080/hello' \
-  --header 'Content-Type: application/json' \
-  --data '{
-    "IMSI" : "208950000000031"
-  }'
-```
 
 ## 1. Build core network function: oai-amf and oai-smf
 - UlNasTransport.cpp in oai-cn5g-fed/component/oai-amf/src/nas/msgs/UlNasTransport.cpp
@@ -353,7 +327,7 @@ cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/Le
 cd ..
 
 cd register/
-python3 core-network.py --type start-basic
+go run register_account.go
 ```
 
 
@@ -419,7 +393,33 @@ python3 ueransim_start_withoutDID_withoutbash.py
 - And you can catch the overload of the system, and see the U-DID registrated in p3-Chain.
 
 
+## 9. Ping and Curl test
 
+```
+#ping towards spgwu/upf
+ping -I oaitun_ue1 12.1.1.1
+#ping towards google dns
+ping -I oaitun_ue1 8.8.8.8
+```
+
+
+
+```
+curl --interface oaitun_ue1 \
+--location 'http://172.17.0.1:8080/hello' \
+--header 'Content-Type: application/json' \
+--data '{
+"IMSI" : "208950000000031"
+}'
+
+## You have to check the '12.1.1.2' address in oai-smf logs
+curl --interface 12.1.1.2 \
+  --location 'http://172.17.0.1:8080/hello' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "IMSI" : "208950000000031"
+  }'
+```
 
 
 
@@ -718,7 +718,7 @@ sudo uhd_images_downloader
 cd ~/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/01-modified-openairinterface5g/cmake_targets
 
 ./build_oai -I
-#If an error occurs, sudo nano /etc/apt/sources.list，then Take all of them http://mirrors.aliyun.com/ubuntu/ change to http://mirrors.aliyun.com/ubuntu/.
+#If an error occurs, sudo nano /etc/apt/sources.list��then Take all of them http://mirrors.aliyun.com/ubuntu/ change to http://mirrors.aliyun.com/ubuntu/.
 #Meanwhile, annotate deb cdrom://Ubuntu  20.04.6 LTS _Focal Fossa_ - Release amd64 (20230316) focal main restricted.
 
 # nrscope dependencies

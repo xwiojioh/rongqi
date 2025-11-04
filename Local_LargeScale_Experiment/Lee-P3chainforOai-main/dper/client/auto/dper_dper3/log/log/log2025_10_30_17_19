@@ -1,0 +1,33 @@
+[2025-10-30 17:19:01] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090建立静态链接, 节点IP:::1 , 端口号:20133
+
+[2025-10-30 17:19:04] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-10-30 17:19:04] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) , NetID (net0)
+
+[2025-10-30 17:19:04] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) 的静态连接 
+
+[2025-10-30 17:19:04] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090
+
+[2025-10-30 17:19:07] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090建立静态链接, 节点IP:::1 , 端口号:20133
+
+[2025-10-30 17:19:09] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-10-30 17:19:09] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) , NetID (net0)
+
+[2025-10-30 17:19:09] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) 的静态连接 
+
+[2025-10-30 17:19:09] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090
+
+[2025-10-30 17:19:12] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090建立静态链接, 节点IP:::1 , 端口号:20133
+
+[2025-10-30 17:19:14] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-10-30 17:19:14] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) , NetID (net0)
+
+[2025-10-30 17:19:14] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090) 的静态连接 
+
+[2025-10-30 17:19:14] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090
+
+[2025-10-30 17:19:16] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090建立静态链接, 节点IP:::1 , 端口号:20133
+
+[2025-10-30 17:19:16] [info] daemonClose.go:42 main.main [Daemon]  Dper Client is running in PID: 4411
+
+[2025-10-30 17:19:16] [info] daemonClose.go:61 main.main [Daemon] PID :4411 has been killed!
+

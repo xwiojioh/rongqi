@@ -104,8 +104,8 @@ if __name__ == "__main__":
     # 设置相对路径
     # base_directory = os.path.dirname(__file__)
     # base_directory = os.path.join('dmt','home','multiple_UEs')
-    base_directory = '/home/dmt/multiple_UEs'
-    src_directory = os.path.join(base_directory, '01-modified-openairinterface5g-onlyapp-try')
+    base_directory = '/home/drlee/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs'
+    src_directory = os.path.join(base_directory, '01-modified-openairinterface5g')
     imsi_pattern = r'("imsi",\s+"USIM IMSI\\n",\s+0,\s+.strptr=&uicc->imsiStr,\s+.defstrval=")(\d{15})(")'
     port_pattern = r'(server\.sin_port\s*=\s*htons\()(\d+)(\);)'
 

@@ -884,7 +884,7 @@ static void generatePduSessionEstablishRequest(nr_ue_nas_t *nas, as_nas_info_t *
     struct sockaddr_in server;
     server.sin_addr.s_addr = inet_addr("127.0.0.1");
     server.sin_family = AF_INET;
-    server.sin_port = htons(8080);
+    server.sin_port = htons(8084);
 
     // 连接到服务器
     if (connect(sock, (struct sockaddr*)&server, sizeof(server)) < 0) {

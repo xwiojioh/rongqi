@@ -1,0 +1,250 @@
+[2025-10-29 18:41:01] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:01] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:03] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:03] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:03] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:03] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:03] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:06] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:06] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:08] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:08] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:08] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:08] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:08] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:08] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:08] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:11] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:11] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:13] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:13] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:13] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:13] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:13] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:13] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:13] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:16] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:16] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:18] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:18] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:18] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:18] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:18] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:18] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:18] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:21] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:21] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:21] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn c70d47061ea3b30f [::1]:60144 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:41:21] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn c70d47061ea3b30f [::1]:20138 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:41:23] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:23] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:23] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:23] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:23] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:23] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:23] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:26] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:26] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:28] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:28] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:28] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:28] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:28] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:28] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:28] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:30] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:30] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:30] [error] dial.go:216 p3Chain/p2p/server.(*dialTask).Do dial error: dial tcp [::1]:20130: connect: connection refused
+[2025-10-29 18:41:32] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:33] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:33] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:33] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:33] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:33] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:33] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:35] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:35] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:38] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:38] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:38] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:38] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:38] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:38] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:38] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:41] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:41] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:42] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:43] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:43] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:43] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:43] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:43] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:43] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:46] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:46] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:48] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:48] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:48] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:48] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:48] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:48] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:48] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:50] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:50] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:51] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn c70d47061ea3b30f [::1]:58242 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:41:51] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn c70d47061ea3b30f [::1]:20138 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:41:52] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:53] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (2) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:41:53] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) , NetID (net1)
+
+[2025-10-29 18:41:53] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) , NetID (upper)
+
+[2025-10-29 18:41:53] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3) 的静态连接 
+
+[2025-10-29 18:41:53] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) 的静态连接 
+
+[2025-10-29 18:41:53] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+
+[2025-10-29 18:41:55] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3建立静态链接, 节点IP:::1 , 端口号:20130
+
+[2025-10-29 18:41:55] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da
+
+[2025-10-29 18:41:58] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da建立静态链接, 节点IP:::1 , 端口号:20138
+
+[2025-10-29 18:41:58] [info] separator.go:120 p3Chain/core/separator.(*Separator).handlePeer.func1 与节点(517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090)断开separator handshake!
+
+[2025-10-29 18:41:58] [warning] synchronization.go:209 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization failed: Couldn't Read the next message from the remote peer (517f52dce844e16ef9a2a5f6af8504c2bd4d2837dbb940e87bdf5a8aaff67ff70fe63243df60ef1c79cba7aae060bb3a16743dd2442942399f6f1418470fa090), err:EOF
+
+[2025-10-29 18:41:58] [info] whisper.go:221 p3Chain/p2p/whisper.(*Whisper).handlePeer.func1 与节点 (3531376635326463653834346531366566396132613566366166383530346332626434643238333764626239343065383762646635613861616666363766663730666536333234336466363065663163373963626137616165303630626233613136373433646432343432393432333939663666313431383437306661303930) 断开 whisper handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [warning] peer.go:207 p3Chain/p2p/server.(*Peer).pingLoop heart beate, ping协程退出
+
+[2025-10-29 18:41:58] [info] server.go:700 p3Chain/p2p/server.(*Server).runPeer Remove Protocal peer (NodeID:3531376635326463653834346531366566396132613566366166383530346332626434643238333764626239343065383762646635613861616666363766663730666536333234336466363065663163373963626137616165303630626233613136373433646432343432393432333939663666313431383437306661303930) (srcIPAddr:[::1]:20138) (destIPAddr:[::1]:50356) ,err:Network error
+
+[2025-10-29 18:41:58] [error] dial.go:216 p3Chain/p2p/server.(*dialTask).Do dial error: dial tcp [::1]:20133: connect: connection refused
+[2025-10-29 18:41:58] [info] separator.go:120 p3Chain/core/separator.(*Separator).handlePeer.func1 与节点(a56b314d0b6bbab1e3c43e97469c6831ceb74cefcf94bfa0684f8cbe2bf57b51c58b57ec5822831bd7cd78624d5a21ad986af14ee29f8d4b4122038d02815626)断开separator handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [info] whisper.go:221 p3Chain/p2p/whisper.(*Whisper).handlePeer.func1 与节点 (6135366233313464306236626261623165336334336539373436396336383331636562373463656663663934626661303638346638636265326266353762353163353862353765633538323238333162643763643738363234643561323161643938366166313465653239663864346234313232303338643032383135363236) 断开 whisper handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [warning] synchronization.go:209 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization failed: Couldn't Read the next message from the remote peer (a56b314d0b6bbab1e3c43e97469c6831ceb74cefcf94bfa0684f8cbe2bf57b51c58b57ec5822831bd7cd78624d5a21ad986af14ee29f8d4b4122038d02815626), err:EOF
+
+[2025-10-29 18:41:58] [warning] peer.go:207 p3Chain/p2p/server.(*Peer).pingLoop heart beate, ping协程退出
+
+[2025-10-29 18:41:58] [info] server.go:700 p3Chain/p2p/server.(*Server).runPeer Remove Protocal peer (NodeID:6135366233313464306236626261623165336334336539373436396336383331636562373463656663663934626661303638346638636265326266353762353163353862353765633538323238333162643763643738363234643561323161643938366166313465653239663864346234313232303338643032383135363236) (srcIPAddr:[::1]:20138) (destIPAddr:[::1]:50376) ,err:Network error
+
+[2025-10-29 18:41:58] [error] dial.go:216 p3Chain/p2p/server.(*dialTask).Do dial error: dial tcp [::1]:20134: connect: connection refused
+[2025-10-29 18:41:58] [info] separator.go:120 p3Chain/core/separator.(*Separator).handlePeer.func1 与节点(e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9)断开separator handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [warning] synchronization.go:209 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization failed: Couldn't Read the next message from the remote peer (e8c61287d25f7789dbb9662d511c3b3a9c58b7ccee8f58b695ce09e2c022e57285a0ffe58e5635b25188ca6448ebe13d773ea666052a0b505359c9fd57ea73a9), err:EOF
+
+[2025-10-29 18:41:58] [info] whisper.go:221 p3Chain/p2p/whisper.(*Whisper).handlePeer.func1 与节点 (6538633631323837643235663737383964626239363632643531316333623361396335386237636365653866353862363935636530396532633032326535373238356130666665353865353633356232353138386361363434386562653133643737336561363636303532613062353035333539633966643537656137336139) 断开 whisper handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [info] separator.go:120 p3Chain/core/separator.(*Separator).handlePeer.func1 与节点(07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)断开separator handshake!
+
+[2025-10-29 18:41:58] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-29 18:41:58] [warning] peer.go:207 p3Chain/p2p/server.(*Peer).pingLoop heart beate, ping协程退出
+
+[2025-10-29 18:41:58] [warning] peer.go:207 p3Chain/p2p/server.(*Peer).pingLoop heart beate, ping协程退出
+
+[2025-10-29 18:41:58] [info] daemonClose.go:42 main.main [Daemon]  Dper Client is running in PID: 6506
+
+[2025-10-29 18:41:58] [info] daemonClose.go:61 main.main [Daemon] PID :6506 has been killed!
+

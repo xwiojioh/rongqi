@@ -1,0 +1,2 @@
+[2025-10-29 18:41:58] [warning] daemonClose.go:58 main.main [Daemon] Failed to kill process with PID 6349: os: process already finished
+

@@ -1,0 +1,19 @@
+[2025-10-29 18:40:04] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:04] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn e8c61287d25f7789 [::1]:59880 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:40:04] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn e8c61287d25f7789 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:40:09] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:14] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:19] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:24] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:29] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:29] [error] dial.go:216 p3Chain/p2p/server.(*dialTask).Do dial error: dial tcp [::1]:20130: connect: connection refused
+[2025-10-29 18:40:33] [warning] orderAgent.go:764 p3Chain/core/blockOrdering.(*BlockOrderAgent).sendMessage [Block Ordering] Consensus: fail in sendMessage, receiver is: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3 : subnet: upper has no node: b7298093f090b4fc158ad22e9c90d1effd416313b30a51fd31232fe1f4b75b056fc6d8ae603b4c1b348e96ef222e98b3d1608c9d329ad701ba0893758a0079d3
+[2025-10-29 18:40:34] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn e8c61287d25f7789 [::1]:46870 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:40:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn e8c61287d25f7789 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-10-29 18:40:39] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:44] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:49] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:54] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:59] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (3) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 18:40:59] [error] dial.go:216 p3Chain/p2p/server.(*dialTask).Do dial error: dial tcp [::1]:20130: connect: connection refused

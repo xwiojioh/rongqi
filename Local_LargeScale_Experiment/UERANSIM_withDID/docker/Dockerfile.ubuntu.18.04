@@ -3,9 +3,15 @@
 #---------------------------------------------------------------------
 FROM ubuntu:bionic as ueransim-builder
 
+# RUN apt-get update -y && apt-get upgrade -y &&\
+#     apt install -y make gcc g++ libsctp-dev lksctp-tools libcurl4-openssl-dev\
+#     iproute2 wget software-properties-common git findutils
+
 RUN apt-get update -y && apt-get upgrade -y &&\
     apt install -y make gcc g++ libsctp-dev lksctp-tools libcurl4-openssl-dev\
-    iproute2 wget software-properties-common git findutils
+    iproute2 wget software-properties-common git findutils \
+    zlib1g-dev libssl-dev libnghttp2-dev libidn2-0-dev librtmp-dev libpsl-dev pkg-config
+
 
 # RUN dpkg-query -L libcurl4-openssl-dev && ldconfig
 # RUN dpkg-query -L libcurl4-openssl-dev | tee /tmp/curl_libs.log && \
@@ -24,11 +30,12 @@ RUN wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/nul
     
 RUN cmake --version
 
-RUN git clone https://github.com/aligungr/UERANSIM.git && cd UERANSIM && git checkout -f v3.2.5
-COPY docker/ /UERANSIM/docker/
+# RUN git clone https://github.com/aligungr/UERANSIM.git && cd UERANSIM && git checkout -f v3.2.5
+COPY UERANSIM_withDID /UERANSIM
+COPY UERANSIM_withDID/docker/ /UERANSIM/docker/
 
 # build UERANSIM local:
-COPY src/ /UERANSIM/src/
+COPY UERANSIM_withDID/src/ /UERANSIM/src/
 
 
 

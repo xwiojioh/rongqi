@@ -1,0 +1,37 @@
+[2025-10-29 11:20:54] [info] p3Chain.go:18 main.main [Dper] Dper Client running in PID: 6482  PPID: 6479 
+
+[2025-10-29 11:20:54] [info] dperCommand.go:45 p3Chain/dper/client/commandLine.(*CommandLine).runDperCommand Dper Init: Loading config...,configFile Path:./settings/dperConfig.json
+
+[2025-10-29 11:20:54] [info] backend.go:207 p3Chain/dper.NewDper NewDper: Initialize key manager...
+[2025-10-29 11:20:55] [info] backend.go:246 p3Chain/dper.NewDper NewDper: Complete loading key manager!
+
+[2025-10-29 11:20:55] [info] backend.go:253 p3Chain/dper.NewDper NewDper failed: Complete creating dpnet.Node for self: NodeID: c08aeaf35c514ab964994684ca22592c8c50e2391ce35807e1167dcf88c0652a2aa9a33592fb0bf5d0f8caabd55cdf456a00f09152e8d9508d6c2e14b9696fce ,NetID: net0 , Role: 3
+
+[2025-10-29 11:20:55] [info] backend.go:255 p3Chain/dper.NewDper NewDper: Initialize database...
+[2025-10-29 11:20:55] [info] backend.go:297 p3Chain/dper.NewDper NewDper: Complete loading database!
+
+[2025-10-29 11:20:55] [info] backend.go:299 p3Chain/dper.NewDper NewDper: Initialize blockchain...
+
+[2025-10-29 11:20:55] [info] blockChain.go:94 p3Chain/core/eles.InitBlockChain BlockChain: Hello,First use of p3Chain!
+
+[2025-10-29 11:20:55] [info] backend.go:309 p3Chain/dper.NewDper NewDper: Complete initializing blockchain!
+
+[2025-10-29 11:20:55] [info] backend.go:311 p3Chain/dper.NewDper NewDper: Initialize state manager...
+
+[2025-10-29 11:20:55] [info] backend.go:313 p3Chain/dper.NewDper NewDper: Complete initializing state manager
+
+[2025-10-29 11:20:55] [info] backend.go:315 p3Chain/dper.NewDper NewDper: Initialize the lagging state manager...
+
+[2025-10-29 11:20:55] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x0000000000000000000000000000000000000000000000000000000000000000
+[2025-10-29 11:20:55] [info] backend.go:321 p3Chain/dper.NewDper NewDper: Complete initializing the lagging state manager
+
+[2025-10-29 11:20:55] [info] backend.go:323 p3Chain/dper.NewDper NewDper: Launch contract engine...
+
+[2025-10-29 11:20:55] [info] backend.go:366 p3Chain/dper.NewDper NewDper: Contract engine launched
+
+[2025-10-29 11:20:55] [info] backend.go:368 p3Chain/dper.NewDper NewDper: Now start net manager...
+
+[2025-10-29 11:20:55] [info] backend.go:468 p3Chain/dper.DperNetWorkInit [Dper Init] Network Init, Dper(127.0.0.1:34104) has connect with Booter(127.0.0.1:30300)
+
+[2025-10-29 11:20:55] [info] backend.go:479 p3Chain/dper.DperNetWorkInit [Dper Init] Network Init,Dper(127.0.0.1:34104) has send stateSelfMsg({net0 3 [192 138 234 243 92 81 74 185 100 153 70 132 202 34 89 44 140 80 226 57 28 227 88 7 225 22 125 207 136 192 101 42 42 169 163 53 146 251 11 245 208 248 202 171 213 92 223 69 106 0 240 145 82 232 217 80 141 108 46 20 185 105 111 206]}) bytes(266) to Booter(127.0.0.1:30300)
+

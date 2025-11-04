@@ -20,10 +20,10 @@ def run_didserver(directory, port):
         print(f"Failed to start didserver for directory {directory}")
 
 def main():
-    base_directory = os.path.expanduser('~/multiple_UEs/didserver_local')  
+    base_directory = os.path.expanduser('/home/drlee/Unique-Decentralized-Identifiers-Experiments/Local_LargeScale_Experiment/multiple_UEs/didserver_local')  
     initial_port = 8081
 
-    count = 100 #chage the number to open the didserver count
+    count = 5 #chage the number to open the didserver count
 
     # projects = [f"{initial_port -1 + i}" for i in range(1, count+1)]
     

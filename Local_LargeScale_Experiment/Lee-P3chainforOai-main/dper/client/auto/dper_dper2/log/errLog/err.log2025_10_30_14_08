@@ -1,0 +1,34 @@
+[2025-10-30 14:08:16] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn e8c61287d25f7789 [::1]:47270 failed checkpoint posthandshake: Connected to self
+[2025-10-30 14:08:16] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn e8c61287d25f7789 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-10-30 14:08:16] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-10-30 14:08:16] [warning] server.go:651 p3Chain/p2p/server.(*Server).setupConn dyn dial conn c70d47061ea3b30f [::1]:20138 failed checkpoint addpeer: Already connected
+[2025-10-30 14:08:16] [warning] peer.go:159 p3Chain/p2p/server.(*Peer).run Peer c70d47061ea3b30f [::1]:47260: write error: write tcp [::1]:20132->[::1]:47260: write: broken pipe
+
+[2025-10-30 14:08:16] [warning] peer.go:207 p3Chain/p2p/server.(*Peer).pingLoop heart beate, ping协程退出
+
+[2025-10-30 14:08:16] [warning] synchronization.go:175 p3Chain/blockSync.(*SyncProtocal).handle Block synchronization failed: Protocal handshake with node (c70d47061ea3b30f011ba15d34e9082ab963496c2872a0839ffa56c5274f324e282ad6f7423b5f3d12bd029f5c4c676677f4eca9915ff2663c316439184422da) is failed, err:EOF
+
+[2025-10-30 14:08:16] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-30 14:08:16] [warning] whisper.go:226 p3Chain/p2p/whisper.(*Whisper).handlePeer 无法发送whisper初始化消息,err:EOF
+
+[2025-10-30 14:08:16] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-30 14:08:16] [warning] separator.go:128 p3Chain/core/separator.(*Separator).handlePeer separator: 协议handshake失败,err:EOF
+
+[2025-10-30 14:08:16] [warning] peer.go:316 p3Chain/p2p/server.(*Peer).startProtocols.func1 协议handshake, 协议Run函数错误,err:EOF
+
+[2025-10-30 14:08:16] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-10-30 14:08:16] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 517f52dce844e16e [::1]:47230 failed checkpoint posthandshake: Already connected
+[2025-10-30 14:08:16] [warning] server.go:639 p3Chain/p2p/server.(*Server).setupConn dyn dial conn afee558354e5f2fd [::1]:20136 failed proto handshake: Already connected
+[2025-10-30 14:08:16] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-10-30 14:08:16] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn c08aeaf35c514ab9 [::1]:47272 failed checkpoint posthandshake: Already connected
+[2025-10-30 14:08:16] [warning] server.go:639 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 561525a344484551 [::1]:20135 failed proto handshake: Already connected
+[2025-10-30 14:08:48] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn e8c61287d25f7789 [::1]:40520 failed checkpoint posthandshake: Connected to self
+[2025-10-30 14:08:48] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn e8c61287d25f7789 [::1]:20132 failed checkpoint posthandshake: Connected to self
+[2025-10-30 14:08:48] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-10-30 14:08:48] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn c70d47061ea3b30f [::1]:40536 failed checkpoint posthandshake: Already connected
