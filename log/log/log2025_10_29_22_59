@@ -1,0 +1,13 @@
+[2025-10-29 22:59:00] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f建立静态链接, 节点IP:::1 , 端口号:20134
+
+[2025-10-29 22:59:03] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-10-29 22:59:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) , NetID (net1)
+
+[2025-10-29 22:59:03] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) 的静态连接 
+
+[2025-10-29 22:59:03] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f
+
+[2025-10-29 22:59:04] [info] daemonClose.go:42 main.main [Daemon]  Dper Client is running in PID: 9194
+
+[2025-10-29 22:59:04] [info] daemonClose.go:61 main.main [Daemon] PID :9194 has been killed!
+

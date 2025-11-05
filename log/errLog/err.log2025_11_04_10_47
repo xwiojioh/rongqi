@@ -1,0 +1,9 @@
+[2025-11-04 10:47:33] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-11-04 10:47:33] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn c828e52b6fe0f773 [::1]:36676 failed checkpoint posthandshake: Already connected
+[2025-11-04 10:47:35] [warning] server.go:553 p3Chain/p2p/server.(*Server).encHandshakeChecks 进行加密handshake: 节点已经与本机建立了连接
+
+[2025-11-04 10:47:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn c6db89b26a8b83a1 [::1]:20138 failed checkpoint posthandshake: Already connected
+[2025-11-04 10:47:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 2cea13f43a464189 [::1]:36690 failed checkpoint posthandshake: Connected to self
+[2025-11-04 10:47:35] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 2cea13f43a464189 [::1]:20134 failed checkpoint posthandshake: Connected to self
+[2025-11-04 10:47:35] [warning] server.go:639 p3Chain/p2p/server.(*Server).setupConn inbound conn e4e1bbd03a9b113c [::1]:36702 failed proto handshake: Already connected

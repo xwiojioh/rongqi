@@ -1,0 +1,16 @@
+[2025-10-29 10:11:00] [warning] peergroup.go:70 p3Chain/core/separator.(*PeerGroup).addMember Separator Construction: member (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) has already within this group (net1)
+
+[2025-10-29 10:11:00] [warning] netmanager.go:191 p3Chain/core/netconfig.(*NetManager).ConfigLowerChannel Separator Construction: Config LowerChannel is failed, Can't to join node to corresponding group (net1) !
+
+[2025-10-29 10:11:10] [warning] peergroup.go:70 p3Chain/core/separator.(*PeerGroup).addMember Separator Construction: member (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) has already within this group (net1)
+
+[2025-10-29 10:11:10] [warning] netmanager.go:191 p3Chain/core/netconfig.(*NetManager).ConfigLowerChannel Separator Construction: Config LowerChannel is failed, Can't to join node to corresponding group (net1) !
+
+[2025-10-29 10:11:20] [warning] peergroup.go:70 p3Chain/core/separator.(*PeerGroup).addMember Separator Construction: member (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) has already within this group (net1)
+
+[2025-10-29 10:11:20] [warning] netmanager.go:191 p3Chain/core/netconfig.(*NetManager).ConfigLowerChannel Separator Construction: Config LowerChannel is failed, Can't to join node to corresponding group (net1) !
+
+[2025-10-29 10:11:20] [warning] dperCommand.go:77 p3Chain/dper/client/commandLine.(*CommandLine).runDperCommand Dper Construct failed,err:fall in config lower channel: member (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) has already within this group (net1)
+
+[2025-10-29 10:11:20] [error] p3Chain.go:58 main.main Start Stage: Automation script execution failed , err:fall in config lower channel: member (2cea13f43a4641891a012b4f17826e4cf874a690c5e7ee1548e50e420adb27079865e391827a8f0356ccbbbbf882a19773fd6c2753cefb267485dab6b321307f) has already within this group (net1)
+
