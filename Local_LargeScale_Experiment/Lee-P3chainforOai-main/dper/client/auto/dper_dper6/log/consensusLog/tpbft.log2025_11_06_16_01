@@ -1,0 +1,16 @@
+[2025-11-06 16:01:49] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:51] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:54] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:56] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:57] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:59] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+
+[2025-11-06 16:01:59] [info] consensusPromoter.go:257 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (afee558354e5f2fd6ff2ec90f0aec66a000a091cd6ed5824de18eb49fc30240a1f4b648d34f735b6efee7e5d8956b7b1c6f6971c25875ae70d7983ca21de09a8) has receive transaction (count:1) from other consensus node (4e36976d1943f69baaf17f168df8d46c929bd159) 
+

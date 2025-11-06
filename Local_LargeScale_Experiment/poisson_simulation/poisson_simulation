@@ -1,0 +1,51 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import expon
+
+# --------------------------
+# 1. 配置参数
+# --------------------------
+lambda_value = 50  
+timestamp_file = f"request_timestamps_parallel_low_rho0.1.npy"
+
+# --------------------------
+# 2. 加载数据并计算间隔（毫秒单位）
+# --------------------------
+timestamps = np.load(timestamp_file)
+intervals = np.diff(timestamps) * 1000  
+theoretical_mean = 1000 / lambda_value  
+
+# --------------------------
+# 3. 绘制图表
+# --------------------------
+plt.figure(figsize=(10, 6))
+
+# 直方图：调整alpha为0.4（和之前风格一致）
+n, bins, patches = plt.hist(
+    intervals,
+    bins=30,
+    density=True,
+    alpha=0.7,  # 把透明度从0.1改回0.4，颜色会恢复饱和
+    color='skyblue',
+    edgecolor='black',
+    label='Simulated On-chain Request Intervals'
+)
+
+# 理论曲线（图例对应ρ=0.1）
+x = np.linspace(0, max(intervals), 1000)
+theoretical_curve = expon.pdf(x, scale=theoretical_mean)
+plt.plot(x, theoretical_curve, 'r-', linewidth=2, label=r'Theoretical Distribution ($\rho$=0.1)')
+
+# 标签与样式
+plt.xlabel('Interval Time (ms)', fontsize=14, fontweight='bold')  
+plt.ylabel('pdf', fontsize=14, rotation=90, labelpad=10, fontweight='bold')  
+plt.legend(fontsize=12, loc='upper right')  
+plt.grid(alpha=0.3, linestyle='--')  
+plt.xlim(0, min(500, max(intervals)))
+plt.ylim(0, None)
+
+plt.tight_layout()
+# 修正保存的文件名，匹配ρ=0.1
+plt.savefig(f"interval_distribution_rho0.1_ms_unit.png", dpi=300)
+plt.show()
+

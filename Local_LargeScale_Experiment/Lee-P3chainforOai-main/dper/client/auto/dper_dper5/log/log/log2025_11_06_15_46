@@ -1,0 +1,520 @@
+[2025-11-06 15:46:01] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:03] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:03] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:03] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:03] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:06] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:08] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 561525a344484551 [::1]:57296 failed checkpoint posthandshake: Connected to self
+[2025-11-06 15:46:08] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn static dial conn 561525a344484551 [::1]:20135 failed checkpoint posthandshake: Connected to self
+[2025-11-06 15:46:08] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:08] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:08] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:08] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:11] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:13] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:13] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:13] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:13] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:16] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:18] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:18] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:18] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:18] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:20] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:21] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (0), remote node currentHeight (1)
+
+[2025-11-06 15:46:21] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac) RemoteCurrentHeight (1)
+
+[2025-11-06 15:46:21] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:21] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:21] [info] blockChain.go:420 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:21] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (1)
+
+[2025-11-06 15:46:21] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (0), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:21] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:21] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:22] [info] blockChain.go:420 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:22] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (0) ...
+
+[2025-11-06 15:46:22] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:22] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:22] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac , block Height:1 
+
+[2025-11-06 15:46:22] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac , block Height:1 
+
+[2025-11-06 15:46:22] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (1), CurrentVersion (e3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac)
+
+[2025-11-06 15:46:22] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:23] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:23] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:23] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:23] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:23] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-11-06 15:46:23] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:23] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:23] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0xe3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+[2025-11-06 15:46:23] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) has receive IntraWSUpdate message from leader, and updates to version 0xe3b3a66415ab340e69a54f6314935ca26514eea20bcf396ea486140150c3ccac
+
+[2025-11-06 15:46:25] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (1), remote node currentHeight (2)
+
+[2025-11-06 15:46:25] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d) RemoteCurrentHeight (2)
+
+[2025-11-06 15:46:25] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:25] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:25] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (2)
+
+[2025-11-06 15:46:25] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:25] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (0), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:25] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:25] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (0) ...
+
+[2025-11-06 15:46:25] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:25] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:25] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d , block Height:2 
+
+[2025-11-06 15:46:25] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d , block Height:2 
+
+[2025-11-06 15:46:25] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (2), CurrentVersion (76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d)
+
+[2025-11-06 15:46:25] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:26] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:28] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:28] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:28] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:28] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:28] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-11-06 15:46:28] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:28] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:28] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+[2025-11-06 15:46:28] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) has receive IntraWSUpdate message from leader, and updates to version 0x76bb827662beba9d790843835d2d60dafe57d7097ff15897dacb273a2eca632d
+
+[2025-11-06 15:46:29] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (2), remote node currentHeight (3)
+
+[2025-11-06 15:46:29] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5) RemoteCurrentHeight (3)
+
+[2025-11-06 15:46:29] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:29] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:29] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (3)
+
+[2025-11-06 15:46:29] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:29] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (1), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:29] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:29] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (1) ...
+
+[2025-11-06 15:46:29] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:29] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5
+
+[2025-11-06 15:46:29] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5 , block Height:3 
+
+[2025-11-06 15:46:29] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5 , block Height:3 
+
+[2025-11-06 15:46:29] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (3), CurrentVersion (ed513a45caa50b22c2b3c3f0e9e518e8ec40bc74d690e2d79aa1d8b7d149a8d5)
+
+[2025-11-06 15:46:29] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:31] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:33] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (3), remote node currentHeight (4)
+
+[2025-11-06 15:46:33] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:33] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:33] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:33] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:33] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1) RemoteCurrentHeight (4)
+
+[2025-11-06 15:46:33] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:33] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:33] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:33] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:33] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (4)
+
+[2025-11-06 15:46:33] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:33] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (2), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:33] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:33] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (2) ...
+
+[2025-11-06 15:46:33] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:33] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:420 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:33] [warning] consensusPromoter.go:215 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus failed: Fail to update intra-shard world state, err:world state height is larger
+
+[2025-11-06 15:46:33] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) has receive IntraWSUpdate message from leader, and updates to version 0xfff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1
+
+[2025-11-06 15:46:33] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1 , block Height:4 
+
+[2025-11-06 15:46:33] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1 , block Height:4 
+
+[2025-11-06 15:46:33] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (4), CurrentVersion (fff3cc9bc8b9f09a2d13a43510e64f19fef3b35bf4ec22c344b6d4beeaa9c7d1)
+
+[2025-11-06 15:46:33] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:35] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:37] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (4), remote node currentHeight (5)
+
+[2025-11-06 15:46:37] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a) RemoteCurrentHeight (5)
+
+[2025-11-06 15:46:37] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:37] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:37] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (5)
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (3), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:37] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:37] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (3) ...
+
+[2025-11-06 15:46:37] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:37] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:37] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a , block Height:5 
+
+[2025-11-06 15:46:37] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a , block Height:5 
+
+[2025-11-06 15:46:37] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (5), CurrentVersion (18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a)
+
+[2025-11-06 15:46:37] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:38] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:38] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:38] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:38] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:38] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:38] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:38] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn inbound conn 561525a344484551 [::1]:48376 failed checkpoint posthandshake: Connected to self
+[2025-11-06 15:46:38] [warning] server.go:631 p3Chain/p2p/server.(*Server).setupConn dyn dial conn 561525a344484551 [::1]:20135 failed checkpoint posthandshake: Connected to self
+[2025-11-06 15:46:38] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:38] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:38] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:38] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:38] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+[2025-11-06 15:46:38] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) has receive IntraWSUpdate message from leader, and updates to version 0x18cd1bf034279c8a84c113ead9b9bfc1063ef7a9312820e61b9f440333efd67a
+
+[2025-11-06 15:46:41] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:41] [info] synchronization.go:441 p3Chain/blockSync.(*SyncProtocal).syncer Block synchronization: Start block synchronization with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)...  ---  local node currentHeight (5), remote node currentHeight (6)
+
+[2025-11-06 15:46:41] [info] downloader.go:150 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Attempting synchronise with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d)... RemoteCurrentVersion (180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926) RemoteCurrentHeight (6)
+
+[2025-11-06 15:46:41] [info] downloader.go:229 p3Chain/blockSync/downloader.(*Downloader).FindAncestor Block synchronization downloader: Attempting to query the common ancestor block with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) ...
+
+[2025-11-06 15:46:41] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:41] [info] synchronization.go:274 p3Chain/blockSync.(*SyncProtocal).handleMsg Block synchronization:  Receive BlockHashesMsg from remote peer (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d), the number of BlockHashes is (6)
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] downloader.go:199 p3Chain/blockSync/downloader.(*Downloader).syncWithPeer Block synchronization downloader: Fetch common ancestor block is succeed, ancestor blockNumber (4), Number of blocks (1) waiting for synchronization
+
+[2025-11-06 15:46:41] [info] blockChain.go:508 p3Chain/core/eles.(*BlockChain).GetCurrentBlock [Block Chain] GetCurrentBlock 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:41] [info] downloader.go:321 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Start to fetch (1) blocks by remote node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) from block (4) ...
+
+[2025-11-06 15:46:41] [info] blockChain.go:431 p3Chain/core/eles.(*BlockChain).FindVersion [Block Chain] FindVersion 被调用
+
+[2025-11-06 15:46:41] [info] blockChain.go:215 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 开始启动, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:220 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 进行新区块的插入, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:226 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成新区块的插入, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:228 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备执行区块内的交易, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:236 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块内交易的执行, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:251 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新交易过滤器, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:255 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对交易过滤器的更新, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:41] [info] blockChain.go:265 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 准备更新区块链状态量, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926 , block Height:6 
+
+[2025-11-06 15:46:41] [info] blockChain.go:274 p3Chain/core/eles.(*BlockChain).InsertChain [Block Chain] InsertChain 完成对区块链状态量的更新, block Hash:180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926 , block Height:6 
+
+[2025-11-06 15:46:41] [info] downloader.go:358 p3Chain/blockSync/downloader.(*Downloader).fetchBlocks Block synchronization downloader: Block synchronization succeeded, Current local blockchain status: CurrentHeight (6), CurrentVersion (180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926)
+
+[2025-11-06 15:46:41] [info] downloader.go:154 p3Chain/blockSync/downloader.(*Downloader).Synchronise Block synchronization downloader: Block Synchronisation with node (07e41030e86e782b5bd57dd7893000b368a0c1a0302b68f9f39d99e87bb7a6ed792f7b59c6bea933c08d665633995e158337fb247e49e46686637e5c6a46056d) has been completed!
+
+[2025-11-06 15:46:43] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:43] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:43] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:43] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:43] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:43] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:43] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:43] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:43] [info] blockChain.go:444 p3Chain/core/eles.(*BlockChain).GetBlocksFromHash [Block Chain] GetBlocksFromHash 被调用
+
+[2025-11-06 15:46:43] [info] blockChain.go:397 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 被调用
+
+[2025-11-06 15:46:43] [info] blockChain.go:424 p3Chain/core/eles.(*BlockChain).GetBlockFromHash [Block Chain] GetBlockFromHash 调用结束
+
+[2025-11-06 15:46:43] [info] state_manager_intra.go:152 p3Chain/core/worldstate.(*IntraStateManager).SetWorldStateVersion set intra world state version to 0x180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+[2025-11-06 15:46:43] [info] consensusPromoter.go:217 p3Chain/core/consensus.(*ConsensusPromoter).lowerUpdate [TPBFT Consensus] Lower Consensus: Current Consensus Node (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) has receive IntraWSUpdate message from leader, and updates to version 0x180625620c6ae094020d1ea446204d475809c44d83d20e462922313b17d31926
+
+[2025-11-06 15:46:46] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:48] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:48] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:48] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:48] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:51] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:53] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:53] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:53] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:53] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+
+[2025-11-06 15:46:56] [info] separator.go:376 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 成功与nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5建立静态链接, 节点IP:::1 , 端口号:20135
+
+[2025-11-06 15:46:58] [warning] separator.go:293 p3Chain/core/separator.(*Separator).DoBind Separator Construct: (1) nodes unable to establish P2P communication due to exceptions
+[2025-11-06 15:46:58] [info] separator.go:296 p3Chain/core/separator.(*Separator).DoBind 查询到的断连节点: NodeID (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) , NetID (net0)
+
+[2025-11-06 15:46:58] [info] separator.go:404 p3Chain/core/separator.(*Separator).TidyDialBook 删除与节点 (561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5) 的静态连接 
+
+[2025-11-06 15:46:58] [info] separator.go:368 p3Chain/core/separator.(*Separator).MakeDialBook separator层: 位于unAdded集合中的节点nodeID: 561525a3444845517a6d1f6823c6f85d7f357faa59d4c74fd999aed1170728213b5ebcef946a64b615ad06204349bf0b0e492326474bc94780fe14aa89d06fc5
+

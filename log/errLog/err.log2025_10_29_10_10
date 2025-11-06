@@ -1,0 +1,5 @@
+[2025-10-29 10:10:25] [warning] backend.go:489 p3Chain/dper.DperNetWorkInit [Dper Init] Network Init is failed, Dper can't decode JsonMsg From Booter(127.0.0.1:30300)
+
+[2025-10-29 10:10:50] [warning] separator.go:453 p3Chain/core/separator.(*Separator).BackPeerGroup Separator Construct: Can't find corresponding group (upper) in separator network!
+[2025-10-29 10:10:50] [warning] netmanager.go:284 p3Chain/core/netconfig.(*NetManager).ConfigUpperChannel Separator Construction: Config UpperChannel is failed, Can't find corresponding group (upper) in separator network!
+

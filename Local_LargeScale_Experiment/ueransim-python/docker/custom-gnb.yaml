@@ -1,0 +1,36 @@
+# 1. 核心网PLMN配置（对应docker-compose的MCC/MNC）
+mcc: '208'                    # 完全匹配：environment.MCC=208
+mnc: '95'                     # 完全匹配：environment.MNC=95
+plmn: '20895'                 # 组合值：MCC+MNC（必须与核心网PLMN一致）
+
+# 2. 小区标识配置（对应docker-compose的NCI/TAC）
+nci: '0x000000010'            # 完全匹配：environment.NCI=0x000000010（原默认值太长，需修改）
+idLength: 32                  # NCI长度：0x000000010是32位（8位十六进制），对应idLength=32
+tac: 0xa000                   # 完全匹配：environment.TAC=0xa000（也可写十进制40960，yaml支持十六进制）
+
+# 3. GNB接口IP（对应docker-compose的LINK_IP/NGAP_IP/GTP_IP）
+linkIp: 192.168.70.141        # 完全匹配：environment.LINK_IP=192.168.70.141（原默认127.0.0.1需修改）
+ngapIp: 192.168.70.141        # 完全匹配：environment.NGAP_IP=192.168.70.141（与核心网AMF同一子网）
+gtpIp: 192.168.72.141         # 完全匹配：environment.GTP_IP=192.168.72.141（与核心网UPF同一子网）
+
+# 4. AMF对接配置（对应docker-compose的NGAP_PEER_IP）
+amfConfigs:
+  - address: 192.168.70.132   # 完全匹配：environment.NGAP_PEER_IP=192.168.70.132（AMF的NGAP接口IP）
+    port: 38412                # NGAP协议固定端口（核心网AMF默认监听38412，无需修改）
+
+# 5. 切片配置（对应docker-compose的SST/SD）
+sctp:
+  numStreams:
+    control: 10
+    user: 2
+cell:
+  plmnSupportList:
+    - plmn: '20895'
+      sNssaiList:
+        - sst: 222            # 完全匹配：environment.SST=222（原默认1需修改）
+          sd: 123             # 完全匹配：environment.SD=123（原默认1需修改）
+  # 定时器配置（默认值，无需修改）
+  t304: 1000
+  t310: 10000
+  t312: 30000
+

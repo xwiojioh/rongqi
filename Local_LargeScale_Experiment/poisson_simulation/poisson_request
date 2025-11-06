@@ -1,0 +1,249 @@
+import numpy as np
+import os
+import binascii
+import requests
+from requests.adapters import HTTPAdapter
+import time
+import threading
+import logging
+import sys
+from datetime import datetime
+# 新增：用于并行处理的线程池模块（Python 3.6+支持）
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+# --------------------------
+# 1. Python 3.6兼容的编码配置（贴合论文1-86/1-168段“日志跨环境兼容”要求）
+# --------------------------
+os.environ['PYTHONIOENCODING'] = 'utf-8'
+os.environ['LC_ALL'] = 'C.UTF-8'
+
+# --------------------------
+# 2. 日志配置（Python 3.6兼容，严格对齐论文日志规范）
+# --------------------------
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s',
+    filename='poisson_simulation.log'
+)
+
+# --------------------------
+# 3. 核心B-RAN配置（完全遵循论文定义，并行度绑定s）
+# 论文1-150段：s（MAX_ACCESS_LINKS）为最大并行服务数，并行发送线程数需等于s
+# --------------------------
+P3_CHAIN_BASE_URL = "http://10.129.55.95:8004"
+P3_CHAIN_SET_DID_API = f"{P3_CHAIN_BASE_URL}/dper/setdid"
+P3_CHAIN_GET_BLOCK_HEIGHT_API = f"{P3_CHAIN_BASE_URL}/dper/getblockheight"
+TUN_SOURCE_IP = "12.1.1.2"  # 论文1-49段：B-RAN专用TUN接口
+
+# 负载与并行核心参数（论文1-150段定义）
+LOAD_LEVEL = "high"  # 可切换：low/medium/high
+RHO_MAP = {"low": 0.1, "medium": 0.4, "high": 0.7}
+MAX_ACCESS_LINKS =500  # 论文1-150段：s为最大并行服务数，并行线程数绑定此值
+SERVICE_RATE = 1  # 论文1-63段：λ^c=1（每秒处理1个请求）
+
+# 模拟与并行参数
+SIMULATION_DURATION = 120  # 论文1-86段典型时长
+BATCH_SIZE = MAX_ACCESS_LINKS  # 批次大小=并行度（确保每批请求可并行处理，贴合s约束）
+MAX_RETRIES = 3  # 重试次数
+# 动态计算泊松请求率λ（论文1-150段公式：λ=ρ*s*λ^c）
+LAMBDA = RHO_MAP[LOAD_LEVEL] * MAX_ACCESS_LINKS * SERVICE_RATE
+
+
+def generate_request_data(idx):
+    """生成上链数据（符合P3-Chain接口，与论文无冲突）"""
+    random_bytes = os.urandom(60)
+    hex_str = binascii.hexlify(random_bytes).decode('utf-8')
+    return {
+        "did": f"did:test:ue_{hex_str}",
+        "request_idx": idx  # 新增：标记请求序号，便于并行日志追溯
+    }
+
+
+def create_tun_session():
+    """创建绑定TUN接口的会话（论文1-34段：B-RAN专用通信接口）"""
+    session = requests.Session()
+    class TUNAdapter(HTTPAdapter):
+        def init_poolmanager(self, *args, **kwargs):
+            kwargs['source_address'] = (TUN_SOURCE_IP, 0)
+            return super().init_poolmanager(*args, **kwargs)
+    session.mount(P3_CHAIN_BASE_URL, TUNAdapter())
+    return session
+
+
+def send_single_request(data):
+    """单个请求发送逻辑（抽离为独立函数，用于并行调用）"""
+    session = create_tun_session()
+    retries = 0
+    success = False
+    transaction_id = "N/A"
+    error_msg = "N/A"
+
+    while retries < MAX_RETRIES:
+        try:
+            response = session.post(
+                P3_CHAIN_SET_DID_API,
+                json=data,
+                headers={"Content-Type": "application/json"},
+                timeout=10
+            )
+            result = response.json()
+
+            # 论文1-168段成功判定标准：HTTP 200 + code=200
+            if response.status_code == 200 and result.get("code") == 200:
+                success = True
+                transaction_id = result['data']['Transaction ID']
+                logging.info(
+                    f"Parallel Request Succeeded: RequestIdx={data['request_idx']}, DID={data['did']}, Transaction ID={transaction_id}"
+                )
+                break
+            else:
+                error_msg = f"Status={response.status_code}, Msg={result.get('msg')}"
+                logging.warning(
+                    f"Parallel Request Failed (Retry {retries+1}): RequestIdx={data['request_idx']}, DID={data['did']}, Error={error_msg}"
+                )
+                retries += 1
+                time.sleep(0.5)
+        except Exception as e:
+            error_msg = str(e)
+            logging.error(
+                f"Parallel Request Exception (Retry {retries+1}): RequestIdx={data['request_idx']}, DID={data['did']}, Error={error_msg}"
+            )
+            retries += 1
+            time.sleep(0.5)
+
+    if not success:
+        logging.error(
+            f"Parallel Request Failed (Max Retries): RequestIdx={data['request_idx']}, DID={data['did']}, Error={error_msg}"
+        )
+
+    session.close()
+    return {
+        "success": success,
+        "request_idx": data['request_idx'],
+        "did": data['did']
+    }
+
+
+def send_batch_requests_parallel(batch_data):
+    """并行发送批次请求（线程数=MAX_ACCESS_LINKS，贴合论文s约束）"""
+    success_count = 0
+    fail_count = 0
+
+    # 论文1-150段：并行度=MAX_ACCESS_LINKS（s），避免突破服务能力
+    with ThreadPoolExecutor(max_workers=MAX_ACCESS_LINKS) as executor:
+        # 提交所有请求到线程池
+        futures = {executor.submit(send_single_request, data): data for data in batch_data}
+        # 等待所有请求完成并统计结果
+        for future in as_completed(futures):
+            result = future.result()
+            if result["success"]:
+                success_count += 1
+            else:
+                fail_count += 1
+
+    return success_count, fail_count
+
+
+def run_simulation():
+    """运行泊松模拟（并行发送逻辑，日志贴合论文1-168段指标）"""
+    logging.info("=" * 50)
+    logging.info("B-RAN Parallel Simulation Configuration (Refer to Paper Ch.V)")
+    logging.info(f"1. Load Level: {LOAD_LEVEL}")
+    logging.info(f"2. Target Traffic Intensity ρ: {RHO_MAP[LOAD_LEVEL]} (Paper 1-150)")
+    logging.info(f"3. Poisson Request Rate λ: {LAMBDA:.2f} req/sec (λ=ρ*s*λ^c, Paper 1-150)")
+    logging.info(f"4. Max Access Links s: {MAX_ACCESS_LINKS} (Parallel Threads = s, Paper 1-150)")
+    logging.info(f"5. Simulation Duration: {SIMULATION_DURATION} sec (Paper 1-86)")
+    logging.info("=" * 50)
+
+    start_time = time.time()
+    total_requests = 0
+    total_success = 0
+    total_fail = 0
+    request_timestamps = []
+
+    # 获取初始区块高度（论文1-168段：跟踪区块生成率）
+    initial_block_height = 0
+    try:
+        session = create_tun_session()
+        response = session.get(P3_CHAIN_GET_BLOCK_HEIGHT_API, timeout=5)
+        initial_block_height = response.json().get("data", {}).get("height", 0)
+        logging.info(f"Initial Block Height: {initial_block_height}")
+        session.close()
+    except Exception as e:
+        logging.warning(f"Failed to get initial block height: {str(e)}")
+
+    # 泊松请求生成（论文1-85段：请求间隔服从指数分布）
+    current_time = start_time
+    while current_time - start_time < SIMULATION_DURATION:
+        interarrival_time = np.random.exponential(1.0 / LAMBDA)
+        current_time += interarrival_time
+
+        if current_time - start_time > SIMULATION_DURATION:
+            break
+
+        request_timestamps.append(current_time)
+        total_requests += 1
+
+        # 批次达到并行度（s）时，并行发送
+        if total_requests % BATCH_SIZE == 0:
+            batch = [
+                generate_request_data(i)
+                for i in range(total_requests - BATCH_SIZE + 1, total_requests + 1)
+            ]
+            # 并行发送当前批次
+            success, fail = send_batch_requests_parallel(batch)
+            total_success += success
+            total_fail += fail
+
+        # 同步模拟时间（确保请求率符合λ）
+        sleep_time = max(0, current_time - time.time())
+        if sleep_time > 0:
+            time.sleep(sleep_time)
+
+    # 处理剩余请求
+    remaining = total_requests % BATCH_SIZE
+    if remaining > 0:
+        batch = [
+            generate_request_data(i)
+            for i in range(total_requests - remaining + 1, total_requests + 1)
+        ]
+        success, fail = send_batch_requests_parallel(batch)
+        total_success += success
+        total_fail += fail
+
+    # 输出结果（贴合论文1-168段指标）
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    success_rate = (total_success / total_requests * 100) if total_requests > 0 else 0.0
+    actual_lambda = total_requests / elapsed_time if elapsed_time > 0 else 0.0
+    actual_rho = actual_lambda / (MAX_ACCESS_LINKS * SERVICE_RATE) if (MAX_ACCESS_LINKS * SERVICE_RATE) > 0 else 0.0
+
+    # 获取最终区块高度
+    final_block_height = 0
+    block_count = 0
+    try:
+        session = create_tun_session()
+        response = session.get(P3_CHAIN_GET_BLOCK_HEIGHT_API, timeout=5)
+        final_block_height = response.json().get("data", {}).get("height", 0)
+        block_count = final_block_height - initial_block_height
+        logging.info(f"Final Block Height: {final_block_height}, Blocks Generated: {block_count}")
+        session.close()
+    except Exception as e:
+        logging.warning(f"Failed to get final block height: {str(e)}")
+
+    # 结果日志（论文1-168段要求的关键指标）
+    logging.info("\n" + "=" * 50)
+    logging.info("B-RAN Parallel Simulation Results (Refer to Paper Ch.V & Ch.VI)")
+    logging.info(f"1. Total Duration: {elapsed_time:.2f} sec")
+    logging.info(f"2. Total Requests: {total_requests}")
+    logging.info(f"3. Successful Requests: {total_success} ({success_rate:.2f}%)")
+    logging.info(f"4. Failed Requests: {total_fail}")
+    logging.info(f"5. Actual Request Rate λ: {actual_lambda:.2f} req/sec (Target: {LAMBDA:.2f})")
+    logging.info(f"6. Actual Traffic Intensity ρ: {actual_rho:.2f} (Target: {RHO_MAP[LOAD_LEVEL]})")
+    logging.info(f"7. Average Block Generation Rate: {block_count / elapsed_time:.4f} blocks/sec (Paper 1-85)")
+    logging.info("=" * 50)
+
+    # 保存时间戳（论文1-86段数据存储规范）
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   46,1          Top
+
+

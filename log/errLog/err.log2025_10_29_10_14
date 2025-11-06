@@ -1,0 +1,2 @@
+[2025-10-29 10:14:25] [warning] daemonClose.go:58 main.main [Daemon] Failed to kill process with PID 7384: os: process already finished
+

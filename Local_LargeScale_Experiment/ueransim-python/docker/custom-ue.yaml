@@ -1,0 +1,27 @@
+# 1. UE身份与密钥（对应docker-compose的UE身份参数，必须与核心网用户数据一致）
+supi: 'imsi-208950000000031'  # 完全匹配：environment.IMSI=208950000000031（格式：imsi-IMSI值）
+mcc: '208'                    # 完全匹配：environment.MCC=208（与GNB、核心网一致）
+mnc: '95'                     # 完全匹配：environment.MNC=95（与GNB、核心网一致）
+key: '0C0A34601D4F07677303652C0462535B'  # 完全匹配：environment.KEY（大小写一致）
+op: '63bfa50ee6523365ff14c1f45f88737d'   # 完全匹配：environment.OP（大小写一致）
+opType: 'OPC'                 # 完全匹配：environment.OP_TYPE=OPC（原默认OP需修改）
+amf: '8000'                   # 完全匹配：environment.AMF_VALUE=8000
+imei: '356938035643803'       # 完全匹配：environment.IMEI
+imeiSv: '0035609204079514'    # 完全匹配：environment.IMEI_SV
+
+# 2. GNB搜索配置（对应docker-compose的GNB_IP_ADDRESS）
+gnbSearchList:
+  - 192.168.70.141            # 完全匹配：environment.GNB_IP_ADDRESS=192.168.70.141（UE搜索该IP的GNB）
+
+# 3. 切片配置（对应docker-compose的SST/SD，与GNB切片一致）
+slices:
+  - sst: 222                  # 完全匹配：environment.SST_0=222
+    sd: 123                   # 完全匹配：environment.SD_0=123
+
+# 4. PDU会话配置（对应docker-compose的UE PDU参数）
+session:
+  apn: 'default'              # 完全匹配：environment.APN=default（核心网需配置该APN）
+  pduSessionType: 'IPv4'       # 完全匹配：environment.PDU_TYPE=IPv4
+  sst: 222                    # 完全匹配：environment.SST_C=222（控制面切片）
+  sd: 123                     # 完全匹配：environment.SD_C=123
+
